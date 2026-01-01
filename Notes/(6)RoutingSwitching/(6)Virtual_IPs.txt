@@ -1,0 +1,22 @@
+"Virtual IP addresses:"
+    * Addresses not bound to a single node
+    * Can be used to access multiple nodes
+
+    "Purpose of Virtual IPs"
+        * Clustering, multiple servers providing same service
+        * Provides better availability
+        * Client doesn't connect to a particular server, connect to a node
+        * Virtual IP represents all systems
+        * Requests are redirected to a real address
+        * Active clustering is distributing load across multiple servers
+
+    "Another use: CDN"
+        * [Content Gateway] Single systems representing multiple IP addresses on subnet
+                            Has a real IP address, serves many virtual addresses
+                            Using DNS round robin, point to a pool of IPs not a single
+                            Failures detected and remidied, if node fails, negotiate amongst remaining nodes
+                            Distribute IP as result
+
+        * A single name resolves to an IP address
+        * Doesn't matter to the client what system serves them
+        * Deliver services more efficiently and reliably

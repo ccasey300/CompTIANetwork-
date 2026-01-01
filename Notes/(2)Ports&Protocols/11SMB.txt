@@ -1,0 +1,33 @@
+"Server Message Block (SMB):"
+    * Used to provide shared access to network resources. Files, directories, printers, routers.
+    * Resources that can be made available to clients
+    * Not just limited to servers, any device can offer its resources
+    * [port 139] deprecated, NETBIOS. [port 445] TCP
+
+    "How SMB Works"
+        * An SMB application, (Windows exp), \\IP_ADDR will show shared resources on system
+        * Anything that allows us to browse for network resources is an SMB app
+
+        * Connection established using 3-way TCP handshake between client and server
+        * TCP protocol provides data transport, QoS and assurances
+
+        "Security Considerations"
+            * Older versions pose security risk
+            * SMB 1.0 susceptible to DOS, can be disabled
+            
+        "SMB Examples"
+            * Linux, Samba servers are equivalent to windows file and print servers
+            * Windows as discussed
+            * FreeNAS (Linux), open source solution for network storage, give shared access to users
+            * ConnectedNAS, similar, particular to android users
+
+        "Benefits of SMB"
+            * Very easy to use, just enable it
+            * Any system can share resources and files
+
+        "Challenges"
+            * Should only be used on LAN connected hosts
+            * Inherent security issues when used over internet
+            * Transfer speed issues with earlier versions
+
+             

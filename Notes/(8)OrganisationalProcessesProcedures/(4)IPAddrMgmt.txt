@@ -1,0 +1,42 @@
+"IP Address Management:"
+    * Software tool that performs IPv4/6 infrastructure admin and monitoring
+    * Central management of DHCP/DNS servers (plural)
+    * IPAM gives tighter control by presenting all servers in one interface
+    * Managing subnets
+
+    "IPAM Address Space Management"
+        * Integrated management of IP address spaces
+        * Dynamic or static IPs
+        * Customisable inventory view
+        * IPv4 and IPv6 usage monitoring
+        * Usage alert and thresholds
+
+    "IPAM Multi Server Management"
+        * In windows, DNS/DHCP server must be registerred in AD before functions
+        * DNS and DHCP server discovery across AD forest
+        * Configuration support for DHCP servers/scopes
+        * Simultaneous updates for common settings
+        * DHCP scope utilisation monitoring, identify non functioning systems quickly
+        * Manual addition or removal of managed servers
+
+    "IPAM Network Auditing"
+        * DHCP and DNS servers record events in event log
+        * IPAM can extract and display these in a meaningful way
+        * Query event catalog for DHCP changes
+        * IPAM can come up with advanced queries
+        * Can run audits findings and reports
+        * Helps with configuration problems and resolution
+
+    "Role Based Access Control (RBAC)"
+        * Customise operations and access permissions
+        * Specific IPAM objects like DHCP server
+        * Local IPAM security groups, granted permissions
+        * Built in IPAM role based access groups, grant access to manage DHCP/DNS 
+        * Custom IPAM role based groups can be created
+
+    "IPAM Virtual Address SPace Management (VASM)"
+        * Enables same functions and capabilities for a virtual IP
+            address infrastructure as address space management foes
+            for physical IP address space
+
+        * IPAM can also manage DHCP servers residing within VM env

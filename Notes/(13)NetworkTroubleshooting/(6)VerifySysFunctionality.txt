@@ -1,0 +1,30 @@
+"Verify System Functionality:"
+    
+    "After the Plan has been Implemented"
+        * Ensure everything is working as expected after plan
+        * Confirm issue has been resolved
+        * Also confirm that no new issues exist
+
+    "After a Solution has been Validated"
+        * Implement preventative measures
+        * Avoid problems down the road
+
+        * Some problems can't be prevented, e.g hardware failure
+
+    "Practice Proactivity"
+        * Plan for the future (e.g virus found, install antivirus)
+        * Educate users
+        * Not every problem can be planned for.
+
+        * Fault tolerance, many systems like servers have redundant components (e.g harddrive)
+        * This is RAID (Redundant Array of Independent Disks)
+        * Reduces downtime and data loss for said server
+
+        ** Redundant components are good, less likely to be effected by any single problem
+        * Howver this costs, can increase complexity of environment
+
+    "User Errors"
+        * Education
+        * Restrictions, prevent users from making config changes that increase malware intrusion, errors etc.
+        * E.g policy that ensures antivirus is running regularly and cannot be uninstalled by user
+        

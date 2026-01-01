@@ -1,0 +1,51 @@
+"First Hop Redundancy Protocol:"
+
+    "Network Redundancy"
+        * FHRP provides redundant network topology in terms of routing
+        * Client systems always have a default gateway available
+        * Every network will have 1 gateway, if it goes down, total failure
+
+        ** FHRP reduces risk of failuer
+        * Ensures continuity
+        * Implements multiple routers, can step in for default gateway
+
+    "FHRP"
+        * Mitigates risk of connection loss
+        * Uses a virtual default gateway for all clients
+        * [Virtual IP]      Not assigned to any real router interface
+                            Protocol recognises it as being used to accept client requests
+
+        * Mutiple routers as backups, at least one will still be available
+
+        * Virtual IP address
+        * Virtual MAC address
+        
+        ** Therefore, all client systems configured with a single IP address as the def gateway
+        ** Backup becomes available in case of failure, redundancy
+
+    "How FHRP works"
+        * Must have multiple routers to act as gateways
+        * Each router has a unique IP address
+        * Every router has a shared virtual IP and MAC
+        * These are the same on every router!
+
+        * One router is configured as default
+        * Virtual IP acts as default gateway address
+
+        * Requests sent to virtual IP are translated to the default router
+        * If default fails, since all routers have same v IP, simply translates to backup
+
+    "Types of FHRP"
+        1.  Hot Standby Router Protocol
+            Cisco proprietary, router 2 stands by in case R1 fails
+            Only works on Cisco routers!
+
+        2.  Virtual Router Redundancy Protocol (VRRP)
+            * for other routers, open standard equivalent
+            
+        3.  Gateway Load Balancing Protocol
+            * Rather than standby routers, they are used in addition to default router
+            * Less work for any single router
+            * More efficient
+
+        

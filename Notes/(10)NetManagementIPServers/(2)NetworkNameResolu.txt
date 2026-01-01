@@ -1,0 +1,89 @@
+"Network Name Resolution:"
+
+    "Domain Name System"
+        * Resolves/ maps IP address to readable name
+        * (Can't remember IPs but can remember names)
+
+        * DNS is often required, whether you know the IP or not!
+        
+        "DNS records"
+            * Database where DNS records are stored
+            * Recommended to have at least 2 DNS servers with same info
+            
+            ** A DNS record stores information about hostname or domain
+            * Includes domain IP address
+            ** Stored in zone files (text) on the DNS server itself
+            * Several types of records depending on services provided
+
+        "Main Types of DNS Records"
+            [A record]      Address, 'this system uses this IP'
+            [AAAA record]   Same as address, IPv6 though
+            [CNAME record]  Canonical name, allows system to have multiple names 
+                            (e.g ftp.mydomain.com & mydomain.com)
+
+            [Nameserver (NS)]   Specifies what servers in your network run DNS (more than one)
+                            (Allows any given DNS server on net to know others, share records)
+
+            [Mail Exchange (MX)]    Identifies an email server
+        
+        "Other DNS Record Types"
+            [SOA]       Start of authority, this is the trusted server for resolving names for this domain
+                        Prevents stealing of domains/ rogue server redirecting to malicious sites
+                        Also, SOA ensures ownership of domain
+
+            [TXT]       Commonly used to verify ownership of domain, reduce spam email from entities impersonating domain
+
+            [CERT]      Public key information
+
+            [PTR]       A records in reverse IP->Name
+            [SRV]       Service locator records, used by clients to find services on local network
+                        (e.g microsoft env, active directory, SRV used so that clients know domain controller servers)
+
+            [DHCID]     Indicate what servers are running DHCP for automatic IP addr assignment
+
+            [DNAME]     Delegation name, supports more than one name 
+                        Differs from CNAME as it supports subdomains
+
+                    
+        "DNS Zones"
+            * Unit of division for the overall domain name
+            * Many env are v large, potentially millions of entries for that domain
+            * Leads to having subdomains, many zones!
+
+            ** Distinctly managed and segmented portion of of the DNS namespace
+            * Organised by separate admin or organisation
+            * Granular control, no single entity managed namespace
+
+            * Every zone must be contiguous:
+                There must be a parent
+                i.e mycompany.com and east.mycompany.com can be in the same zone
+                However, east.mycompany.com & west.mycompany.com could not be in the same zone without parent
+            
+            * Any given zone can contain many subdomains with varying depth, however must be contiguous
+
+        "Understanding DNS Zones"
+            * All information about each zone are stored in a DNS zone file
+            * Collection of all records for every domain and child domain within zone
+            * These are stored on every DNS server within zone
+
+            * Reverse lookup zone, make use of pointer records
+            * Allows reverse lookups to verify domain, reduce spam/ detect bots
+
+        "Host File"
+            * Small text file used by operating systems
+            * Still maps IP addr to hostnames
+
+            * Act as a local DNS service on host, incase you can't connect to DNS server
+            * It's a backup but doesn't include any mappings of interest
+            * However admins can create entries on systems regarded as critical
+
+            * Far too demanding to do this for every system, only mission critical
+            ** MUST BE CAREFUL! Host file is checked first before DNS server
+            * Any entry found in the host file will override DNS servers
+
+            * Windows, typically located in C:\Windows\System32\Drivers\etc
+            * Plain text file
+
+            * Upon receiving an IP addr via DHCP, receives IP of at least 1 DNS server
+            * Hence not much management required for host file
+            

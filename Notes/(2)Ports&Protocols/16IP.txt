@@ -1,0 +1,47 @@
+"IP Protocol Types"
+    * Transport protocol, the driver delivering mail
+
+    1.  "Transmission Control Protocol (TCP)"
+    * TCP grants QoS, assurances regarding packet loss
+    * Transport in TCP is not complete until packet received. (ACK)
+    * If no ACK, retransitted.
+    * Hence TCP is more reliable but slower
+    * File transfer
+
+
+    2.  "User Datagram Protocol (UDP)"
+    * UDP is faster, better for time-sensitive transmissions
+    * Less reliable than TCP
+    * Video streaming
+
+    3.  "Internet Control Message Protocol (ICMP)"
+    * Acts as a support to TCP/IP suite
+    * Acts as an error message standard
+    * Provides feedback on communications
+    * Decides what has gone wrong
+    * Network layer (layer 3) protocol, used by routers
+
+    ** ICMP supported by many devices
+    ** PING is a utility that is an implementation of ICMP, Packet Internet Groper, tests endpoints and provides performance info
+
+    4.  "Generic Routing Encapsulation Protocol (GRE)"
+    * Tunneling protocol developed by Cisco
+    * This is the encapsulation of various network layer protocols
+    * Example: VPN!
+    * Tunnels are stateless, it is transparent, once you connect via VPN you may as well be on the network
+
+    5.  "IP Security (IPSec)"
+        * Authentication, establish identities of parties
+        * Integrity, ensuring it is not tampered with
+        * Confidentiality, can't be viewed if intercepted (encryption)
+
+        * IP alone does not provide security
+
+        ^^^ These are done via:
+            1.  [Encapsulating Security Payload (ESP)]
+                Provides data integrity and encryption
+
+            2.  [Authentication Header (AH)]
+                Establishes identities of parties
+
+        

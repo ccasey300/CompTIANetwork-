@@ -1,0 +1,15 @@
+"Hybrid Topology"
+    * Combines 2 or more topologies (star, mesh, hub & spoke, etc.)
+    * By combining, gain redundancy, gain throughput, minimise cost
+    * Take advantage of benefits, mitigate disadvantages
+
+    "Advantages"
+        * Scalability
+        * Flexibility, control BW given to different parts of the network
+        * Simplifies troubleshooting, especially considering point to point links
+
+    "Disadvantages"
+        * Can be complex, tracking changes, important to follow best practices
+        * Expensive, >> devices = more traffic, therefore need devices that can handle this
+
+        

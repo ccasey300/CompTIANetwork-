@@ -1,0 +1,41 @@
+"Public Vs. Private IP Addresses"
+
+    "RFC 1918 (1996)"
+        * Public and private IPs proposed
+        * Category 1, LAN only, no external comms required
+        * Caegory 2, NOT V COMMON, still LAN but limited access to outside resources
+        * Category 3, internet access, public IP addresses
+
+    "PIv4 Addresses"
+        * Both public and private are used due to huge growth of internet
+        * 32 bits, therefore 2^32 addresses, 4 billion, not nearly enough!
+
+        * As a result, public addresses are used sparingly, private addresses at discretion of org
+        * Blocks of addresses reserved as Private
+        * Private addresses internally, prevents depletion of public address space
+
+        * 192.168... private addresses, never visible on public internet
+    
+    "Public Addresses"
+        * Visible on the internet
+        * Anywhere access
+        * Web servers requests, web server IP publicly available
+
+    "Private IP Address"
+        * No internet access
+        * Reserved IP addresses dedicated for internal LAN use only
+        * Multiple subnets, large network broken down for better management
+
+    "Public vs. Private"
+        * Public must be unique across entire public internet
+        * Private can be reused, internal network addresses
+
+    "Reserved Private Address Ranges"
+        1.  [Class A]       10.0.0.0 -> 10.255.255.255      8 bit subnet mask by default (255.0.0.0)
+            Accomodate v large networks
+        
+        2.  [Class B]       172.16.0.0 -> 172.31.255.255    16 bit subnet mask (255.255.0.0)
+            Medium sized networks
+        
+        3.  [Class C]       192.168.0.0 -> 192.168.255.255  24 bit subnet mask (255.255.255.0)
+            Small networks, home

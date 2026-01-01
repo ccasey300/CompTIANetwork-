@@ -1,0 +1,39 @@
+"Spanning Tree Protocol:"
+    * Implemented on switches to mitigate loops
+    * Looping: Packet loops around endlessly without reaching dest
+
+    "Why Spanning tree is necessary"
+        * Switches connected by a single cable represent a single point of failure
+        * Using more than one cable ensures redundancy
+        * Redundancy leads to loops!
+
+        ** E.g ARP broadcast, received and retransmitted over redundant cable, repeats, loop
+
+    "Why Loops Occur"
+        * Many Eth frames are broadcasts.
+        * Eth frames do not have a TTL! Endless in case of loop
+
+    "Spanning Tree mitigates Loops"
+        * Block certain interfaces to create a loop free topology
+        * Each switch with Spanning Tree enabled will send special frames to all other connected switcehs
+        * These are Bridge protocol Data Units (BPDU) includes a MAC addr of port and priority
+        * These two values are treated as a Bridge ID
+
+        * Priority values same on all switches by default (32,768)
+        * These can be changed
+        * MAC ensures uniqueness. Lowest value is considered root
+
+        [E.g]   
+        * 3 switches in a triangle topology
+        * Natually, redundant link.
+        * All priorities left the same, MAC address breaks the tie
+        * Lowest MAC becomes root.
+        * Root switch labels ports connecting to S2 & S3 as designated ports
+        * All other switches determine shortest path to route (direct connection), labels as root ports
+        
+        * With this in place, S2 & S3 determine they have lower priority
+        * If loop detected, STP on S2 & S3 shut down connections that are not to root
+        * This breaks the loop
+
+        ** This only happens if a loop is detected, otherwise shortest path is used
+        * Spanning Tree only deals with loops, otherwise direct transmission occurs

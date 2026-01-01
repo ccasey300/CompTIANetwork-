@@ -1,0 +1,30 @@
+"Guest Networks:"
+    * Network with its own SSID, not just a name
+    * Isolated from primary network within wireless configuration
+
+    * Internet access only
+    * Primary network not visible or available to guests
+
+    "Understanding Guest Networks:"
+        * They're just VLANs
+        * Any devices within VLAN can see eachother, but not those on other VLANs
+        * Guest SSID is associated with a VLAN number that is different to the primary network
+        * Naming is unimportant and they can be manually created
+
+    "Creating a Guest Network"
+        * If router supports it, likely preconfigured, turn it on
+        * This VLAN will only have internet access, no access to network
+        * Or you can create an intranet (network within a router), connect it to internet
+
+    "Captive Portals"
+        * Within businesses
+        * These portals are popups that ask to aggree to user agreement
+        * Piece of software that is branded for wireless network access
+        * Protects companies and users, internet access but not as secure
+        * Warnings that company is not responsible for users actions
+
+    "Key Advantages"
+        * Provide legal protection
+        * They can be used as pay walls for connection, donations
+        * Can be used for data harvesting, emails, track activity
+        * They can be used to advertise

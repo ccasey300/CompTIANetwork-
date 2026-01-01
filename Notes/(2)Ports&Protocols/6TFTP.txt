@@ -1,0 +1,32 @@
+"Trivial File Transfer Protocol:"
+    * Similar to FTP, except it uses UDP as transport protocol
+    * Faster, less reliable
+    * Transfers files to and from hosts, like FTP
+    * [port 69]
+
+    "Common TFTP Uses"
+        * Booting network
+        * OS network installation, post execution environment boot (pixie boot)
+        * In this case, hosts receive OS image from network, not from drive
+        * Device firmware updates
+        * Backup/ retrieval of device configuration
+        * Downloading executables directly onto a circuitboard
+
+        "WHY"
+            * Simplicity and speed. No login/ authentication/ access control
+
+        "How TFTP works"
+            * RRQ/ WRQ request sent (read/write)
+            * Receiving system sends ACK (in case of write), DATA packet (in case of read)
+            * Note we see ACK, even though UDP doesn't use them. TFTP is an application layer protocol
+            * Numbered data packets!
+            * Receiving system responds with numbered ACK packet response. Simiilar to TCP except application layer
+
+        "Key considerations"
+            * Limited functionality, where FTP not necessary
+            * Can still be slow despite UDP, especially when not used for intended purposes
+            
+        "Security Considerations"
+            * No encryption
+            * No server authentication, must limit content being accessed, no confidentials
+            

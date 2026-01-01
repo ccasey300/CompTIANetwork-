@@ -1,0 +1,44 @@
+"Wireless Surverys and Heat Mapping"
+
+    "Passive Sight Survey"
+        * Assess existing AP signal strength, interference and coverage
+        * Not concerned with the data, just signal itself
+        * Provide overall picture of RF (rad freq) characteristics
+
+    "Active Sight Survey"
+        * Network traffic patters
+        * We conenct to the AP and look at what's busy or not
+        * Throuhgput and packet loss
+        * physical rate, what freq are in use
+
+    "Predictive Sight Survey"
+        * For planning a wireless network
+        * No field measurement, usually done using software
+        * RF planning software
+        * Performed prior to implementation
+        * Floor plan essential
+
+    "Sight Survey Documentation"
+        * We put all of the above into documentation
+        * ACcuracy is crucial
+        * Regulatory requirements, signal may not be allowed to go outside building
+
+    "Sight Survey Report"
+        * Site maps
+        * Recommendations, where should APs be?
+        * Coverage, heat map of signal strength
+        * Capacity
+        * Potential interference
+
+    "Sight Survey Map"
+        * Looks at the location and considers materials (concrete, plaster, etc.)
+        * Gives signal strength heat map
+        * AP placement, strong and weak signals
+        * Existing network coverage and potential future coverage
+
+    "Cellular Site Survey Documentation"
+        * Recommendations may be limited
+        * Don't have control over where towers are
+        * However can choose the company based on needs
+        * Map different providers if possible
+        * Include coverage gaps and heat maps

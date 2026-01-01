@@ -1,0 +1,41 @@
+"Media Access Control Flooding (MAC Flooding):"
+    * Exploits MAC addresses, these exist on every single net interface
+    * [MAC] Burned in values that uniquely identify the interface
+            Never changes
+            2nd layer of OSI, data link, switches operate here
+
+    * Network data travels through switches
+    * MAC is included in every packet
+    * Therefore switch quickly learns where devices are
+    => Forwarding tables map certain systems to network ports
+
+    ** Remove need for broadcasts. Hubs always broadcast, switches don't 
+
+    "MAC FLooding Attacks"
+        * Flood MAC address tables with fake packets
+        * Packets include a different source MAC address
+
+        * The point is not to trick the switch, just to overwhelm it
+        ** We want to make switch table reach capacity, can't keep any more addesses
+
+        ** Once switch reaches capacity, goes into fail-open mode
+        [fail open mode]    Any new packets received are forwarded out of every port
+        * Attacker can view everyone's packets!
+
+    "Mitigation"
+        * Be proactive, monitor network regularly
+        * Amount of overall traffic is a giveaway
+        * No surefire cure to this
+
+        ** Port security, depends on switches you're using
+        * In most cases can limit number of addresses that can be added to table
+        * Or select specific number of addresses that shouldn't be overwritten
+            if switch begins to run out of space
+
+        ** MAC address filtering, only accept packets from list of known MAC addresses
+        * Others MACs will not be saved to the forwarding table
+        * However, extra admin effort as legitimate devices must be added continuously
+
+        ** Establish VLANs, on their own don't prevent or respond to MAC flooding
+        * Using them will isolate damage of successful attack to that VLAN
+        

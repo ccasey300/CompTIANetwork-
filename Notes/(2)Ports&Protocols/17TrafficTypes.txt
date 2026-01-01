@@ -1,0 +1,52 @@
+"Traffic Types"
+    * Different types of transmission methods over IP networks:
+        - Unicast
+        - Multicast
+        - Anycast
+        - Broadcast
+
+    * Specifically this refers to how a system sends outgoing packets, who receives them
+
+    "Unicast"
+        * Directed communication between two endpoints
+        * One sender, one receiver
+        * E.g printer, phone call
+
+        Transmissions:
+            - Primary LAN/internet method
+            - E.g website request from client to server, each session is unicast
+            - All LANs support Unicast
+            * Typically TCP due to ACK reliability
+            ** Casses A, B, C IPv4 addresses
+
+    "Multicast"
+        * One or more points sending to one or more points
+        * More common, one sender, many recipients
+        * Useful when distributing data to many clients
+        * E.g software updates
+
+        Transmissions:
+            * Same address format as unicast, different class
+            * Same packet to multiple client without address conflict
+            * Class D IPv4 addresses
+            * UDP more common, no need for connection
+
+    "Broadcast"
+        * One to many end points
+        * Information send to all destinations in a server
+
+        Transmissions:
+            * Used within most LANs
+            * Noisy, all devices receive broadcast
+            * E.g DHCP protocol, assigns IP addresses using broadcasts (client does not have IP addr yet)
+            * Not every system needs to process transmissions
+
+    "Anycast"
+        * Networking address & routing method that uses selective routing.
+        * Incoming transmissions routed to any host that is capable of processing
+        * E.g CDNs, same content on multiple servers, closest one processes request.
+        * E.g cloud environments with end points that are very spread out
+
+        
+        ** Type of tranmission method is almost always defined by the application, not configured by administrators
+        

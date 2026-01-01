@@ -1,0 +1,37 @@
+"On-Path Attacks"
+    * Attackers place themselves between devices
+    * Often between browser and site
+
+    * Steal data or impersonate agents (by modifying data to look like client/server)
+
+    * Target email, DNS lookups, public WiFi
+
+    * V similar to a man in the middle attack, this is a form of MITM
+    * Attacker is in a position to intercept data
+
+    * Whereas MITM may involve luring a target into e.g Evil twin in order to intercept
+
+    * On path attacks are a subset of MITM, but they are on the pathway
+
+    "Email Hijacking"
+        * Attackers insert themselves between email server and client
+        * Monitor and/ or modify email comms
+
+        * Some messages are valuable, e.g modifying electronic transfer recipient
+
+    "Public WiFi Risks"
+        * Cloned WiFi networks, similar to evil twin
+        * Also uses MITM approach to monitor/capture traffic
+        * More sophisticated approaches include evil clones of popular websites (amazon, steal credit card info)
+
+    "Mitigations"
+        * Use encryption, SSL/ TLS. Only visit secured websites (https, lock icon)
+        * Websites with lock icon indicates authentication certificate, verify they are who they say they are
+        (click to see details and verify entity and CA)
+
+        * Secure Multipurpose Internet Mail Extensions (S/MIME)
+        * USes certificates and key exchanges to add digital signatures
+        -> Only intended recipients recieve email, error thrown if data is manipulated
+        (Any modification will immediately invalidate key)
+
+        * Use VPN, establish encrypted tunnel

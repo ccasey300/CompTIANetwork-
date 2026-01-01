@@ -1,0 +1,68 @@
+"Ports and Protocols"
+
+    1.  "File Transfer Protocol (FTP), Secure FTP (SFTP)"
+        * Fast and robust, supported by every platform
+        * Works over TCP/IP connections
+        * Client-Server model (TCP)
+        * Log on or connect annonymously
+        * Port 21 (TCP) or sometimes port 20
+
+        "FTP Channels"
+            * There are 2: 
+                - Command channel (21)
+                - Data channel
+
+        "FTC Modes:"
+            - Active mode:  2-way communications, server listens for repsonses (port 20)
+            - Passive mode: Communications one way, client informs server, nothing requested from server (any port)
+
+        "Establishing FTP connection:"
+            * By using the command line
+            * By using a web browser (slow)
+            * FTP client (dedicated, GUI, faster)
+
+        "Features"
+            * Large file transfer
+            * Workflow improvement, resume transfers
+            * Scheduled transfers
+            * Connections automatically reconnect & resume
+
+    2.  "Secure File Transfer Protocol"
+        * Secure file transfer
+        * Runs over SSH
+        * Supports SSH functionality (auth)
+        * Runs over port 22 (same as SSH)
+
+    3.  "Secure Shell (SSH)"
+        * More common in Linux/Unix but included in Windows also
+        * Used to provide secure access, remote commands
+        * Also automeated file transfers & network infrastructure management
+
+        * Encrypts all communications client to server
+
+        "Establishing an SSH connection"
+            * Command line, target IP
+            * SSH-client
+            * Port 22 by default
+
+            * [ssh]         Access help page
+            * [ssh server.example]  Passes identity, checks permission, establishes connection
+            * [ssh user@server.org] Specify user also if your machine does not have permissions
+            * [ssh server.org ls]   Print directory contents
+            * [sshd]                Initiates service on local server
+            * [ssh-keygen]          Generate public key pair for authentication
+            * [ssh-copy-id]         Installs SSH key on server as authorised key, don't need password for each login
+            * [ssh-agent]       Helper program to track users and passwords (like browser saving pass)
+            * [ssh-add]         Prompts user for private key/ password and adds to list ^
+            * [scp]             Secure file transfer between users on network
+            * [sftp]            Also for secure file transfer using sftp, howver more functionality than scp
+
+        "SSH Encryption"
+            * Symmetrical keys, shared secret key on both systems, same key to encrypt/ decrypt
+            * Not as secure as Asymmetrical keys (public private), different keys, both needed to encrypt
+            * [hashing] Mathematical algorithm that converts any data into a unique string, irreversible 
+
+        "SSH Security Considerations"
+            * Proper file control, monitor keys
+            * Exposed credentials, especially in source code of applications
+            * Key management, rotation, changed, removal.

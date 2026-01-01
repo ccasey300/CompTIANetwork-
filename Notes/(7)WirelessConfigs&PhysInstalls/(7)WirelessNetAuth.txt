@@ -1,0 +1,39 @@
+"Wireless Network Authentication:"
+    * [Authentication]      Process of ensuring individual connecting to network is who they say they are
+    * Can be done using pre shared keys
+    * PSK is a code that is shared with users wishing to connect to network
+    * Security method, secures connection between client and access point
+
+    "WPA with PSK"
+        * Security protocol that encrypts conenction between client and AP
+        * Uses PSK to encrypt connection, longer the key more secure encryption
+        * Passphrase, typically something easy to remember
+        * Used to encrypt and decrypt data
+
+        * Uses AES for encryption. 
+        * Passphrase is used to salt encryption key, therefore unique to that connection
+        * Passphrase should be kept secret by users
+        * WPA 2 & 3 support PSK
+
+    "WPA2 and WPA2 with PSK"
+        * These two work together, two different protocols:
+            [WPA2]              Used to encrypt
+            [WPA2 with PSK]     Used to authenticate (knowing the secret authenticates you)
+        
+    "WPA-Enterprise"
+        * Uses a server, users enter login credentials 
+        * IEEE 802.1X RADIUS server, passes credentials to authentication server
+        * If credentials correct, allow connection and create unique encryption key for that individual
+        * Each individual has a unique key
+        * Individual and central WiFi access control
+        * More complicated to setup, larger enterprises
+
+        * Requires RADIUS server, extra expense
+        * Uses Extensible Authentication Protocol (EAP)
+        * EAP passes credentials to radius server, also can accept smart cards, numbers that randomly rotate
+        * Creates an encrypted tunnel between device and network
+
+        * WPA2 Enterprise and WPA3 Enterprise both available
+        * More secure due to individual encrypted channels, as well as user based credentials
+        * Each individuals session uses different encryption tunnel
+        * Hence one compromise does not mean all sessions compromised

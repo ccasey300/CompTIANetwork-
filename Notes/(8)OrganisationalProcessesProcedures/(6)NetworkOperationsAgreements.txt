@@ -1,0 +1,27 @@
+"Network Operations Agreements"
+
+    * Documents typical within organisations
+
+    "Non Disclosure Agreement (NDA)"
+        * Legally binding contract
+        * Protects intellectual property/ sensitive info
+
+        1.  Involved Participants
+        2.  Duration of agreement
+        3.  What's considered confidential
+        4.  Exclusions
+
+    "Service Level Agreement (SLA)"
+        * Service provider and customer
+        1.  Objectives, what's covered
+        2.  Responsibilities (customers and provider)
+        3.  Scope, how far reaching is it? Data storage/ connections
+        4.  Performance metric, e.g availability for data storage
+        5.  Penalties, particularly for provider
+
+    "Memorandum of Understanding (MOU)"
+        * More informal, introductory
+        * Helpful for establishing official partnerships
+        * Not necessarily legally binding
+        * Precursor to legal agreements
+        * Define goals and responsibilities

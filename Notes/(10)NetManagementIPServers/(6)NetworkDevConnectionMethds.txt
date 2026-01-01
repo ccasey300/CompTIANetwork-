@@ -1,0 +1,49 @@
+"Common Network Device Connection Methods:"
+    * Common methods for connecting to network devices for configuration
+    1.  Console connections
+    2.  Graphical User Interface (GUI)
+    3.  Secure Shell (SSH)
+    4.  Application Programming Interface (API)
+
+    "Console"
+        * USing a direct cable connection to the device
+        * Ie serial cable connects laptop to device
+
+        * USed for initial config or device recovery or when network down
+        * Console refers to your PC, your system acts as a physical console to configure device
+        * (Internal software governs settings, controlled by your device)
+
+        ** Command Line environment, pass commands or choose options from menus
+
+    "GUI"
+        * Typically implemented through HTTP
+        * Use a browser/ dedicated software to configure device
+        * Provides a more user friendly interface
+        * Admins typically don't need a physical connection, both devices need to be on same Eth network
+        * More convenient than console connection, GUI may not provide access to all config options
+        * More advanced settings likely need console
+
+    "Secure Shell"
+        * Protocol used to remotely connect to network systems/ devices
+        * Send secure commands over otherwise insecure network
+        * Enryption and authentication
+
+        * Commonly used for remote server management, file transfers, infrastructure management
+        * SSH can be used over standard ETH connection
+        * Hence, no need for physical connection
+
+    "Using SSH"
+        * Accessible, linux and MAc and new windows have it pre instsalled
+        * May need to download an SSH client for older windows
+
+        * Similar to console connections, command line environment
+
+    "API"
+        * Enable software components to communicate
+        * Use specific sets of definitions and protocols
+
+        * Allows development of your own software to configure
+        * Custom/ standard configurations needed
+
+        * E.g at an ISP, specific troubleshooting sequences, easier to implement by custom interface
+        

@@ -1,0 +1,71 @@
+4.  "Telnet Application Protocol"
+    * One of earliest remote login protocols
+    * Provides terminal sessions to remote host
+    * TCP port 23
+    * Device-dependent
+
+    * Used to manage devices/ applications without GUI
+    * Easily accessible, built into most OSs
+    * Telnet passes commands & results to and from servers
+    * Used to be mainframes, 'dumb terminals' would connect and communicate using Telnet
+
+    "Telnet Uses"
+        * Not v common, more robust options available
+        * Database access
+        * Server-based applications
+        * Network device configuration (routers don't have interface)
+
+    "Essential Telnet Commands"
+        [telnet hostname]           Connect to remote device
+        [telnet IP PORT]            Connect 
+        [?]         Help menu
+        [close]     End session
+        [logout]    end session
+        [display argument]  Diplay params for current connection
+        [open hostname]     Build additional connections to current host
+        [quit]              Kills all connections
+        [send argument]     Send telnet character strings to a host
+        [set argumemt]      Change connection params
+        [unset]             Load predefined connection params
+
+
+    "Advantages and Disadvantages"
+    +++
+    * Versatile
+    * Cross platform
+    * Variety of targets
+
+    ---
+    * Unencrypted
+    * Security vulnerabilities
+    * Limited use these days
+
+ 
+5.  "Simple Mail Tranfser Protocol (SMTP)"
+    * Standard protocol for sending emails
+    * Simplified communication between mail servers
+    * USED FOR SENDING! Not for receiving
+
+    * Incoming messages are handled by: 
+    Post office Protocol (POP) & Internet Message Access Prot (IMAP)
+
+    * SMTP = outgoing email prot. POP,IMAP = incoming email protocol
+
+    [port 25]   Can vary, especially in home user example
+    [port 2525]
+    [port 465, 587]     Secure examples, particularly 587 (auth required)
+
+    "Advantages of SMTP"
+        * Simplicity, availability
+        * Reliability
+        * Ensured delivery, queued messages and retry
+        * Multiple outgoing server support, primary and alternates
+
+    "Disadvantages"
+        * Not secure, prone to intercept and spoof, content of message
+        * Limitations on what you send out (attachments, recipients)
+        
+    "Characteristics"
+        * [Handshake] each email server agree on parameters, therefore reliable
+        * [Message transfer] uses multiple different SMTP commands to indicate SENDER, RECIP, ATTACH, etc.
+        * [Closes connection] not vulnerable to being taken over

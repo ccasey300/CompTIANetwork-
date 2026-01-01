@@ -1,0 +1,39 @@
+"Network Change Management"
+    * Standardise the change process
+    * Minimal disruption, avoid errors
+
+    * Can be manual, pen and paper
+    * Or can be automated, software appplications notify necessary individuals
+    * Network config must be consistent and well understood
+
+    * Closely linked to configuration management
+    * Focus on monitoring and management of network devices
+    * Ensure continued, uninterrupted running of network
+
+    * Network configuration settings can affect:
+        - Flow of traffic
+        - Operation of network
+        - Control of network
+
+    * Misconfig can affect availability, devices go down
+    * Also allow unauthorised individuals access
+
+    "Network Change Management Process"
+        * Develop and document security policy
+        * Policies should list industry best practices
+        * Parties responsible for changes should be listed
+            * Determine change request process, document it
+            * This is where automated software helps, sending notifications to change advisory board
+        * Defines implementation process
+        
+        * Identify troubleshooting and rollback process
+            * Again, automated tools help here
+        * Create automation and integration processes to streamline auditing changes & risk analysis
+
+    "Challenges and Considerations Associated with Change"
+        * Security, not tracking changes can lead to incosistent config
+        * Service disruptions, lost productivity and revenue, reputation
+        * Troubleshooting, inconsistent config can lead to difficulties
+        * Rollback and backup, takes valuable technical expertise away from other tasks
+        * Human error, software solves
+        * Compliance, manual config can lead to non compliant

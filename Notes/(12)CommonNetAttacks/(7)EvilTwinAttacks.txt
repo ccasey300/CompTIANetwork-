@@ -1,0 +1,38 @@
+"Evil Twin Attacks:"
+    * Connection to a rogue WiFi network, setup by attacker to pose as legitimate
+    * Implemented in public places, no security on these wifi networks
+
+    * Man in the middle, goal of attacker is to route traffic through fake router and capture data
+    * Increasingly common due to ease of implementation and growing number of public networks
+
+"How Evil Twin Attacks Work"
+    * Appropriate and ideal location
+    * Creates a WiFi access point using the same SSID service set identifier
+    * Users will see two separate networks with same name, can't tell what's real
+
+    * Attacker may use a different but similar name, e.g Terminal2Airport
+
+    * Entice users by positioning themselves close to them, strong signal
+
+    * May use an evil portal, mirrors that of the legitimate network
+    * Now attacker can capture credentials!
+
+    * Keystrokes, logins, general browsing can be captured by attacker
+    * Malware injection is possible by an advanced adversary
+
+"Mitigations"
+    * Avoid public WiFi, especially if no password is required
+    * Create your own hotspot instead
+
+    * Disable auto connect, Evil Twin networks use same SSID!!!
+    * Pay attention to warnings on your device
+
+    * Avoid logging into private stuff (bank) over public network
+
+    * Use MFA, e.g SMS. Attacker can't access stolen credentialed account without code
+    
+    * Only access secure websites (HTTPS), credentials are encrypted at the device before traversing network
+
+    * Use antivirus antimalware software
+
+    * Use a VPN, all traffic secured 

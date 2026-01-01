@@ -1,0 +1,100 @@
+"OSI Lab:"
+    Exercises:
+        1.  OSI Model Layers 1, 2, and 3
+        2.  OSI Model Layers 4 and 5
+        3.  OSI Model Layer 6
+        4.  OSI Model Layer 7
+
+    "Notes on Topology"
+        
+        ACIDC01 - Windows Server 2022 - Domain Controller
+        ACIDM01 - Windows Server 2022 - Domain Member Server
+        ACIWIN11 - Windows 11 PRO - Domain Member Workstation
+        ACIALMA - Alma Linux 9.3 - Stand-alone Linux Workstation
+        ACIPFSENSE - PFSense v2.7.2 - Virtual Router
+
+
+    "Exercise 1"
+        * Layer 1 is: responsible for transmitting raw data signals over the physical medium
+        * Layer 2 is: handles the data frame’s transmission between adjacent network nodes, addressing issues such as error detection and correction
+        * Layer 3 is:  focuses on routing and addressing, determines optimal path, makes sure reaches correct dest.
+
+        1.  "Examine a NIC (Network Interface Card) at layer 1"
+            * Right click windows icon > Device manager
+            * [ipconfig]    displays the current TCP/IP network configuration of a network interface
+                Physical address = MAC
+
+            * [ARP Table (layer 2)] maps IP addresses to corresponding MAC addresses within a local network
+            
+            [arp -a]            displays ARP cache, Layer 2 addresses (MAC addresses) associated with IP addresses on the local network
+            [ipconfig /all]     information about network adapters, adapter's MAC, 
+
+            * Next, want to examine the IPv4 routing table, layer 3
+            * how IP packets should be forwarded, including destination networks, subnet masks, gateway addresses, and interface indexes
+            [route print]
+
+
+    "Exercise 2: OSI layers 4 and 5"
+        * Layer 4, Transport Layer: 
+            * ensures reliable data delivery by handling segmentation, acknowledgment, and reassembly of data packets, 
+            * implementing flow control and error recovery mechanisms
+            [TCP, UDP]
+
+        * Layer 5, Session Layer:
+            * establishes, maintains, and terminates sessions between applications
+            * coordinating communication by managing session establishment, synchronization, and data exchange
+
+        "Task 1: Observe a TCP connection using WireShark"
+            * Wireshark is a network protocol analyzer
+            * capture, inspect, and analyze network traffic in real tim
+
+            1.  Open wireshark
+            2.  click on ethernet
+            3.  Open terminal, nmap -Pn 192.168.0.4
+            4.  Stop capturing packets, apply fliter tcp.port == 22
+            
+
+        "Task 2: Use WS to follow a TCP stream"
+            * Involves reconstructing and displaying the entire conversation between the client and server
+            * Right click on a TCP packet, select follow>TCP packet
+
+
+    "Exercise 3: Layer 6 Presentation"
+        * formatting, encryption, and compression of data exchanged between networked devices
+        
+        "Task 1: Perform File compression and encryption"
+            * Use [dir] to display info about directory, includes size of files
+            * Right click on file, compress to ZIP
+            * Right click on ZIP> Properties > Advanced > Encrrypt contents...
+
+
+    "Exercise 4: Layer 7 Application"
+        * provides network services to the application
+        * wide range of protocols and functions necessary for communication between applications
+        * email, web browsing, file transfer, and remote access
+
+        "Task 1: Use NSLookup"
+            * Queries DNS servers to find info on IP and domains
+            * record types: A (IPv4 address), AAAA (IPv6 address), MX (mail exchange), and NS (name server) records
+            1.  [nslookup acidc01]  resolve the hostname "acidc01" to its corresponding IP address.
+            2.  [nslookup -type=NS] [aciplab.com]   Queries DNS servers for the authoritative name servers responsible for the domain "aciplab.com". 
+
+
+
+    "Review Questions"
+        1.  Which layer of the OSI model is responsible for the transmission of raw data signals?
+            Physical Layer
+
+        2.  Which OSI model layer is responsible for the formatting, encryption, and compression of data exchanged between networked devices?
+            Presentation Layer
+
+        3.  Which OSI model layer manages the establishment and termination of connections?
+            Session Layer, 5
+
+        4.  Which OSI model layer does nslookup operate at?
+            Layer 7, Application layer
+
+        5.  Which layer of the OSI model is responsible for determining the path packets will take across interconnected networks?
+            Layer 3 Network Layer
+
+        

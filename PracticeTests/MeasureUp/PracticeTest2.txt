@@ -1,0 +1,288 @@
+"Questions I got wrong out of 100"
+
+1.  Which Statement describes SDN
+
+Answer: [Control plane is decoupled from data plane]
+Why:    "SDN has 3 layers, application, control & data layers"
+        "Control plane is decoupled from data plane. Traditionally, control and data layers are tied closely"
+        "Traditionally these are both managed by the device, SDN abstracts network management from hardware"
+
+
+2.  Which network device uses ASICs to handle packet switching for inter VLAN comms?
+
+Answer: [L3 Switch]
+Why:    "Inter VLAN suggests network layer"
+        "L3 Switches use Application Specific Integrated Circuit (ASIC) to perform packet switching"
+
+
+3.  VoIP choppy and sometimes drops. How to troubleshoot?
+
+Answer: [Check client's RSSI]
+Why:    "Troubleshooting, therefore can't be other options"
+        "Relative Received Signal Strength is a measure of how well a client can hear a wireless access point"
+
+
+
+4.  Primary benefit of Power distribution Units in data centres?
+
+Answer: [Remote switching for equipment reboots]
+Why:    "PDUs can be controlled remotely. Often connected to Uninterruptable Power Supply (UPS)/ generator"
+        "PDUs not responsible for over voltage regulation, this is done by UPS"
+
+
+5.  Server hardening
+
+Answer: [Bring patches up to date, Disable unused ports]
+Why:    "Disabling ports reduced number of attack paths. "
+        "Stopping a service is temporary, will start up on reboot"
+        "Update firmware/ patches is typical in hardening"
+
+
+6.  Company wants redundant interconnections. What topology should be used?
+
+
+Answer: [Mesh]
+Why:    "Each node in network is connected to every other node"
+        "Star topology based on a central device, single point of failure and not much redundancy"
+        "Bus netowrk offers 0 redundancy"
+        "Ad hoc is a wireless topo called computer to computer. Allows two devices to communicate directly, no need for AP"
+
+
+7.  Engineer needs to be able to identify LAN anomalies (performance and availability). What's first?
+
+
+Answer: [Create network baselines]
+Why:    "First step in identifying anomaly is to know baseline"
+
+
+8.  Wireless controller must allow auth of devices that can't use EAP. Once config, must be automatic auth. Unauth shouldn't be allowed to access resources
+
+Answer: [PSK authentication on controller]
+Why:    "WPA2-PSK useful where clients can't use EAP (Extensible Authentication Protocol)."
+        "Certificate based authentication is facilitated by EAP"
+        "802.1x doesn't support PSK, requires EAP"
+
+9.  Admin connecting top of rack switches together in a MESH TOPO. What's needed to prevent errors?
+
+Answer: [Spanning Tree Protocol]
+Why:    "STP ensures a loop free topology. Shuts down redundant links in the case of loops"
+
+
+10. Solution doesn't work, what should they do>
+
+Answer: [Escalate]
+
+
+11. How to disttribute user requests amongst all servers in a farm?
+
+Answer: [load balancer]
+
+
+12. Max length for Cat 7 cable?
+
+Answer: [100m]
+
+
+13. Duplicaet IP Addresses are shown in messages. What is liekly the cause?
+
+Answer: [Rogue DHCP server]
+why:    "Rogue device offers up IPs that are previously handed out by legitimate DHCP server"
+        "Exhausted IP address space results in device configuring itself with APIPA (Automatic Private IP Addressing)"
+
+
+
+14. Private IP addr ranges
+
+Answer: [10.0.0.0 -> 10.255.255.255]
+        [172.16.0.0 -> 172.31.255.255]
+        [192.168.0.0 -> 192.168.255.255]
+
+
+15. Technician needs to determine is connection between client and server is active as well as port.
+
+Answer: [Netstat]
+        "Netstat provides information about active connections on a node"
+        "route is used to view and modify routing tables, not applicable"
+        "tracert not used as it traces the path of a packet from src to dest"
+        "ARP not used, displays ARP cache"
+
+
+16. Correct URL sends to incorrect IP addr
+
+Answer: [DNS poisoning]
+
+
+17. Port 80 = HTTP
+
+Answer: [Must be browser]
+
+
+18. Issue
+
+Answer: [Come up with a theory before plan of action]
+
+
+19. Slow data transfer from SaaS. What should be done?
+
+Answer: [Check BW]
+
+
+20. Ramifications of allowing inbound port 3389 on NAT gateway
+
+Answer: [Attackers can brute force]
+
+
+21. During DDoS, admin cannot access router. How to solve for future?
+
+Answer: [out of band management]
+
+
+22. Reduce Electrostatic discharge
+
+Answer: [Humidity 40-60%]
+
+
+23. Main concern of exceeding bend radius for optic fibre?
+
+Answer: [Attenuation, signal loses strength during traversal]
+
+
+24. Limitations of Vswitch
+
+Answer: [Network traffic can't flow between two Vswitches on same host]
+
+
+25. Virtual firewall, needs 3 interfaces, what needs to be deployed?
+
+Answer: [vNIC]
+
+
+26. Transfer rates slow from a server in diff VLAN, misconfig parameter on switch?
+
+Answer: [Duplex]
+
+
+27. Hosts file modified on a PC, what attack?
+
+Answer: [DNS Poisoning, remember hosts file is same as DNS but local]
+
+
+28. Best tool for determining services/ applications are responding?
+
+Answer: [port scanner]
+
+
+29. Which Routing protocol requires each node to built a complete network map?
+
+Answer: [OSPF]
+"OSPF is a link state routing protocol. routers share link state data with neighbours, then OSPF used"
+
+
+
+30. Which OSI layer MAC addresses?
+
+Answer: [Data link layer (2)]
+
+
+31. New router insstalled, load blaancing. What should be used as Default gateway
+
+Answer: [Virtual IP]
+"Virtual IP is one that is shared betweeen devices running the same dedicated protocol"
+
+
+32. Email security
+
+Answer: [enable transport encryption on port 587]
+
+
+33. CLoud services, company responsible for OS and server applications
+
+Answer: [IaaS]
+"Cloud provider maintains infrastructure.
+PaaS would involve 3rd party maintaining OS and evyerthing aside from platform"
+
+
+34. Loss of connectivity with router, logs show AS, EGP & TCP port
+
+Answer: [BGP (Border Gateway Protocol)]
+"As number, EGP and TCP port identify BGP"
+
+
+35. PC1 didn't receive IP from DHCP server
+
+Answer: [IP helper address on local router]
+"IP helper, also known as DHCP relay, forward DHCP packets. Needed when DHCP server is not on same network"
+
+
+
+36. Site to Site VPN, maximum security required, what protocols?
+
+Answer: [AES & SHA512 for hashing]
+
+
+37. Admin can't modify items remotely within AD using LDAP application. What protocol should be allowed?
+
+Answer: [LDAPS uses port 636]
+
+
+
+38. What routing protocol is considered exterior?
+
+
+Answer: [BGP]
+
+
+39. Remote users, need a protocol to connect from either system and provide commands. Cross platform linux & Wind
+
+Answer: [VNC (Virtual Network Computing)]
+"SSH AND TELNET DO NOT PROVIDE GUI!"
+"RDP PROPRIETARY TO WINDOWS"
+"VNC is cross platform, provides a GUI, same screen for both clients"
+
+
+40. Deploying a WLAN, need 80MHz BW
+
+Answer: [802.11ac]
+"So does 802.11ax"
+
+
+41. Admin changes ID on a switch's native VLAN to stop what attack?
+
+Answer: [VLAN Hopping]
+
+
+42.
+
+Answer:
+
+43.
+
+Answer:
+
+44.
+
+Answer:
+
+45.
+
+Answer:
+
+46.
+
+Answer:
+
+47.
+
+Answer:
+
+48.
+
+Answer:
+
+49.
+
+Answer:
+
+50.
+
+Answer:

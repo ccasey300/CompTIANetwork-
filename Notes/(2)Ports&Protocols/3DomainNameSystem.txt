@@ -1,0 +1,48 @@
+"Domain Name System (DNS)"
+    * Primarily responsible for translating domain names into IP addresses.
+    * Eliminate need to memorise IP addresses, domains are easily searched.
+    * However TCP/IP protocol requires IP addresses.
+
+    * Not only used for internet, also for devices within your network. 
+        -> E.g printer, don't know IP but know name
+
+    "DNS Servers"
+        * [DNS recursor]        THE DNS server... system that answers your request, ultimately satisfies 
+        * [DNS root namesever]  Queried if recursor doesn't know, starting point for search
+        * [TLD nameserver]      Responsible for the TLD, most generalised part of the domain (.com)
+        * [Authoritative nameserver] Where a company registers a domain, TLD becomes aware
+
+    "How it works?"
+        * DNS recursor breaks down domain into components of namespace
+        * Root server is preconfigured, starting point for search, contacts TLD nameserver
+
+    "Recursive vs. Authoritative Servers"
+        * OUR server, beginning of query, asks recursive server to locate the authoritative server
+        * Recursive issues requests to authoritative...
+        * Tracks down DNS record
+
+        VS.
+
+        * Authoritative is where query ends
+        * Holds and is responsible for DNS resources
+        * Responds with queried resource record
+        * Authoritative source of DNS records
+
+    "DNS Lookup Process"
+        1.  Client queries DNS resolver/ recursor www.example.com
+        2.  DNS resolver queries root server, (preprogrammed into our server)
+        3.  Root server replies, sends a referral to a TLD server for the .com portion
+        4.  Our server contacts TLD, TLD responds with register for authoritative server
+        5.  Contact authoritative server for example.com, passes IP address to resolver
+        6.  Resolver passes IP back to our machine, machine sends request to the IP
+
+    "DNS Queries"
+        * [Recursive query] Definitive answer returned
+        * [Iterative]       Requires additional query
+        * [Non-recursive]   Request is made directly to authoritative domain (e.g within organisation premises)
+
+    "DNS Caching"
+        * Reduce number of queries
+        * Browsers cache resolved addresses
+        * OS also caches these addresses
+        

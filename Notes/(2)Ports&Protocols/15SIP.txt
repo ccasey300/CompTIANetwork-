@@ -1,0 +1,21 @@
+"Session Initiation Protocol (SIP)"
+    * Used for real time communications, video conferencing, VoIP, instant messaging
+    * Developed with real time in mind
+
+    "Session Attributes"
+        * User capabilities, whether its possible to do what user wants to do
+        * Session setup, make sure participants are connected
+        * Session management, controlling comms across all end points, users can come and go
+        * User availability, controls aspects like user status
+        * User location, display location of user
+
+    "How SIP works"
+        * Similar to HTTP. Request response protocol
+        * SMTP. Uses messages, not data stream. However, instant messaging vs email
+
+    "SIP Requests"
+        * INVITE, invites to attendees
+        * BYE, ends call
+        * UPDATE, change status of user
+        * ACK, user acknowledges e.g becoming presenter
+        * CANCEL, cancels such a request

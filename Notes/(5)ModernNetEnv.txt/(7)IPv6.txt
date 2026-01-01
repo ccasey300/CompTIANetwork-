@@ -1,0 +1,39 @@
+"IPv6 Addressing:"
+    * Newest form of IP addressing, previous was IPv4
+    * IPv4:     [32-bit addresses]
+    * IPv6:     [128-bit addresses]
+
+    ** Previously NAT and private IP addresses were used to address depletion of IPv4
+
+    * IPv6 uses colon separated hexadecimal notation
+    * Newer than IPv4, still being adopted
+
+    "OSI Model"
+        * Sits at network layer
+
+    "Addressing"
+        * Eight hextets separated by colons 
+        * Uses values from 0-f (f is 15)
+        * E.g fe80::69e8::36a8::269e::fccf%24
+            => To indicate subnet mask in IPv6:
+            /24 means 24 bits in the subnet mask
+
+    "Subnet Mask"
+        * Define which part of address is network vs. host
+        * When a router is making a decision about traffic, if outside network, router only looks at network portion
+        * IPv6 uses CIDR notation
+
+    "Configuring IPv6 on Windows Server"
+        * Very similar to IPv4
+        * Default gateway appears much shorter than host address
+            => :: indicates that the interceding numbers are 0s
+
+    "ipconfig /all"
+        * Contains IPv6 information, even if IPv4 is used
+        * [Link Local IPv6 addr]      Automatically configured address, every workstation running IPv6 stack gets one
+        * This allows computer to communicate with others on the local link
+        => Used to obtain an IP from DHCP server
+
+        * IPv6 can get network configuration without broadcasting!
+            ** Direct connection to router through link local, get IP addr
+            * Less noisy traffic

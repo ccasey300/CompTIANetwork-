@@ -1,0 +1,346 @@
+"Cloud Computing"
+
+    "Network Security Groups and Security Lists"
+        * NSGs used for securing resources and access.
+        * Remember all resources exist on subnets in a virtual network.
+        * Communication through subnets done through routing, hence can use filters to block/allow
+
+        * NSG is a group of resources with a similar security posture (web servers)
+        * Apply an access group to the NSG by firewalling. Two parts:
+            1.  Virtual Network Interface Card (VNIC)
+                * Connects resources to the network.
+                * Group allows us to apply rules to the NIC!
+            
+            2.  Security rules
+                * Applied directly to VNIC
+
+        "Resources in NSGs"
+            * Compute instances     Where the application is running (VM)
+            * Database systems 
+            * Load balancers
+            * Autonomous Databases  (Not directly connected to application)
+        
+            * All resources are grouped based on security commonalities
+
+        "Security Lists"
+            * Similiar to NSGs, they are virtual firewalls, ingress and egress
+            * However, the security rules chosen here apply to ALL devices on the subnet (not just group)
+            * Also used at packet level (less intelligent than NSG)
+
+    "Cloud Gateways"
+        * Cloud resources exist on a private network within cloud provider
+        * Gateway connects these private networks to the outside network, allowing access
+        * Set up by the provider, therefore horizontally scaled (available throguhout entire net infrastr)
+        * Redundant, multiple locations
+        * Highly available, connection is high speed, can handle IPv4 / IPv6
+
+        ** Cloud gateways allow public subnet resource to connect to the internet
+        * Requires public IPv4 / IPv6 address.
+
+        * Automatically creates a target in VPC route tables for routable traffic
+        * Performs NAT translation for IPv4 traffic
+
+        "Outbound connections"
+            * Connecting to the internet.
+            * Connect to another VPC
+            * On premises network
+            * Cloud provider networks
+
+        "Inbound Connections"
+            * Unsolicited connections are refused (stateful) inbound must be a result of outbound
+            * Address translation for solicited connections
+            
+        "Cloud NAT types"
+            * Public        Connects inside network to e.g internet
+            * Private       Perhaps two cloud providers using same subnet numbers, avoid routing problems using translation
+
+        "Advantages of Cloud NAT"
+            * Availability
+            * Performance, high speed connections
+            * Security, not allowing unsolicited inbound connections
+            * Scalability, 1 external IP serves up to approx. 64,000 connections (number of ports)
+            * Monitoring built in as part of service.
+            * Logging, part of cloud provider service, functions provided by cloud across all instances
+
+
+
+
+        "Connecting Methods in Cloud Computing"
+            * ISP can provide dedicated bandwidth between you and cloud
+            * VPNs      Used to provide connection, more predictable
+            
+            * Direct connect cost, obv is going to be higher, guaranteed bw
+            * Data center charges for cross connect
+            * Cloud provider charges for port
+            * Most providers allow unlimited transfers, you pay for bw
+
+            "Cost considerations"
+                * Scale
+                * Amount of data
+
+
+
+
+        "Public Cloud Architecture"
+            * PC offers infrastructre, resources, applications and storage
+            * However these are shared between other tenants
+            * Storage is private among users, however networking resources shared amongst users
+
+            * Provide diverse services:
+                - Basic computing resources
+                - Fully formed application
+                - Used to combine enterprise workloads, multiple cloud resources for different needs
+
+            "Features of Public Clouds"
+                * Self-service, on demand, pay per use
+                * Resource pooling, only use what you need (vs private infrastructure left idle)
+                * Highly available and resilient
+                * Scalability, takes minutes to increase capacity
+                * Metering
+                * Security
+
+            "Services offered by Public Cloud"
+                * Infrastructure as a Service (IaaS)    Just getting computing/networking resource
+                                                        Client responsible for config
+
+                * Platform as a Service (PaaS)          Similar, already have OS installed and maybe tools
+
+                * Software as a Service (SaaS)          Fully fledged product, e.g weather widget incorporated in website
+
+            
+            "Public Cloud Advantages"
+                * Cost savings, particularly small to medium companies
+                * Scalability, simply request more or less
+                * Less wastage vs owning the hardware
+
+            "Disadvantages"
+                * Limited privacy & security control, someone else has your data
+                * Limited flexibility among cloud developers
+
+
+
+        "Private Cloud Architecture"
+            * Cloud environment setup in an organisations own data centre
+            * Applies to v large organisations, trying to better utilise equipment they own
+            * Company owns the infrastructure, dedicated
+
+            "Key Features"
+                * Single tenant
+                * No shared resources
+                * Mutiple methods of hosting/managing, move data or apps around 
+
+            "Ideal Scenarios"
+                * Dynamic or unpredictable needs
+                * Direct control required, data is in house
+
+            "Reasons to choose Private Clouds"
+                * Service availability
+                * Risk of not knowing where data is
+                * Regulatory and Security concerns
+
+            "Types of private clouds"
+                1.  Virtual private cloud, public cloud infrastructure, howver computing, networking, infrastructure is serparate to other tenants
+                2.  hosted PC, Servers are reserved by company, dedicated hardware
+                3.  Managed PC, Their IT department takes care of machines, security
+
+
+            "Advantages of Private Clouds"
+                * Security, data is on hand
+                * Performance, guarantees due to reserved resources
+                * Management, have them take care of IT, giving control to them
+
+
+
+        "Hybrid Cloud Deployments"
+            * Combination of public and private clouds
+            * Efficiency and performance, quickly bring resources online
+
+            "Hybrid cloud components"
+                * Local computing environment
+                * Cloud provider
+                * Platform as a Service (PaaS), cut down lead time
+                * Software as a Service (SaaS)
+
+
+            "Key Considerations for Hybrid Cloud"
+                * Security, some data appropriate some is not
+                * Availability, public is high (multiple data centers)
+                * Cost, pay as you go
+
+
+            "Advantages of Hybrid"
+                * Scalability
+                * Cost efficiency, especially for short term projects
+                * Security, maybe only some data needs to be internal
+                * Flexibility, move quickly
+
+
+
+        "Software as a Service"
+            * Software distribution model, completely formed software application, no development required
+            * Third part provider hosts the application
+            * Applications available through the internet
+
+        
+            "Key features"
+                * Multi tenant architecture
+                * Single shared software instance, provider can track and update on piece of software
+                        Logging in, we access an instance of the software
+
+            "Typical SaaS applcations"
+                * Enterprise resource planning (ERP), cheaper to rent databases/interfaces/querying than create
+                * Customer relationship management (CRM), require lots of dev and databases, could be cheap to rent
+
+
+            "Advantages of Saas"
+                * Time to deploy, don't have to hire and develope 
+                * Ease of management, essentially zero management 
+                * Scalability, infrastructure is in place if needed
+                * Accessibility, anyone with a web browser and credentials
+                * Resilience, redundancy
+
+            "Disadvantages"
+                * Security, don't know where the data is
+                * Compiance, laws about where data is stored
+                * Performance, accessed through internet connection, no guaranteed throughput
+
+
+
+
+    "Infrastructure as a Service"
+        * VMs in the cloud that you personally manage
+        * Typically, pick the OS, networking, processing power
+        * Opposite of SaaS, we take the responsibility. Just renting computing power
+        * Responsible for: OS, Networking, security
+
+        "Typical usecase for IaaS"
+            * Sandbox testing, development and performance analysis
+            * Lift and shift migration, if you've previously set up infrastructure, just move to cloud
+            * Web Apps, when hosted in a cloud we acquire the scalability, resilience etc.
+            * High performance computing, useful for testing without high investment
+            * Storage and backup
+
+        "Advantages of IaaS"
+            * Cost savings, especially if needs are changeable
+            * Scalability
+            * Availability, they have the infrastructure
+
+        "Disadvantages"
+            * Versioning and upgrades, must be done by customer in some cases
+            * Security, where is the data, our personel must be capable
+            * Legal considerations, is it allowed
+
+
+
+
+        "Platform as a Service"
+            * Sits between Iaas and SaaS
+            * Not quite a fully developed app
+            * Creates a virtual environment for creating applications, potentially includes tools
+            * Application development and delivery service
+            
+            "Key features of PaaS"
+                * Infrastructure 
+                * Middleware
+                * Tools
+                * Business Intelligence apps, see performance, how data is stored
+                * Database management systems built in
+
+            "Typical Uses for PaaS"
+                * Development framework for apps
+                * Analytics and BI available, see results after app created
+                * Application enhancements, e.g security solutions
+                
+            "Advantages of PaaS"
+                * Testing and deployment, dont have to invest in hardware/ software
+                * Dynamic allocation of resources
+                * Support, don't need to train people on site
+                * Minimal management
+
+[Cloud Env]     Provides computer resource, network resource and storage resources
+ 
+
+
+        "Cloud Elasticity"
+            * Dynamic resource allocation
+            * Projects, processes, workflows. Allow proper allocation of resources
+            
+            * Cloud provider provisions resources based on needs, done by virtualisation software
+            * Automatic enabling or removal of resources
+
+            * Trying to avoid overprovisioning
+            * Also avoid underprovisioning
+
+            "Advantages of Cloud Elasticity"
+                * Flexibility, upscale or downscale
+                * High Availability, typical of cloud env
+                * Efficient, only provision required resources
+                * Pay per use
+                * Time to market
+
+            "Disadvantages of Cloud Elasticity"
+                * Locked in to provider
+                * Resource availability
+                * Provisioning time
+                * Security, potentially difficult to investigate problems
+
+
+
+        "Scalability in the Cloud"
+            * Make a request to the provider, they scale the solution
+            * ^^ Can be done manually, or a service does it automatically
+
+
+            "Key features"
+                * Increase or decrease scalability, don't have to go offline for e.g upgrading RAM
+                * Minimal diruption (^^)
+                * Meaningful change, typical changes are significant
+                * Simplicity, just learn an interface rather than on site
+                * Speed, only takes minutes
+
+
+            "Why Scalability works"
+                * Provider infrastructure already exists, machines are ready
+                * Virtual machines, virtualisation software can run multiple servers on one machine OR many machines dedicated as one server
+                
+
+            "Advantages"
+                * In control of what you need
+                * Flexibility, make changes instantly
+                * Mitigate disruptions
+                * Simplification, common interface
+                * Facilitates disaster recovery, virtualisation software can see a failing machine and move data/ workload to another
+                * Cost savings, avoid initial outlay for hardware/software/net infrs/ employees
+                (pay as you use)
+
+            
+        
+        "Multitenancy in Cloud Computing"
+            * Single cloud instance, multiple customers share that resource
+            * Common storage, typical for e.g netflix
+            * Customer data kept private from other users
+
+            "Multitenancy Sharing"
+                * Application is shared
+                * Operating system (a single OS)
+                * Storage
+                * Hardware
+                - Easy to maintain, single sweet of software vs lots of VMs
+
+            "SaaS Multitenancy"
+                * Usually a service being offered, therefore SaaS
+
+            "Typical uses"
+                * Video streaming
+                * Email
+                * Customer relationship management
+
+            "Advantages"
+                * Flexibility, vendor can add and remove users easily and quickly
+                * Security, single application on a single platform, therefore small footprint
+                * Cost savings, easy to maintain
+
+            "Disadvantages"
+                * lack of customisation
+                * Security, to get in to system all that's needed is signup
+                * Backup and restore, some cloud providers don't apply best practice for backups

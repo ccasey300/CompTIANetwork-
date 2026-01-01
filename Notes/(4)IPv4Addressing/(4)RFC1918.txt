@@ -1,0 +1,28 @@
+"Request for Comment 1918"
+    * Address Allocatioin for private internets.
+    * Define IP address allocation for internal LANs.
+    * Methods for assigning private IP addresses on TCP/IP networks
+
+    * IPv4 not large enough, depletion of public IP addresses
+    * Expansion of usable IP addresses under IPv4 (reused, not exposed to public internet)
+    * Simplifies private network setup, private addresses do not require registration
+
+    * In order to communicate on the internet, every org needs at least one public IP, provided by ISP
+
+    "RFC IP addressing Ranges"
+        * Private class A:[10.0.0.0 to 10.255.255.255]
+        * Private class B:[172.16.0.0 to 172.31.255.255]
+        * Private class C:[192.168.0.0 to 192.168.255.255]
+
+        ** Reserved for internal use, not unique to entire internet
+
+        ** HOW CAN A PRIVATE ADDRESS EVER COMMUNICATE WITH THE INTERNET??
+=>
+    "Network Address Translation"
+        * Allows internal systems to communicate with internet
+        * Tranlsates network IP addresses to an IP address in another network
+
+        * Comms done through default gateway (router), every router has at least two interfaces
+        * E.g local client on LAN wants to use internet, using private address, packets include a return address!!
+        * Local client uses a private address for return addr, router addr is used for return (Public IP) and handles NAT
+        * Router remembers the private IP, upon receiving, forwards to correct device on LAN

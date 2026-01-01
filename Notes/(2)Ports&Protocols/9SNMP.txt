@@ -1,0 +1,36 @@
+"Simple Network Management Protocol (SNMP)"
+    * Enables information sharing across network devices
+    * Facilitates comms between different hardware and software
+    * Identifies connected devices
+    * Monitors network conditions and performance
+    * Reports status info about the device
+
+    "Limitations of SNMP"
+        * Other better protocols now available
+        * Restricted to SNMP compatible devices, if supported must be enabled first
+        
+    "SNMP Components"
+        * SNMP manager, essentially a server, responsible for performing overall management of env
+        * SNMP agent, resides on each device. Acts as a client, gathers info to respond to queries from manager
+        * Management Information Base (MIB), all info about which agent is aware. Agent looks at this and reports back info, device dependant
+        * SNMP device, any device that supports the protocol
+
+    "SNMP Traps"
+        * Type of communication between manager and agent
+
+        1.  Polled traps
+            Manager polls the agents for new updates
+
+        2.  Autonomous traps
+            Agent informs management device of something that just happened
+
+        * [UDP port 161]    Used when manager conducts polling
+        * [UDP port 162]    When agent sends info to manager
+
+    "Common Commands"
+        * [GET]         Retrieves a value(s)
+        * [GET NEXT]    Retrieves the next OID from MIB tree
+        * [GET BULK]    Retrieves bulk data from large MIB table
+        * [SET]         Changes a value in a device
+        * [TRAPS]       Notifies about an event
+        * [INFORM]      Notifies about an event and adds ACK, more reliable than TRAPS

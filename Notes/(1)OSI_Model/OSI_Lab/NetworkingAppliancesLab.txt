@@ -1,0 +1,74 @@
+"Lab 2: Networking Appliances & Functionality"
+
+    "Exercise 1: Configure OpenVPN"
+
+        "Task 1: Create OpenVPN Access Server"
+            *  pfSense OpenVPN Remote Access Server, provides secure way to remote connect to private netwokr
+            
+            1.  Open Edge, 192.168.0.5
+            2.  In pfSense use following credentials: admin Passw0rd
+            3.  Within toolbar, click VPN and select OpenVPN
+            4.  Servers>Wizard
+            5.  Fill out certificate authority info
+
+            6.  Add a firewall rule, finish
+
+        "Task 2: Create a VPN User"
+            1.  Go to system, user manager, add
+            2.  Create a cert for new user Gary
+        
+
+
+    "Exercise 2: Configure a VPN Client"
+        * We are going to configure the current VM to be a VPN client
+        
+        "Task 1: Export a VPN User package"
+            * simplifies the management of VPN users by providing a user-friendly interface for configuration and authentication.
+
+            1.  Pfsense, system, package manager, available packages
+            2.  openvpn-client-export, install
+            3.  Toolbar, VPN, OpenVPN, client export
+            4.  Download current windows installer, 64-bit 
+            
+        "Task 2: Install an OpenVPN Package on a Client"
+            * OpenVPN package provides the necessary software and components to create encrypted tunnels between the client device and the server
+            * will install the previously exported OpenVPN package on the ACIWIN11 client.
+
+            1.  Run previously downloaded package, install, open GUI
+        
+        
+    "Exercise 3: Connect and Inspect a VPN Connection"
+        * connect from ACIWIN11 to the OpenVPN server on pfSense and then inspect the connection on pfSense.
+
+
+        "Task 1: Connect to the OpenVPN Server"
+            1.  In the desktop tray, click on open VPN GUI, connect
+            2.  Input credentials
+
+        "Task 2: Inspect VPN status and Firewall Rules"
+            1.  Edge, login to pfsense
+            2.  Toolbar, status, OpenVPN -> We can see gary's connection
+            3.  Toolbar, firewall>rules, we can see existing rules:
+            (allows connections from the WAN on port TCP 1194. Additionally, note that a )
+            (rule allowing communication with pfSense via ports 80 and 22 has also been created. )
+            (This allows connection with the pfSense http management console and SSH.)
+
+
+        "Review Questions:"
+            1.  Which network appliance acts as a gatekeeper to control incoming and outgoing traffic through a device?
+                Firewall
+
+            2.  What creates a trusted infrastructure for issuing and managing digital identities?
+                Certificate Authority, CA
+
+            3.  What is a remote machine that connects to a VPN server called?
+                VPN Client
+
+            4.  Throughout the lab, which application was used to connect to pfSense for management and configuration?
+                Edge
+
+            5.  The ACL on the pfSense firewall enabled communication via port 22. Which service does this represent?
+                SSH is typically on port 22
+
+            6.  
+

@@ -1,0 +1,31 @@
+"Point-To-Point Architecture"
+    * Connects two devices
+    * Private dedicated line
+    * One device is a transmitter, one is receiver
+
+    * Could be crossover cable between two PCs, two fax machines
+    * Also, two nodes connecting over a virtual P2P connection
+    * E.g VPN is a P2P connection, so is PC to switch
+
+    "P2P Architecture"
+        * Simple, just two nodes communicating
+        * Inexpensive, just a wire
+        * Reliable, no devices in between to fail
+
+        * Highly secure, no intermediary devices
+        * Little chance of unauthorised access, would need to physically break link
+
+        ** Typically this exists in other topologies, (PC to switch P2P)
+
+    "Advantages"
+        * Faster data transfer
+        * Better security
+        * Better overall performance
+        * Minimal hardware requirements
+        * Simplifies troubleshooting
+
+    "Disadvantages"
+        * Link failure = Total failure, no redundancy
+        * Difficult and expensive to scale
+        * Not suitable for larger areas
+

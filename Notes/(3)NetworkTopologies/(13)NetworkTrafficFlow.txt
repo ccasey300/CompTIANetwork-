@@ -1,0 +1,44 @@
+"Network Traffic Flow"
+    * Will examine traffic flow in a hierarchical network
+    * Remember 3 tier model, access->distribution->core
+    
+    "East-West Traffic"
+        * 3 tier model, east west refers to horizontal traffic
+        * Example two computers connected at access layer sending traffic back and forth
+        * Example data center computers, sending traffic across distribution layer
+
+        * Typically data travelling inside a data center
+
+        ** Traffic traversing a layer, usually through switches
+
+    "North South Traffic"
+        * Traffic between data center and elsewhere
+        * Moves through the layers (vertically in 3 tier)
+        
+        ** Typically different devices than switches, routers
+        * Slower!
+
+    "Reasons East-West Traffic has Increased"
+        * Virtualisation, server can have multiple VMs inside, they can communicate with other servers (many to many)
+
+        * Converged infrastructure, using collapsed layers, spine and leaf common in data centers
+        
+        * Increased processing that used to be performed by hardware
+        * Now this is done within the VMs/ Virtual network
+
+    "Issues with East West"
+        * High latency, between servers, introduced by number of layers
+        * Traffic may have to go through all layers if devices on differnt networks
+
+        * Data centers migrating to spine leaf from spine-leaf
+        * Spine leaf is at most 2 hops
+
+        "Key considerations for East West"
+            * Insider threats, increased traffic
+            * Requires continuos monitoring
+            
+            * Microsegmentation, keep VMs within physical servers within VLAN type isolation
+            * Keeps VMs/otherwise segregated based on functionality, permissions etc.
+
+            * Software defined networking, ability to monitor traffic between servers contained within physical server
+            * Allows us to monitor E-W traffic between VMs

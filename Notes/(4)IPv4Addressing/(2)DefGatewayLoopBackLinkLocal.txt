@@ -1,0 +1,39 @@
+"Default Gateway, Loopback, Link-Local"
+
+    "Default Gateway:"
+        * IP address of the router on our network, enables us to communicate with other networks
+        * Routes network traffic from source net to destination net
+
+    "Default Gateway Traffic"
+        * Each device has a private IP, sees the router as the default gateway
+        * Every router has at least 2 interfaces, one private and one public
+        * Second interface connects to the internet, has a public IP provided by ISP
+
+    "Default Gateway Options"
+        * Most common, router. Exit point for internal devices, access point for incoming traffic
+        * Previously, all routing was done by ISP, nobody had routers. Used telephone lines (P2P)
+        * Servers, larger internal devices. As long as server has two interfaces with separate IPs
+
+    "Loopback Address (localhost)"
+        * Loops back traffic to the network adapter it originated from
+        * 'Home' address [127.0.0.1] IPv4. 
+        * IPv6 = [0:0:0:0:0:0:0:1] or [::1]
+
+        ** NEVER used for comms on the LAN, packets sent here never leave the local adapter
+        * Used for diagnostic purposes
+
+
+    "Link-Local Address"
+        * Used to provide systems with connectivity within local network ONLY
+        * Can only be used on that SINGLE network
+        * Non routable, cannot be used to connect to internet
+
+        * Differs from e.g 192.0.0.1, this can be sent to router
+
+        * If DHCP doesn't work, this is useds
+        * IPv4 = [169.254.x.x/16]
+        * IPv6 = [fe80::/64]
+
+        * Cannot be used to connect to router, provide local connectivity
+
+        * Finding one of these addresses indicated DHCP server has gone down

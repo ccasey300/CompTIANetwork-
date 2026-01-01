@@ -1,0 +1,48 @@
+"Organisational Planning"
+    * What's required to keep a network running securely & efficiently
+    
+    "Network Operations"
+        [Network Operations Centre]
+            * Central Location within a business org
+            * Around the clock support
+            * Operations may be conducted on site or in the cloud
+
+        [Change Management]
+            * Planning, testing and approving changes
+            * Network changes can have unintended results, disruptions
+            * Minimise disruptions during change
+            * Create and implement standardised procedures
+
+        [Incident Response]
+            * Responding to incidents that threaten security/ information
+            * Build a plan for an incident before it happens
+            * Incident response team does cybersecurity and forensics
+            ** Identify source, target and vector (how they tried)
+
+        [Disaster Recovery]
+            * Disaster recovery plan, what happens when worst case scenario
+            * Focus on assets and redundancy, as well as cost
+            * Triggered when an event is likely to occur
+            * Recovery procedures
+
+        [Standard Operating Procedures]
+            * Ongoing daily activities
+            * Continuous monitoring
+            * Timely response
+            * Flagging and prioritising incidents
+            * Categorise issues
+            * Testing and maintenance
+            * Documenting actions
+
+            * Informing stakeholders in case of incident
+            * Assessing performance reports
+            * Supporting technical teams
+            * Maintaining knowledge base, searchable form
+
+        [Business continuity Plan]
+            * Document, v broad, contains above plans
+            * Components, objectives and processes
+            * What do we need to do to keep the business running
+            * Comprehensive business objective analysis
+            * Strict compliance with processes and procedures
+            * Everyone in an organisation is involved

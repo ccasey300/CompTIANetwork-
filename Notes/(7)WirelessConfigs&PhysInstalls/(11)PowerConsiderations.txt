@@ -1,0 +1,38 @@
+"Power Considerations:"
+    
+    "Dangers of Power Disruptions" 
+        * Overvoltage, damage equipment
+        * Lose power, lose data. (data in transit)
+        * Employee downtime, costs money
+
+    "Uninterruptible Power Supply"
+        * Provides emergency power 
+        * Activates automatically upon power failure
+        * Typically use batteries or supercapacitors
+
+        * Key factor, how long does it last? Battery vs. generator (fuel)
+
+        "UPS Types"
+            * Standby UPS, usually has battery, kicks into circuit upon power loss
+            * Inline interactive UPS, uses supercapacitors/ transformers, provide cont voltage for short periods
+            * Double conversion UPS, converts AC from wall to DC, then DC to AC. 
+                => Continuous voltage, no spikes or interruptions (like a buffer)
+
+        "Power Distribution Unit (PDU)"
+            * Not a backup power device, way to power our devices
+            * Some have monitors, allow us to see how much consumption per device
+            * Distribute power to multiple outlets
+            * Distribution not provision
+
+        "PDU Types"
+            * Basic PDU
+            * Metered PDU, can collect data on power consumption
+            * Switched PDU, similar to metered. Can also turn on/ off outlets remotely
+
+        "Considerations for UPS vs. PDU"
+            * How equipment is being used
+            * Mission critical? Generators + battery UPS (long term + short term)
+            * Equipment needs and specifications, keep power clean with PDUs (for sensitive equipment)
+            * Power load and voltage, may need a large UPS depend time + power
+            * Cost
+            * Combining UPS (Power) & PDU (Monitor)

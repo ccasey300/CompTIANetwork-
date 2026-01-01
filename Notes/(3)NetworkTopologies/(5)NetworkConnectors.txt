@@ -1,0 +1,29 @@
+"Network Connector Types"
+    
+    "Cable Connector Components"
+        * Core part contains fibre optic core, Ferrule
+        * Connector body, square body
+        * Coupling mechanism, clips, friction, screwon
+
+    "Connector Types"
+        * Local Connector (LC), one of the first fibre optic, square body, friction fit
+        * Straight tip (ST), similar, round metal connector, bayonet connector
+        * Subcriber Connector (SC), square, fibre optic, used in homes
+        * Mechanical Transfer Registered Jack (MT-RJ), smaller form factor, increase number of connections in a small space
+
+    "UPD Vs APC Connectors"
+        * Shape of fibre at end of cable
+        * Ultra Physical Contact (UPC) is round
+        * Angled Physical Contact, angled to reduce reflected light
+
+        * Never intermix! Won't work, may damage. Colour coded to help
+
+    "Registered Jack Connectors (RJ)"
+        * Copper
+        * RJ11 (6 pin), landlines
+        * RJ45 (8 pin), more common, connects workstations in a building
+        * Both clip connections, hear click
+
+    "F-Type Connector"
+        * Push and twist, domestic television
+        * Older, not very common

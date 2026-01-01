@@ -1,0 +1,37 @@
+"High Availability Approaches:"
+    * [High Availability]   Network resources remain available event if components fail
+                            Ability of network to take a hit and keep running
+
+    * Banks, airports, health services, anything that needs to be available at all tiems
+
+    "Active-Active vs Active-Passive Approaches"
+        [Active-Active] Number of computer servers handling e.g inbound and outbound emails
+                        All systems run to maintain function
+                        All servers share load, if one drops the others pick up slack
+
+        [Active-Passive]    Similar, one server stands by and doesn't handle processing
+                            If a server fails, this stand by jumps in
+                            This takes minimal time
+
+        * Active passive suffers tiny down time, but no performance loss
+        * Active Active has no downtime but suffers performance
+
+    "Pros and cons"
+    Active-Active
+        * Higher redundancy, opertaions continue uninterrupted
+        * No processing power wasted, systems always running
+
+    Active-Passive
+        * Same level of service, no reduction in performance
+        * Less complex to configure
+
+    "Choosing the right availability approach"
+        * Consider business requirements
+        * Can business suffer some downtime (active passive)
+
+        * Or does the system need to be up at all times (active passive)
+
+        ** Active active is more expensive, due to complexity
+        * Hence need more skilled workers to implement active active
+        * Active passive more cost effective
+

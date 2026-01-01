@@ -1,0 +1,42 @@
+"Layer 3 Subinterfaces:"
+    * Creating a virtual interface by 
+        converting a physical interface into >1 logical interface
+
+    * This is done by assigning >1 IP to a single physical adapter
+    * Supported by practically every interface today
+    * Single network adapter can have multiple IPs, creates subinterfaces
+
+    "How they work"
+        * Router with just 1 interface connects to multiple networks
+        * How does a server with only 1 interface route traffic between networks?
+            => By creating multiple subinterfaces
+            => Every subinterface has its own unique IP
+
+        "Example"
+            * Want to divide network into 2
+            * Assign a different network ID to some hosts 
+                192.168.1.x vs 192.168.2.x
+            * Hosts on different networks won't be able to communicate, even if connected via same switch
+            * Packets sent looking for a default gateway, will need a router to communicate
+            * Say the router only has 1 interface (192.168.1.x)
+                -> Only one network will be able to see it
+
+            Solution:   Assign another address to the same interface (192.168.2.x)
+            * Now router has addresses in both networks, can be found by all hosts
+            * Single physical interface visible on both networks
+
+        "Using Subinterfaces"
+            * VLAN traffic routing is another implementation
+            * Many physical systems connected via switches
+            * How to optimise traffic, too much traffic or security concerns
+            * VLAN routing uses software to partition sections of network
+
+            How?
+                * Configure router as normal, assign multiple addresses 
+                * Address configuration separates networks, not physical connections
+                * Once separated (physically/logically), needs routing
+
+            * Nothing need be changed physically, software and virtual config
+            * Both subinterfaces and software for VLANs allows logical seperation, despite physical connection!
+
+            * Leaves the physical network untouched, logical separation

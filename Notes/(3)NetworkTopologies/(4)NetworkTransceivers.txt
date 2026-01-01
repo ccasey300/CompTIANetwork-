@@ -1,0 +1,43 @@
+"Network Transceivers"
+    
+    "Fibre Channel Technology (FC)"
+        * Rapid data delivery protocol
+        * Ordered and lossless data transfer
+        * Point to point communication
+        * Common in switched fabric environments
+        * Entirely different to Ethernet, block data transfer
+
+        * Runs on fibre optic or copper cables
+        * Used inside and to connect data centres, high speed high volume
+
+        "Form Factors"
+            * Small form-factor pluggable (SFP)
+            * Quad small form-factor pluggable (QSFP)
+            * More connections (2x) between devices in quad
+            * Point to point protocol, e.g connect storage to server
+            * Both sides match
+
+            "Key advantages of Fibre Channel"
+                * Remote disaster recovery, redundancy, secondary storage
+                
+            "Fibre Channel Transceivers"
+                * Commonly used to link servers, switches, data centers
+                * Small form-factor and low power consumption
+                * Use Fibre Channel Protocol (FCP)
+
+            "Ethernet Transceivers"
+                * Uses Ethernet (802.3) protocol
+                * Fibre optic potential
+                * Link network devices in LAN
+                * Several form factirs
+                * 1Gbps - 400Gbps
+
+            "Fibre Channel vs Ethernet"
+                * Speed, ethernet is higher raw data
+                * Fibre channel is more reliable, block data transfer
+                * Protocol & Security, each use different protocols, gives some protection
+                * Uses, fibre channel usually in data centre, large data. 
+                * Ethernet used to concentrate network connections into a larger single connection
+                * Matched switches, don't mix 
+
+            

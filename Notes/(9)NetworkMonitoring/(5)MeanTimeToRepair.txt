@@ -1,0 +1,38 @@
+"Mean Time To Repair (MTTR)"
+
+    "SNMP in Network Monitoring"
+        * Previously described, Simple Network Management Protocol
+        * Can be used to collect info from networking devices
+        * Also used to configure
+
+        ** Also helps to reduce MTTR
+
+        ** [Mean Time to Repair]
+            Average time taken to repair a network component/system
+            Indicates how well an org responds to issues
+            Ability to keep network in operating order
+
+        * Lower MTTR, better reputation, reduced costs
+
+        * Factors include: complexity of issue, skillset of workers, parts availability
+
+        * By using SNMP netwokr team can be proactive in identifying issues before failure
+        * Control commands can automate config
+        * Parts can be preordered if problems anticipated
+
+    "Strategies to Reduce MTTR"
+        * Regular preventative maintenance to avoid bottlenecks
+
+        * Addd extra capacity
+        * Reconfigure net devices for performance and reliability
+
+        * Numerous automated applications to monitor network patterns and devices
+        * Notify of anomalies before problems
+
+        * Good communication also reduces MTTR
+
+    "MTTR and Business Impact"
+        * Business continuity: ability to always be available to customer
+        * Disruptions reduce trust
+        * High MTTR negatibely affects revenue, long repair costs
+        * Service level agreement, penalises for extended downtime

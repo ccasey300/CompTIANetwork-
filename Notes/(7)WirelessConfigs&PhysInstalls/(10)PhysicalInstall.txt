@@ -1,0 +1,45 @@
+"Physical Installation Considerations"
+    * Network diagrams
+    * Cabling
+    * Equipment room
+    * Equipment racks
+    * Hardware
+
+    "Planning"
+        * Assess and map area where network is installed
+            - Are all clients within range of equipment room?
+            - Cement walls?
+        * Runs and drops (ran through ceiling, down the wall)
+        * Inside wall/ outside wall, outside should be enclosed in raceway
+        * Potential issues, 90m limit, placement, may need poles
+
+    "Cabling and Standards"
+        * EIA/TIA-568 & EIA/TIA-569 standards
+        * Both standards essentially the same, define things like max length of cables
+            * Equipment room -> connection point max length (90 meters)
+            * Connection point -> PC 6 meters max
+            * Patch pannel -> Equipment in rack 3 meters max (within equipment room)
+
+        "Racks and Cables"
+            * Standard rack is 19 inches wide, varying height
+            * Cables are attached to patch pannel, patch cables connect front of panel to equipment in rack
+            * Each cable is labeled
+            
+        "Hardware"
+            * Routers, layer 3, connect networks together
+            * Hubs, not really seen today, no intelligence, cause congestion and not secure
+            * Switches, direct traffic within LAN, point to point connections
+            * Network Interface Cards, conenction point to computers in network
+
+    "Equipment Room"
+        * Secure access/ locks
+        * Wall connections are clearly labeled at patch pannel & match in work area
+        * Patch cables no longer than 3m, overall distance from patch->work area <100m
+        * Potential issues, power should be on dedicated circuit
+            * Room should be dry, air conditioned
+
+    "Installation"
+        * Pull cables, make connections, connect patch panel
+            label cables, test connections.
+
+    

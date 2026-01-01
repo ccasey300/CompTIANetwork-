@@ -1,0 +1,69 @@
+"Physical Security Controls:"
+    
+    "Preventative Physical Security Controls"
+        * Deployed in a secured property, facility or env
+        * Prevention is crucial for protecting all asset types
+        
+        "Fences"
+            * Deter or prevent unauthorised entry and exit
+            * May protect junction boxes, generators, dumpsters, shredding services locations
+            * Electrified fencing can add a layer of security
+
+        "Gates"
+            * Allow entry and exit to authorised personnel
+            * Varied strength, guarded or unguarded
+            * Barricades and tree shredders may be used
+            * In US there are: Class I - IV (IV being used for airports)
+
+        "Bollards"
+            * Strategically placed pylons, e.g in front of reception
+            * Permanent or temporary
+            * Concrete or other strong material
+            * MAy be mechanical, retract into ground
+
+        "Access Control Vestibules"
+            * Entryways fortified with materials that are 
+            forced entry resistant and bulletproof
+            * Barriers that protect against unauthorised access
+            * Can be highly effective at hardening security (military, businesses with valuable/sensitive assets)
+
+            "Mantraps (Access Control Vestibules)"
+                * Two locking doors contains small area
+                * Only one door opened at a time
+                * Security check prior to being let in
+                * No tailgating allowed
+
+            "Access Badges and Cards"
+                * 'something you have' authentication method
+                * Password would be 'something you know'
+
+                * Typically all guests register at reception and get one
+                * No tailgating/piggybacking policy should be enforced
+                * Courtesy, holding door for someone is a risk
+
+            "Common Access Card"
+                * USed by US military
+                * Contains:
+                    - expiration date
+                    - Federal identifier (e.g number)
+                    - Affiliation (dept)
+                    - Service/agency (service/support)
+                    - Colour indicator (e.g sensitivity level)
+                    - Pay grade/ rank
+                    ** Integrated chip can contain all of this, read by electronic card reader
+
+            "Security Guards"
+                * Deployed as a more intelligent form of access control
+                * Typically 24/7/365
+                * Detective, deterrent, preventative
+                * Rapid security response
+                ** Nowadays, replaced by robot sentries in certain situations
+
+            "Key considerations for security guards"
+                * Hired, contracted or freelance?
+                * Certifications/Licenses
+                * Armed or unarmed (affects insurance, depends on security level)
+                * Insurance policy
+                * Screening and background checks
+                * Location
+                * Training

@@ -1,0 +1,33 @@
+"Secure Access Service Edge (SASE)"
+    * Cloud native architecture
+    * Combine SD-WAN with security functions
+
+    * Security functions are employed as service functions, each runs as separate service
+    * Cloud delivered services, operating on the network edge
+
+    "Why SASE is needed"
+        * Modern environments are very complex, clients outside network connect to cloud
+        * Need for speed and efficiency
+        * Multicloud environments
+        * SD-WAN architecture is followed
+
+    "Components of SASE"
+        * Operates on top of SD-WAN
+        * Secure web gateway (SWG)
+        * Firewall as a Service (FWaaS)
+        * Cloud access security broker (CASB), watches connections and checks for malware etc.
+        * Employs zero trust network access, everything is checked
+
+    "Key Advantages"
+        * More control, single interface that controls all connections
+        * Data protection, encrypted data transfer, single control centre to watch data
+        * Increased network performance, no backhaul (cloud-org-client)
+            -> Controls applied at cloud demarcation pint
+        * Less complex, common interface that controls access to cloud & corporate edge
+        * Simplified management, common interface
+
+    "Advantages"
+        * Better monitoring and reporting
+        * Visibility among clouds, we can see it all, nothing sneaks
+        * Reduced need for integration, no compatibilty issues
+        * Better user experience, more BW, better response times

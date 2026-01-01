@@ -1,0 +1,69 @@
+"Common Cabling Issues:"
+    * E.g signal degredation, incorrect cable types, Tx Rx issues, etc.
+    * Proper cabling provides foundation of the wired network | physical data delivery mechanism
+    * Determines reliability, overall performance, transmission rate
+
+    * Choosing the right cable for the environment
+    * Lower maintenance, increase performance and reliability
+    
+    "Incorrect Cable Types"
+        * Impact of choosing wrong type of cable
+        * E.g Single vs multimode fibre optic
+        * Cat 5,6,7 and 8 for Ethernet
+
+        * Wrong decision could result in
+        - BW issues, signal attenuation,
+        - Packet loss, connectivity failures
+
+        * Single mode is good for long distance (low signal loss)
+        * Multimode better for short distance due to larger core size, capability for multiple light modes
+
+        * Cat5e supports 1Gbps, cheap
+        * Cat 6,7,8 offer shielding and better BW
+        * Cat 8 supports up to 40Gbps and improved shielding (data integrity)
+        * Copper cabling all largely compatible with eachother, potential for mismatch (bottlenecks)
+
+    "Shielded vs. Unshielded Twisted Pair (STP vs. UTP)"
+        * For copper wire conductors, vulnerable to nearby EMI (power/magnetism)
+        * Insulate to protect against EMI
+        * Useful in industrial applications, anywhere near power source
+        ** Benefits are lower signal degradation, better integrity over long distances
+
+    "Signal Degradation Issues"
+        * STP warranted when crosstalk present (signals from one cable interfere with another)
+        * Sources of EMI (power lines, radio signals, flourescent lights)
+        * Attenuation, loss of signal over longer distances (could be EMI)
+
+        * Effects of signal degradation on network stability are widespread
+
+    "Improper Termination"
+        * Making sure correct connectors are used, tight & clean connections that don't come loose
+        * E.g plastic clip breaks on eth over time
+        * Signal loss, intermittent connections, failed transmission
+        * Also damage to hardware if Power over Ethernet (PoE)
+
+        * Tools to test improper termination:
+            - Creeping tools, punch down tools, cable testers
+
+    "Tx and Rx Transposed Issues"
+        * Typically only an issue for those making their own cables
+        * E.g copper eth cable, 4 Rx 4Tx, could mismatch
+        * Straight through cable vs crossover cable. Internal wires run striaght through
+        * Crossover cable, twists wires so that Rx and Tx match accordingly
+        (e.g connecting two PCs together, would need to ensure TxPC1 -> RXPC2, use crossover)
+
+        * We can identify and resolve these issues using coloured cables
+        * Straightthroguh are same on both ends, crossover are different coloured on each end
+
+    "Troubleshooting Cable issues"
+        * Cable testers
+        * Power multimeter
+        * Network capture and analysis
+
+        * Step by step process, visual inspection of cable and connecter to start
+        * Testers verify connectivity
+        * Analyse network performance to pinpoint less obvious problems
+
+        * DOcument each step, create systematic approach for future
+
+        * Best practices for cabling: ran properly, mapped out and documented, labelled

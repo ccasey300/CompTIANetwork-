@@ -1,0 +1,40 @@
+"Device Hardening Techniques:"
+
+    "Changing Default Passwords"
+        * Changing default passwords is one method of hardening
+        * First step to do this is to establish secure connection to device
+        e.g server in network
+
+        * Linux recommends using SSH rather than telnet (encrypted)
+        * Root, superuser, admin should all be changed and written/stored in a safe location
+        
+        * Secure password, min 8 chars, numbers letters symbols special chars
+
+    "Disabling Unused Ports"
+        * Applications open ports for communication
+        * Default install tend to enable certain services that are not being used
+
+        * Ensure you've researched the purpose of a port
+        * Don't disable necessary ports
+        * Make decision regarding depracated services, priority security or legacy enabled
+
+        * Different utilities used to open or close ports (Linux uses UFW, Windows uses windows firewall)
+
+    "Disabling Unused Services and Protocols"
+        * E.g nmap can scan and assess ports that are open
+        * Identify the ones you don't need, make decision
+
+        * May be active vulnerabilities in older protocols
+
+        ** Services & Protocols disabled at the host level
+        * Just blocking them at the firewall level isn't a complete solution
+        
+        * If older versions need to be enabled, business case must be conducted
+        * Could be costly to update these users to new hardware/software
+        * Cost of having a system compromised can be much more
+
+        * Could determine services and protocols in use by logs, or just disable and see what happens
+        * Risky for operations, annoying for users
+
+        * Create a standard build to avoid duplicate work
+        * Monitor and manage, continuous scans to avoid drifting from configuration

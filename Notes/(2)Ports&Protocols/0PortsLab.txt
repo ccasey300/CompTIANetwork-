@@ -1,0 +1,76 @@
+"Ports and Protocols Lab"
+    * [Ports]       Logical endpoints for communication, with each port corresponding to a specific service or application
+    * [Protocols]   Define the rules and formats for data exchange between devices.
+
+"Exercise 1"
+
+    "Task 1: Protocols with Wireshark"
+        * Wireshark is a network protocol analyser.
+        * Provides detailed information about network packets, including their source, destination, protocols used, and even the contents of the data payload.
+
+        We are going to:
+            * Conduct a Ping
+            * Conduct a DNS Query
+            * Make an SSH Connection
+            * Access an HTTP Web Server
+
+        [Ping]      Tests connectivity, sends ICMP (Int Contr Mess prot) ECHO REQUEST awaits ECHO REPLY
+
+        1.  Go to wireshark, select ethernet from caputer menu
+        2.  Open CMD, ping 192.168.0.1
+        3.  Back to WS, stop capturing, filter for ICMP
+        4.  Expand bottom window, ICMP
+
+
+    "Task 2: DNS Query with Wireshark"
+        1.  Open wireshark, select eth
+        2.  Open terminal, [nslookup acidc01] using a specific hostname, nslookup will provide its IP
+        3.  Wireshark, filter for dns, inspect within window
+
+    "Task 3: Secure Shell"
+    [SSH]       provides encrypted communication between the SSH client and SSH server, offering confidentiality, integrity, and authentication. 
+
+    ** [SSH uses port 22]
+
+        1.  Wireshark, select ethernet
+        2.  CMD, ssh admin@192.168.0.5, enter password
+        3.  Wireshark, stop captures, filter for ssh
+        4.  Examine packet
+
+    "Task 4: Access an HTTP Web Server"
+        [HTTP Web server]   application that serves web content, such as HTML files, to clients upon request.
+                            Listens for requests, "port 80", responds with requested web page/ resource
+
+        1.  Open wireshark, select ethernet
+        2.  Open edge, 192.168.0.4 (notice HTTP, no encryption allows us to examine plain text)
+        3.  Wireshark, stop captures, filter for HTTP
+        4.  Inspect HTTP packet, note port 80
+
+    
+"Exercise 2: Network Port Scan"
+    * used to discover open ports on network machines.
+    * Done by sending packets to a range of ports, listening for response
+
+    * [nmap]    Open source port scanning tool
+    * TCP SYN scan on the 1,000 most common TCP ports is performed.
+
+    1.  Open CMD, nmap 192.168.0.0/24
+
+
+"Questions"
+    1.  Which network tool is used to analyze the contents of individual packets that pass through a network interface?
+    Wireshark
+
+    2.  Which protocol does Ping utilize?
+    ICMP
+
+    3.  Which service is used to translate a human-readable domain name, such as acilearning.com, into an IP address?
+    DNS
+
+    4.  What port is associated with Secure Shell?
+    PORT 22
+
+    5.  Which open-source tool is used to discover hosts and services on a network?
+    nmap
+
+    

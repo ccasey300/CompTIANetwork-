@@ -1,0 +1,28 @@
+"Environmental Factors & Affect on Computer Hardware"
+    * Computer systems generate heat
+    * Constant temp is a must
+    * Planning is imperative, e.g data centers
+    * Heating Ventilation and Conditioning systems (HVAC) are solution
+
+    "HVAC Systems"
+        * Fire system integration
+        * Oxygen feeds fire, therefore ventilation stops in case of fire
+
+        * Keep data center and HVAC system separate from rest of building
+        * Problems with main building heating shouldn't interfere with data center
+
+    "Closed Loop Recirculating Systems"
+        * Positive pressure inside env
+        * Circulate air within building
+        * Air rushes out when door is opened
+        * Air can be filtered, high pressure keeps contaminated air out
+
+    "Understanding Temperature"
+        * Too hot is bad for hardware
+        * Too cool is expensive and diff for personnel
+        * Balance (80 degrees F, 27C)
+
+    "Understanding Humidity"
+        * Cooling systems remove moisture from the air
+        * Too low humidity can result in static discharge
+        * High humidity corrodes system components

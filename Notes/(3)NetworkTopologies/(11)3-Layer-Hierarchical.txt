@@ -1,0 +1,44 @@
+"Three-Layer Hierarchical Model"
+    * Topology is one frame to look at how networks are structured
+    * Can also look at hierarchy! 
+
+    * Local Area Network (Eth IEEE 802.3) how users connect to network
+    * Wide Area Network, how we connect to other networks, the internet
+
+    "Three Layer Hierarchical Model"
+        1.  Access Layer
+            - Bottom of network, where machines plug in
+            - Machines connected to switches (usually)
+
+        2.  Distribution Layer
+            - Switches connect together through the distribution layer
+            - Layer 3 devices here, allow us to route between layer 2 VLANs
+            [VLAN]      Segregate computers and switches on local networks, need a layer 3 device to route outside VLAN
+            - Decide policies, protocols, network connections, what LANs can communicate
+
+        3.  Core Layer
+            - Function like connecting to other networks, e.g two large offices
+            - Can carry lots of traffic
+            - High speed routers/ layer 3 switches
+            - Between buildings/ organisations, not just PCs/LANs
+
+        * Access layer, where user accesses the network (Eth -> Switch)
+        * To communicate with another network/LAN/VLAN, must go through distribution layer (layer 3 router)
+
+    "Access Layer"
+        * Front facing part of network, where PCs plug in
+        * Users can share data across this plane (within VLAN!)
+        * Ethernet switches, previously Hubs exist here
+        * Hubs are dumb, amplify signals. Switches smart, learn MAC addresses
+
+    "Distribution Layer"
+        * Used in multiple local networks (VLANs routed together)
+        * Intermediary between core and access layers.
+        * Ensures local traffic stays within networks (between VLANs), no need to send to core layer
+        * Routers connect networks, layer 3 switches also
+        * IP addressing and routing tables used
+
+    "Core Layer"
+        * Connecting multiple distribution layer devices
+        * Transmits massive amounts of data
+        * Must be fast, must be reliable. Otherwise could take out a whole building

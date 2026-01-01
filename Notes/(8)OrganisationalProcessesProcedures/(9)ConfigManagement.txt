@@ -1,0 +1,42 @@
+"Configuration Management:"
+
+    "Network Management Models"
+        1.  On premises, campus, powerful servers, machine learning & automation for telemetry data
+        2.  Cloud-based, smaller operations/ scattered geographically
+            Cloud based has access to more information, more flexible through accessing via Open APIs
+
+    "Network Configuration Management"
+        * Assigning policies
+        * Creating network configurations
+        * Establishing controls
+        * Managing flow of data through network
+
+        ** Physical = in person
+        ** Virtual = centralised management, automation
+
+        ** Admins can create standard methods for:
+            - Monitoring Assets
+            - Status, constant view
+            - Observing relationships between systems
+
+        * Proactive, not reactive
+
+    "Key Advantages"    
+        * Monitor all events at a centralised location
+        * Improves visibility, identifying and solving problems
+        * Enhance service quality
+        * Prevents unauthorised changes
+        * Mitigate security risks
+        * Reduce costs
+
+    "Network Configuration Management Process (Summary)"
+        1.  Inventory Assets, software hardware settings config
+        2.  Map physical and logical topology
+        3.  Create and manage standardised configurations
+        4.  Manage and audit config changes
+        5.  Back up and store configurations
+
+    "Best practices"
+        * Detect and report changes
+        * Plan for scalability, develope automation early
+        * Ongoing management and maintenance

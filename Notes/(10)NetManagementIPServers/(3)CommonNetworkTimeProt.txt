@@ -1,0 +1,60 @@
+"Common Network Time Protocols"
+    * Protocols used for keeping and synchronising time in networks
+
+    "Network Time Protocol (NTP)"
+        * Synchronises system time with a centralised time source
+        * Hence all systems on netwokr report same time
+
+        * One of the first time protocols
+        * Part of TCP/IP suite
+
+        * Fault tolerant and scalable
+
+        "NTP Process"
+            * NTP client initiates time-request exchange with NTP server
+            * Server sends back time according to its clock
+
+            * Info sent back by server is not instant!
+            * Hence client needs to compare when it sent request vs when it was received
+            * Client calculates link delay and offset to adjust clock
+
+            * Travel time is variable, hence performas 6 exchanges over a 5-10 minute period
+            * Then the client will synchronise, check in every 10 minutes
+
+        "Functions that rely on NTP"
+            * Security functions, restrictions for how long account is authenticated/ logged in
+            * Updates for services/ applications, depend on synchronised time
+            * Distributed procedures, ensure proper sequencing
+            * Network acceleration and management, knowing when an event happened, performance and troubleshooting
+
+    *** NTP is accurate to about 10 milliseconds
+
+    "Precision Time Protocol"
+        * Same tasks as NTP, simply more precise
+        *** PTP is accurate to under a microsecond (1 millionth)
+        * High frequency trading, automated assembly lines, audio visual comms in real time
+
+        "Examples of PTP Profiles"
+            * Configurations based on situations
+
+            * [Default]     General purpose, nothing specific
+            * [Telecom]     Communications, as close to real time as possible
+            * [802.1AS]     Audio/Video bridging over Ethernet networks
+            * [Power]       Power system applications, electrical grid measurements and control
+
+    "Network Time Security (NTS)"
+        * Functionally equivalent to NTP
+        * But more secure version
+        * NTP does not provide security
+
+        * Deals with encryption and potential latency induced as a result
+        (encryption increases packet size, hence takes longer to process)
+
+        * Separates encryption process from time synchronisation process
+        (Just like NTP accoutns for offset/ travel time)
+
+        * Limited use currently
+
+    
+    *** We may not need to use the above protocols
+    * Time sync is incorporated into a lot of applications/services these days

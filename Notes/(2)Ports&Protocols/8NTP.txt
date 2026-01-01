@@ -1,0 +1,29 @@
+"Network Time Protocol (NTP):"
+    * Used to sync computer clock times in a network environment
+    * Needs to be fault tolerant
+    * Also scalable
+    * [port 123], uses UDP 
+    * Why UDP not TCP? many applications using time sync rely on broadcasts (UDP not concerned with establishing sessions)
+
+    "Purposes"
+        * Sequences, server and client agreeing on time
+        * Security, restrictions on how long/ when can log in.
+        * Updates, depend on time syncronisation.
+        * Network acceleration and management, measure time frame for performance analysis
+
+    "NTP Features"
+        * Enables access to precise atomic GPS clocks, many NTP servers
+        * Synchronisation of servers via a primary time server
+        * Uses UTC, client adjusts based on local time settings
+
+    "NTP Process"
+        * Time request exchange, client asks to synchronise
+        * Delay calculated and adjusted for. Client tells when it send request
+        * Client updates clock in intervals, check back periodically with server
+
+    "Susceptibility to DOS"
+        * Attacker sends packet with spoofed IP address
+        * Spoofed packets request modification of NTP packets so that server sends v long reply
+        * Server keeps responding with time, floods network, DOS
+
+    

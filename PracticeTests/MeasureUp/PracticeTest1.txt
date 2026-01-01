@@ -1,0 +1,353 @@
+1.  Two Benefits of mesh connected distribution routers
+
+Answer: [Load balancing, Multipathing] 
+
+
+2.  A switch is unable to learn MAC addresses for VMs on a directly conencted
+    host. What should be done?
+
+Answer: [Create static ARP entries on the switch]
+Why:    "Where ARP resolution doesn't work, static ARP entries can be used"
+        "Not default gateway, this would be used when a route cannot be found... issue is MAC addresses not being learned"
+
+
+3.  An employee wants to install an AP. Which should be consulted FIRST
+
+Answer: [Acceptable Use Policy (AOU)]
+
+
+4.  Best tool for ensuring VoIP performance?
+
+Answer: [Quality of Service (QoS)]
+
+
+5.  Type of cable uses 8-10 micron core
+
+Answer: [Single mode optic fibre]
+why:    "Single mode fibre optic is 8-10 microns, multi mode is 50-62.5"
+        "Cat 8 is is shielded twisted copper"
+        "RG-6 is class coaxial uses AWG core (American Wire Gauge)"
+
+
+6.  Someone hacking an AP, how to harden device?
+
+Answer: [Change Administrator password]
+why:    "Hint is hardening, changing def passwords and disabling unneccesary services"
+        "Not WPA-2 Enterprise because admins are not authenticated!"
+
+
+7.  Filing cabinets moved to main office... problems with connectivity to WLAN
+
+Answer: [Reflection]
+why:    "Packets are corrupted, not lost totally. Hence reflection nad not absorption"
+
+8.  Wiring to support 100BaseTEthernet, calls for UTP cable. Which cable should be used?
+
+
+Answer: [Cat 5e Plenum]
+why:    "UTP is unshielded twisted pair. Cat 7 is only available shielded"
+        "Plenum reduces fire risk, routed through ceiling"
+        "Cat 5e is approved for 100BaseTEthernet"
+
+
+9.  Host cannot communicate with other network hosts... recent
+    subnet mask 255.255.255.0
+    Need to test whether TCP/IP protocol stack loaded and NIC of devices are working
+    What command should be used
+
+Answer: [ping 127.0.0.1]
+why:    "This is the IPv4 loopback address (home), used to test TCP/IP stack & NIC"
+
+
+10. Need to communicate between offices, no eavesdropping. What should be used?
+
+Answer: [Site to site VPN]
+
+
+11. Company developing several web apps... want to use their own development app and data
+    3rd party responsible for hardware, OS and storage management. What service should be used
+
+Answer: [Platform as a Service]
+Why:    "PaaS provides a development platform"
+        "SaaS gives all responsibility to provider, just software"
+        "IaaS involves customer taking a large amount of responsiblity"
+
+
+12. Website hosted by single IP address, want users to be able to navigate using multiple domains
+
+Answer: [A record for www.example.com -> IP, CNAME record for example.com that points to www.example.com]
+
+
+13. Faulty DNS records are causing connection timeouts. Which troubleshooting steps are next?
+
+Answer: [Establish an Action plan]
+why:    "We know the problem, also the theory, next is action plan"
+
+
+14. Primary benefit of moving a datacentre to the cloud?
+
+Answer: [Increased elasticity in response to seasonal workload]
+why:    "Cloud = Scalable back and forth"
+
+
+15. Characteristics of NAS and SAN storage
+
+Answer: [SAN: Emulates directly attached storage for servers]
+        [NAS: Maintains own file system + data access is through remote file system I/O]
+        [SAN: dedicated network with multiple storage devices]
+        [SAN: extreme high speed data transfer]
+
+why:    "NAS is a single storage device, SAN is a network of them"
+        "NAS maintains its own file system"
+
+        "SAN storage is structured in blocks, emulating directly attached storage"
+        "Extreme speed data transfers"
+
+
+16. Site to site VPN needed, users need access to shared resources
+
+Answer: [IPSec VPN]
+why:    "IPSec VPN creates a full WAN link, resources accessible w permissions"
+        "SSL and TLS VPNs are limited to web sites (port 443), hence no access to files"
+        "PPTP is too old, not advised"
+
+
+17. In a multi tier networking architecture, where is VLAN routing most likely?
+
+Answer: [Distribution]
+why:    "Dist layer implements routers and l3 switches"
+        "VLANs are defined on access switches"
+        "Access layer provides connectivity to end points, routing of VLAN traffic occurs in dist"
+        "Top of rack switching introduces latency"
+
+
+18. Branch allocated 192.168.1.64/26. What 3 IP addresses can be used by devices?
+
+Answer: [X.1111, X.65, X.98]
+why:    "Subnet mask is 26 bits long, hence 6 bits for hosts (64)"
+        "Network address is 192.168.1.64, broadcast is 192.168.1.127"
+        "Therefore usable range is 192.168.65 -> 192.168.1.126"
+
+
+19. Upgraded from copper to fibre, concerned about damage. What should be monitored first to validate this?
+
+Answer: [Increase in CRC errors]
+Why:    "CRC finds corrupted packets using checksums"
+        "This is a layer 1 issue, layer 1 theory"
+
+
+20. Office is prewired with Cat 6. How to make move as smooth as possible
+
+Answer: [Labeling]
+
+
+21. Admin wants an outdoor WAP installed, however EIRP is lower than required. 
+
+Answer:
+why:    "Effective Isotropic Radiated Power, measure of how powerful signal is in ideal circumstance"
+        "Replace antenna cables with lower loss ones"
+        "Re orienting WAP will not affect EIRP"
+
+
+22. Client has IP 192.168.1.2/16. What is the subnet broadcast address?
+
+Answer: [192.168.255.255]
+why:    "16 bits network addr, 16 bits host addr. Therefore range of valid IPs 192.168.1.2 -> 192.168.255.254"
+        "Subnet broadcast is the final IP, outside available range"
+
+23. Large org has several offices across world. Want to ensure consistent instructions and management
+
+Answer: [Standard Operating Procedures (SOP)]
+why:    "Net config baselines are only for initial, not ongoing management"
+        "Change management deals with tracking changes, not doing them"
+        "Acceptable Use Policy describes how devices can be used, not how they're managed"
+
+
+24. A company defines VLANs on L2 switches. Traffic must flow between VLANs, switcches won't host the same VLANs
+
+Answer: [Use tagging on switch interconnects]
+why:    "802.1Q tagging fits perfectly. Switches apply tags based on VLAN, forward traffic to VLAN 802.1Q ports/ trunk ports"
+
+
+25. Org planning a new 802.11 deployment. How to maximise performance allowing simulatenous communication streams between clients and APs
+
+Answer: [MU-MIMO]
+Why:    "Multi User Multiple input multiple output. allows AP to communicate with multiple clients using multiple comm streams per user"
+        "Link Aggregation Control Protocol (LACP) is for ethernet networks, not wireless (does increase throughput by allowing interfaces to operate as one virtual interface) "
+
+
+26. Disaster recovery, trying to prioritise system restoration. What should admin do first?
+
+Answer: [Check the RTO]
+why:    "RTO specifies amount of time a system can be down."
+        "Recovery Point Objective refers to a moment in the past they want to get to. Doesn't affect restoration priorities"
+
+
+27. Small company subscribed to productivity application suite. Access through web interface, employees store data locally. What mdoel describes this?
+
+Answer: [Public]
+Why:    "Multiple organisations and users have access to a software. SaaS is usually hosted on public clouds"
+        "Private cloud means hosted on private network. Hybrid combines cloud based and on premises services/resources
+        Hence not hybrid"
+
+
+28. What statement describes traffic shaping?
+
+Answer: [Excess traffic is buffered until BW is available]
+why:    "Feature of QoS, BW represented as tokens, tracks flow's rate of transfer. If all the tokens are used, packets are buffered"
+
+
+
+29. Give two exmaples of social engineering attacks.
+
+Answer: [Phishing, tailgating]
+
+
+30. What command line interface should be used to verify a hardware address of device connected to local area network?
+
+Answer: [ARP]
+why:    "ARP command shows mappings of IPs to physical adddresses"
+        "Not ipconfig as that only shows MAC address of local device. It shows TCP/IP Settings"
+
+
+31. PC1 is unable to connect to the internet. What is the msot likely cause (DHCP servers shown)
+
+Answer: [Rogue DHCP server]
+why:    "PC1 received IPs from DHCP 10.10.10.10, but it should be from 192.168..."
+
+
+32. PC1 and PC2 are connected to a managed switch. What is the minimum required config so that they can communicate?
+
+Answer: [IP Addr, Subnet mask, default gateway]
+Why:    "IP address and subnet mask are required for PC1 & PC2 to communicate within same VLAN, however they're in differnet ones"
+        "Because they're on separate VLANs/Subnets, we must use a router. Hence default gateway"
+
+
+33. Match technology with use case
+
+Answer:
+[Load Balancer:             evenly distribute traffic between servers]
+[Wireless Controller:       centralise authentication, mitigate radio interfer. improve BW]
+[Proxy server:              Acts as a layer of protection between hosts and external websites]
+
+
+34. What type of device allows a company to locate devices that have been moved to a new location?
+
+
+Answer: [Asset Tracking tags]
+
+
+35. Users report losing access to a network shared drive. What should be done next?
+
+
+Answer: [Gather more information from users]
+Why:    "Issue has not been decribed in detail, needs more information"
+
+
+36. Computers on one subnet are unable to resolve host names in other subnets, other subnets don't experience same problem. Cause?
+
+Answer: [Port 53 is blocked on the 192.168.1.1 interface]
+why:    "DNS resolution uses port 53. Because the problem is only on one subnet, must be a problem with the interface facing that subnet"
+
+
+37. A company is replacing wired LAN with wireless LAN configured for WPA2. They need the most secure encryption protocol for WPA2
+
+Answer: [CCMP-AES]
+Why:    "Counter Mode Cipher Block Chaining Messages - AES is the default enc protoocl for WPA2"
+        "TKIP is for legacy devices and reverse compatibility."
+        "EAP-TLS and EAP-FAST do not encrypt traffic, only upon initial connection of clients"
+
+
+38. Company wants WLAN topology without new physical wiring. Needs: 5GHz, MU-MIMO and at least 2,100Mbps.
+    Company also wants to use PoE solution providing at least 25W of power. WHat two devices are needed?
+
+Answer: [AP 802.11ac Wave 2 standard, switch 802.3at standard]
+Why:    "Power over Ethernet (PoE), 802.3at is the most common"
+        "switch 802.3at provides MU-MIMO, 5GHz, 2Gbps throughput"
+        "802.11ac Wave 1 only offers SUMIMO, only 850 Mbps throughput"
+
+
+39. Primary benefit of MFA?
+
+Answer: [Mitigation of Phishing attacks]
+
+
+40. Which layer of OSI do routers operate at?
+
+Answer: [Layer 3 Network]
+
+
+41. What is the role of MIB when implementing SNMP?
+Simplified Network Management Protocol
+Management Information Base
+
+Answer: [Collection of manageable device information that identifies device property info]
+why:    "MIB is a database of device definitions. SNMP uses MIB for device specific management information"
+        "Device that collects info and issues command requests is Network Management Station (NMS)"
+
+
+42. Company opening new office, 12 access points in the immediate vacinity, using chanels 1, 6, and 11. Mitigate interference
+
+
+Answer: [Use the 5GHz band]
+Why:    "Existing APs are using available frequencies of 2.4GHz. 5GHz offers more than 3 non overlapping bands"
+
+
+43. A document includes info on how employees can use organisations equipment
+
+Answer: [Acceptable Use Policy (AUP)]
+
+
+44. Company's ecommerce platform constantly crashes due to large vols of traffic. Best option to increase availability?
+
+Answer: [Deploy a web server farm, configure load balancing]
+
+
+45. Company has configured services and applications using PaaS. Want to implement a secure connection from on site router to new platform.
+
+
+Answer: [IPSec]
+why:    "IPSec is an umbrella of protocols, used to create a site to site VPN, "
+        "PPTP has shown vulnerabilities"
+        "TLS/SSL does not have shown tunneling capabilities"
+        "L2TP does not provide encryption"
+
+
+46. What should a company use as an authentication and authorisation server for WPA2-Enterprise?
+
+Answer: [RADIUS Server]
+Why:    "WPA2-Enterprise requires a RADIUS server, only option for authetication and authorisation. Also known as WPA2-802.1x mode"
+
+
+
+47. Primary use case for Infrastructure as Code (IaC)
+
+Answer: [Automated Provisioning]
+Why:    "IaC stores network device configs in readable, editable templates. These are applied to devices during automated provisioning."
+        "Not used to connect data centres, that's VXLAN"
+
+
+48. Network admin needs to ensure nodes can send traps when performance thresholds are breached. Which solution is best?
+
+Answer: [Deploy an SNMP management system, configure agents on nodes]
+why:    "SNMP monitors performance and event information and modify device configs. When performance thresholds reached, SNMP agents send traps to SNMP server."
+        "Syslog is a standardised protocol widely used on network devices and servers. Traps are associated with SNMP"
+
+
+49. Company is setting up WLAN. Need to reduce risk of signals being intercepted. Full coverage still needed within building. Antennas?
+
+Answer: [14dBi between buildings, 5dBi omnidirectional within buildings]
+why:    "Gain, measured in dBi, relative measure of antennas ability to direct signal in a direction"
+        "Hence, higher dBi, more focused in one direction"
+        "Therefore large gain between buildings (focused), low gain within buildings (coverage)"
+
+
+50. Network admin finds a router being managed on port 23. What is done first?
+
+Answer: [Configure SSH]
+why:    "Port 23 is telnet, network protocol for remote access that is unencrypted"
+        "SSH is the secure version"
+
+
+        32 / 50 = 64%
+        Not bad

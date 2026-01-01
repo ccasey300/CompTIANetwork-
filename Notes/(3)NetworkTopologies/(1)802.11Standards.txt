@@ -1,0 +1,46 @@
+"802.11 Standards:"
+    * These are wireless standards, radio based transmission
+    * Wireless radio waves have two frequencies, 2.4GHz band & 5.0GHz band
+    * We use the term band because of multiple channels used around those frequencies
+
+    * Speed
+    * Range
+    * Frequency
+
+    * Higher frequency, reduced range. Tradeoff
+
+    "IEEE 802.11"
+        * 1-2 Mbps @ 2.4 GHz, considered slow.
+        * This was the original standard.
+
+    "IEEE 802.11a"
+        * 54 Mbps @ 5GHz.
+        * Encoding changed, improved
+
+    "IEEE 802.11b"
+        * 11Mbps @ 2.4GHz, faster due to better encoding
+        * Backwards compatible with original 802.11, device detected and network slows down
+    
+    "IEEE 802.11g"
+        * 53Mbps @ 2.4Ghz. Much faster, due to multiple antennas.
+        * Multiple antennas on transmitting device, allows wireless access points to set up two channels (based on direction)
+        * Multiple throughputs set up by this method
+
+    "IEEE 802.11ac"
+        * 433Mbps - 1.3Gbps @ 5.0 GHz
+        * Bandwidth intensive applications
+        * Combines bands for data hungry process
+        * Other workstations suffer as a result, but this increases throughput to single station
+
+
+    "WiFi 6 (802.11ax)"
+        * Theoretical speeds of 9.6Gbps
+        * Better encoding
+        * Both 2.4GHz and 5.0GHz
+
+    "WiFi 6E"
+        * Theoretical speeds of 9.6Gbps
+        * 6GHz, recently become available (military and television relinquished)
+        * Short range, large bandwidth and speed
+        * Better throughput, still suffers range.
+        * Faster than WiFi 6.

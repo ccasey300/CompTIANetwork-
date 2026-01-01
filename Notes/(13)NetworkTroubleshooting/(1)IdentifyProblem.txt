@@ -1,0 +1,58 @@
+"Identify The Problem:"
+    * Best practices for identifying problem, establish probably cause
+        test theories, formulate plan of action to resolve, etc.
+
+    * Implementing and following a network troubleshooting methodology
+    * Logical approach
+    * Follow the same steps
+    (Any given issue may present different challenges)
+
+    "Common Questions"
+        * Ascertain important information about the problem
+
+        * Was the device functioning? Did it work at any time?
+        * When was it last functioning?
+        * Has anything changed?
+
+        "Identifying the Problem"
+            * What's the problem? Need to know before a solution
+            
+            * Gather as much information as possible
+
+            * implement a process for issue at hand
+
+            * Software tools, e.g IPconfig, ping, could verify whether user has valid IP, whether default gateway is up
+
+        "Initial Assessment"
+            * Current state of device, is it working for other applciations
+            * Physical damage
+            * System state no vs. prior state (Wifi access before?)
+
+        "Duplicate the Problem"
+            * Document every step to duplicate
+            * Regardless of outcome of duplication steps, document
+
+            * Identify additional issues
+            * Question users
+
+            * Observed behavior
+            * Applications used, whether its new or been used for a while
+
+        "Identify the Symptoms"
+            * What was happening when the issue arose
+            * Determine effects on device or network
+
+            * Did applied remedies fix the problem?
+
+            * Identify changes in environment
+            -> Was new hardware/ system updates implemented?
+
+        "Approaching Problems"
+            * Approach each problem individually
+            * Isolate and address problems one at a time
+            * Avoid jumping to big picture, focus on individual errors
+
+            * Consider things beyond the scope of problem when nothing else works 
+            (don't make large leaps until you have to)
+
+            * Determine the next step, don't jump ahead

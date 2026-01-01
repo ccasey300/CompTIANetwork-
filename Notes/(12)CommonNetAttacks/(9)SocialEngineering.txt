@@ -1,0 +1,34 @@
+"Social Engineering Attacks:"
+    * Doesn't rely on technical skill but one of the most successful
+    * Relies on people divulging secure information
+    * Victims believe they are dealing with a legitimate entity
+    * Believe information being provided is necessary to e.g prove their identity
+
+    * Telephone calls, emails, face to face conversation, viruses, scareware
+
+    "Why Email SE is so Effective"
+        * Most people have email accounts
+        * People rarely question integrity of email
+
+        * Email applications are good at flagging these, individuals are becoming more savvy also
+
+        * Giveaways include domain name, URL of website, certificate not having name of legitimate entity
+            contact links not working
+
+        * Best defense is knowing that reputable banks would never ask to verify ID over email
+    
+    "Social Engineering in Social Media"
+        * Fake or cloned accounts
+        * Maybe they private message contacts of the original account
+
+        * Targeted scams, fake fundraisers, giveaways, etc.
+        * Asking seemingly benign questions, very similar to 2FA (e.g first pets name)
+
+        * In many cases, easy to catch. Out of place, link included, message received may not include your name
+
+    "HelpDesk Fraud"
+        * Attacker makes contact pretending to be from the helpdesk
+        * Effective with outsourced IT organisations
+
+        * Typically conducted via telephone or email
+        * E.g suspicious activity on your account, we want to secure it, you need to verify your identity

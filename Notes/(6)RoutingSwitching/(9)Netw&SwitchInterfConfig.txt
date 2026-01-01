@@ -1,0 +1,64 @@
+"Network and Switch Interface Configuration"
+
+    "802.1Q Port Tagging" (.3=eth, .11=wireless)
+        * IEEE standard for VLANs
+        * Tagging eth frames so that switches can identify and segregate traffic
+        
+        ** This is what allows VLANs to share switches but isolate traffic to their VLAN
+        * Isolate traffic
+        * Prevent access between networks without physical reconfiguration
+
+        "Key advantages"
+            * Allows isolation of traffic, increased security
+            * Facilitates segmenting networks
+            * Optimise BW, reduce latency
+            * Simplify management across multiple VLANS
+ 
+    "Link Aggregation"
+        * Combine multiple Eth links into one logical link
+        * E.g connecting one switch to another
+        * Once combined, Link Aggregation Group (LAG)
+        * Link Aggregation Control Protocol (LACP), prevent errors in setup of L.A
+
+        ** If switches unmanaged, link aggregation not supported
+
+    "Key Features of Link Aggregation"
+        * Efficient use of resources by load balancing across links
+        * Availability and reliability
+        * Optimise BW
+        * Lower costs
+
+    "Configuring for Link Aggregation"
+        * Each participating devices must support link aggregation
+        * All devices must have same settings: port speed, duplex mode, flow control, MTU
+        * If switches have VLANs, members of LAG must also belong to same VLAN
+        * Avoid connecting two devices with more than one cable until LAG configuration complete
+            -> Easy to create a network loop
+
+    "Voice VLAN"
+        * Allows for dedicated path for voice packets
+        * Reduce contention, improve clarity
+        * Quality of Service, prioritise VoIP
+
+        "Voice VLAN config"
+        * Managed switches (distinguish traffic type) required
+        * Quality of Service protocol must be supported & enabled
+        * Config best practices
+
+    "Speed Settings"
+        * Configured, by default fastest speed supported by switch
+        * May have to adjust for slower connected devices
+        * Each end of any given connection are set to same speed
+        * Many switches do auto negotiation, devices poll eachotehr
+
+    "Duplex Modes"
+        * Ability for traffic to flow in both directions
+        * [half duplex]     One at a time, one listens while other talks
+        * [full duplex]     Talk and listen at the same time
+
+    "Impact on Network Performance"
+        * Speed mismatch could result in one device flooding another
+        * Duplex mismatch could result in more collisions, retransmission required
+        * Both can reduce speed of network
+
+        ** Typically settings are correctly chosen by defualt, however should check irregularly

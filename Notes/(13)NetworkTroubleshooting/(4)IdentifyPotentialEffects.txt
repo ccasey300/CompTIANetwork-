@@ -1,0 +1,25 @@
+"Identify Potential Effects:"
+    * Process of establilshing a plan of action to resolve problem, address effects of said plan
+    * Once the problem has been identified, solutions needs to be implemented
+    * An action plan must be devised first
+
+    * Need to consider potential side effects
+    * Don't make assumptions
+    * Planning is key to troubleshooting
+
+    * CAn the solution be implemented right away?
+    * Does more work need to be done first?
+
+    * Depending on severity, issue may require a complex solution
+    * Build a step by step plan
+    * Identify potential repercussions (users offline)
+
+    * Once a plan is established, solution can be implemented
+    * Best case problem is solved straight away, otherwise go back to plan and reassess
+
+    "If the Solution Doesn't fix the problem:"
+        * Retrace your steps, did you miss anything?
+        * Attempt alternative solutions
+        * Go back to plan, see what else can be done
+        * This all depends on the complexity of problem/environment
+        

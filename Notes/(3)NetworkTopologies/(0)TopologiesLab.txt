@@ -1,0 +1,58 @@
+"Network Topologies Lab"
+    * Network topologies and architecture refer to the structural layout of a computer network.
+    * [Physical]    How the devices are connected, layed out
+    * [Logical]     How devices communicate with one another
+
+    "Exercise 1: Star Topology"
+        * Logical network topology for LAN.
+        * All communications routed through a central node
+        * We will use Hyper-V, allows us to create VMs in two steps:
+            1.  Create a shell, name the VM, memory, storage
+            2.  Install OS
+
+        1.  Load the ACIDC01 server, select Hyper-V
+        2.  Open Hyper-V Manager, select virtual switch manager, create virtual switch, internal
+        3.  New -> Virtual Machine, next, name it, finish
+        4.  Select this VM, go to settings, select network adapter from hardware
+        5.  In network adapter, virtual switch dropdown, central switch, okay
+        6.  Back to actions, new virtual machine, name it, finish
+        7.  Go to settings for second VM, network adapter, virtual switch dropdown, central switch, okay
+        8.  Star topology created, both VMs connected through central switch to server (central node)
+
+
+    "Exercise 2: Mesh Topology"
+        * All nodes in network are connected to all other nodes
+        * Redundant links, high reliability and fault tolerance
+
+
+        1.  Open Hyper-V, go to virtual switch manager
+        2.  Create virtual switch, internal, name it, apply
+        3.  Create second virtual switch, internal, name it, apply
+        4.  Repeat for a third time
+        5.  New->Virtual machine, name it, finish
+        6.  Go to settings of VM, 
+        7.  Hardware>Network Adapter>WS1 (our first switch), apply
+        8.  Same window, advanced features, enable NIC teaming, apply
+        9.  Add hardware, Network adapter>add, WS2 (second switch), apply
+        10. Same window, advanced features, enable NIC teaming, apply
+        12. Repeat for the final switch (WS3)
+
+        13. Create a second VM, apply above steps to connect to Ws1, WS2, WS3. 
+        14. Create a third VM, do the same. Now we have a full mesh network, each VM connected to 3 switches
+
+    
+    "Questions:"
+        1.  In which network topology each device in the network is connected to a central hub of communication or switch?
+        Star
+
+        2.  In Hyper-V, each virtual machine network adapter connects to which of the following devices, to enable network communication?
+        vSwitch
+
+        3.  Within a Virtual Machine (VM), which of the following emulates a physical network interface card?
+        Virtual Network Adapter
+
+        4.  In which network topology are all nodes connected directly to all other nodes?
+        Mesh
+
+        5.  What capability groups multiple host network adapters into one logical interface?
+        NIC Teaming

@@ -1,0 +1,18 @@
+"Star Topology:"
+    * All systems connect to a hub, central node, also known as hub and spokes
+    * Different from original HUB, switches are more intelligent, identify device by MAC, dedicated link
+
+    * Typical of parts of network that connect to hosts, edge of network
+    
+    "Advantages"
+        * Only failed nodes are affected, dedicated links
+        * Fast, P2P, transmit out of the box
+        * Easy to modify, link several star tops together
+        * Simplifies troubleshooting, each node has its own connection
+
+    "Disadvantages"
+        * If central hub fails, everything goes down
+        * Can be slow, little bit of processing required, can bottleneck if overloaded
+        * Capacity determines performance
+        * Damaged cable can disrupt the whole network
+        * Can be expensive, particularly for high speed

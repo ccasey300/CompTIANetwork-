@@ -1,0 +1,198 @@
+"OSI Model: Open Systems Interconnection Model"
+    1.  Physical        Bits on the wire            
+    2.  Data Link       
+    3.  Network         
+    4.  Transport       
+    5.  Session         Authentication
+    6.  Presentation    
+    7.  Application     
+
+    - PDNTSPA          Please Do Not Throw Sausage Pizza Away
+
+* Model developed as a set of standards so that manufacturers can produce products (IoT) that work seemlessly.
+* Describes the functions of a network system. OSI indicates what FUNCTIONs should be completed by software/hardware and the output of the layer
+* Defines the rules for effective communication.
+
+* Each layer for device A communicates with corresponding layer on  device B.
+
+
+    "LAYER 1: Physical Layer"
+        * Bits on the wire, passes information on to the data link layer.
+        * Ethernet has standards regarding its operation, this layer.
+        * Twisted pair copper, Fiber optic, etc.
+        * How are these plugged into the networking devices/ Computers? CONNECTERS! E.g RJ45
+        * Fibre optic uses straight tip connectors.
+        
+        ** [Encoding/ Signalling]: Transforms data from bits to signals, signals sent over network
+
+        ** Layer 1 is about transmission, topology and network design, bitrate control.
+
+
+    "LAYER 2: Data Link Layer"
+        * Receives data from layer 1, interprets, passes to network layer.
+        * Also receives data from network layer and sends out through interface (physical).
+        * "Data moves from one device to the next"... node-to-node delivery.
+        * Uses frames to represent data, adds physical addresses.
+        [frame] Created by the data link layer, block of data to be transmitted, physical address added.
+
+        [layer 2 responsibilities]      Physical addressing, Framing, access control, flow control, error control.
+
+
+        "Protocols in the Data Link layer"
+            * Synchronous Data Link Control (SDLC)
+            * High-Level Data Link Control (HLDC)
+            * Serial Link Interface protocol (SLIP)
+            * Point-to-point protocol (PPP)
+            * Link Access Protocol (LAP)
+
+        "Transmission Control"
+            * Establishing and terminating links.
+            * Media access management
+            * Flow control (rate of data transmission)
+            * Error control
+            * Access Control
+
+        "Logical Link Control (LLC)"
+            * Can be connectionless or connection based depending on use case.
+            
+        "Medium Access Control (MAC)"
+            * For connection to physical media
+            * 12 char hexadecimal value, burned into hardware.
+    
+
+    "LAYER 3: Network Layer"
+        * Connects nodes across multiple networks. (Vs data link connecting nodes within a network)
+        * Accepts data from transport layer above, passes to data link (transmission)
+        * Takes data from data link layer below, passes to network layer above (receive)
+        
+        * Packets are transmitted across networks.
+        * They are addressed with network layer addresses.
+        -> Also responsible for network address conversion.
+        * Responsible for source to destination delivery.
+        * Uses routing to achieve this.
+
+        "Routing"
+            * Connecting across networks.
+            * Determining best path.
+            * Routers are devices that are reponsible.
+            * Logical connections between different types of networks (wired ethernet, fibre optic, wireless)
+            * Allows to combine various networks to create larger networks.
+
+        "Logical addressing"
+            * Define an addressing scheme that will work globally, combine any number of networks.
+            
+        "Packetizing"
+            * Create packets, receive data from data link.
+            * Encapsulate, add IP address to the data.
+        
+        "Fragmentation"
+            * Network may not be able to handle size of packets.
+            * How to define a way to fragment packets and label so that they are easily reconstructed.
+        
+
+    "LAYER 4: Transport Layer"
+        * Responsible for successful transport of data from one node to the next.
+        * Creates a pipline between one PC and another.
+        * Takes services from session layer, provides services to network layer (transmission)
+        * Vice versa for RX
+
+        "Responsibilities"
+            * End to end message delivery.
+            * Error checking
+
+            * Message acknowledgement.
+            * Session multiplexing.
+            * Service point addressing.
+
+            "Data Delivery"
+                * TCP connection based (error checking, in order data)
+                * UDP   (no guarantees, faster)
+
+                
+    "LAYER 5: Session Layer"
+        * Creates sessions/ connections between two computers
+        * Encryption, logons, session layer responsible.
+        * Can setup multiple sessions, (email, file transfer)
+        * Multiple sessions on client side can connect to multiple on server side.
+        
+        1.  Establish connection
+        2.  Maintain connection
+        3.  Termination
+
+        "Session Support"
+            * Encryption/tunnelling
+            * Name recognition (higher level than IP/ Mac)
+            * Loggin in, credentials, handled at the session layer
+            
+        "Dialog Control"
+            * Data transfer between two PCs.
+            * [Simple]      One way, file download
+            * [Half-Duplex]      Both communicate but not at the same time (using ACK)
+            * [Full-Duplex]      Both communicate at the same time
+
+        "Layer 5 Protocols"
+            * Domain Name System (Resolves domain names into IPs of servers)
+            * NetBIOS (Microsoft)
+            * Remote Procedure Call (remote access)
+            * Network File System (NFS) allows client to connect to server and download files.
+
+    "Layer 6: Presentation Layer"
+        * Data comes in, travels up stack, presented to application in a form it understands.
+        * Presents data in a uniform data, whether JPEG, MP3, MP4, etc.
+        * Masks any difference in data between two different systems.
+        * Application is not aware of underlying network, just receives data that is interpreted
+        
+        "Responsibilities:"
+            * Masks differences in data between systems
+            * Formats data that is to be presented to application layer
+            * Translates data into a common format known to the application layer
+
+        * When sending data across network connection there are two formats used:
+            1.  ASCII
+            2.  EBCDIC
+
+        "Data Conversion:"  
+            * Bit order is important (sequence numbers help)
+            * Character return/ line feed, another char used to represent other data across network
+            * Integers / float points, how to standardise the transfer of numbers using these two forms
+
+        "Encryption"
+            * At layer 6 encryption exists.
+            * Encryption involves scrambling data, only someone with certain information (key) can read
+        
+        "Compression"
+            * Looks for repeating patterns in data, reduces the number of bits to be transferred
+        
+
+    "LAYER 7: Application Layer"
+        * Defines protocols used by applications on computer.
+        * Examples include protocols used to access hard disk, access USB drive, network drive, etc.
+        * Serves as an interface for users and appplication processes to access network services.
+        * A collection of protocols to support the application (e.g DNS called by application layer)
+        
+        "Layer 7 Protocols:"
+            * FTP:  File Transfer Protocol
+            * DHCP: Dynamic Host Configuration Protocol
+            * DNS:  Domain name system
+            * SMTP: Simple mail transfer protocol
+            * HTTP: Hyper Text Transfer Protocol
+
+            - Some of these are present in other layers, however they have a fxn at the application layer
+
+        * Browsers operate at level 7. This is possible because their function is isolated from the rest of the OSI
+        * They all use HTTP, HTML etc. They all understand common protocols
+
+        [Protocols]     Define interoperability between two systems
+
+
+    "Summary:"
+        * Open Systems interconnection Model
+        * 7 Layers, 'Please Do Not Throw Sausage Pizza Away'
+
+        1.  Physical            bits
+        2.  Data Link           frames
+        3.  Network             packets
+        4.  Transport Layer     
+        5.  Session Layer       
+        6.  Presentation
+        7.  Application

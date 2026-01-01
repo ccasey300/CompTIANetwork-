@@ -1,0 +1,33 @@
+"Collapsed Core Architecture"
+    
+    "Enterprise Campus Network Models"
+        * Previously looked at 3 tier model
+        * Now we will look at 2 tier model
+        * Meant for networks that are slightly smaller
+        * Perhaps don't need the extra hardware for 3 tier
+
+    "2 Tier model/ Collapsed core architecture"
+
+    ** NO ACCESS LAYER
+
+        1.  Access Layer
+            - Switches, routers and machines combined
+
+        2.  Core and Distribution layers combined
+
+
+    "Advantages"
+        * Suitable for small/medium campuses
+        * Simplified networking protocols, only using few layer 2 switches and router
+        * Easier to control traffic, less devices, less protocols
+        * Lower cost, less hardware
+
+    "Disadvantages"
+        * Loss of resilience, switches no longer have redundant links to distribution layer
+        * No longer have multiple links to the core
+
+        * Difficult to manage, don't have control from a top layer to aggregate major data streams
+        * May have to configure multiple devices to achieve the same
+
+        * Limited scalability, bad for large networks
+        * Can be converted, just add a layer and move switches and routers around

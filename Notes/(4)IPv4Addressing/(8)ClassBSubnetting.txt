@@ -1,0 +1,20 @@
+"Subnetting a Class B Network"
+    * Example:
+
+    - Host1:        [172.16.0.100]      ... Default class B
+    - Host2:        [172.16.32.150]     ... ~ 65,000 possible values 
+    - Subnet Mask:  [255.255.0.0]       ... 16 bits available for host addressing
+    - CIDR:         [172.16.0.1/16]     ... 16 bits network addr
+
+    * Default is single subnet of ~65,000 hosts
+    * Currently, both hosts are on the same network (bitwise mult)
+    ** Also remember that host portion of subnet mask is all 0s. Hence 0 x 0/1 = 0, always the same! => same network
+
+    * When subnetting, ask how large we want a subnet to be? e.g 3,000. Find closest binary value >3,000, 12 bits!
+    => In this case, 12 bits for host addressing & 20 bits for network addressing.
+    ==> Hence, 2^4 = 16 subnets, 2 ^12 hosts
+    * Subnet becomes: [11111111.11111111.1111 0000. 00000000]
+    * CIDR: [172.16.0.1/20]... 20 bits for network addressing
+
+    * Even if you don't fill all 16 networks, doesn't matter. These are private addresses.
+    

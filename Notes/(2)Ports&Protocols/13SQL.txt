@@ -1,0 +1,55 @@
+"Structure Query Language (SQL)"
+    * Programming language used to manage relational DB information
+    * Differs from protocols, SQL is used to develope databases
+    * However, SQL is used for communication across devices like a protocol
+    * Uses TCP port numbers, depends on variant of SQL (port 1433 for Microsoft)
+
+    * Relational DB, data stored in table, records in other tables can be connected/related to others
+    * Add, remove, edit, retrieve records
+    * Optimise DB performance
+
+    "Key components of SQL"
+        * [Tables]  Spreadsheet
+        * [Column]  Data of the same category (name)
+        * [Row]     Also known as record, collection of all vals across column
+        * [Statements]  Commands used to work with records, objects, or whole databases
+        * [Stored Procedures]   Saved collections of SQL statements used to perform tasks (sanitisation)
+
+    "How SQL Works"
+        1.  [Parser] checks commands for syntax errors, objects
+        2.  [Relational engine] plan for retrieving, updating data in an effective manner
+                                Also checks for integrity of relationships between tables
+
+        3.  [Storage engine]    Software component processing code and performing statements
+                                Reads and writes to DB files stored on physical disk
+
+    "SQL Advantages"
+        * Natural language (SELECT, INSERT, UPDATE, DELETE)
+        * Easy to learn and use
+        * Standardised language, integrates with many other languages
+
+    "SQL Commands"
+        * Categorised
+        1.  [Data Definition Language (DDL)]
+            Design and modify DB structure (creating or deleting tables, storage procedures)
+
+        2.  [Data Query Language]   
+            Used to retrieve information, query the database
+
+        3.  [Data Manipulation Language (DML)]
+            Used for writing new information, creating new records
+
+        4.  [Data Control Language (DCL)]
+            Used to manage permissions, grant and evoke
+
+        5.  [Transaction Control Statements (TCL)]
+            Control how statements are processed, how errors are treated (e.g rollback changes)
+
+
+    "Key Terms"
+        [SQL Server]        The name of Microsofts SQL platform
+        [MySQL]             Open source implementation, bought by Oracle
+        [SQL Injection]     Attack used to access DB in unauthorised manner. Often through front end app, no data sanitisation
+        [NoSQL]             Recent implementation, doesn't use SQL, stores data in a non relational DB. Simple structures, huge amount of data
+
+    

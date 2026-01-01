@@ -1,0 +1,44 @@
+"Subnetting a Class C Network:"
+    * Reason: Network is too large. Too much traffic, noise unmanageable
+    * Split a large network into multiple smaller networks
+    * Class C network uses 8 bits to address hosts => 254 hosts (+ router + broadcast)
+    ** Highly unlikely that you would subnet a Class C network (256 not large)
+
+    "Previous Example"
+        - Host1 IP:     [192.168.0.100]     ...default class C network
+        - Subnet Mask:  [255.255.255.0]     ... 8 bits available for host addressing
+        - Host2 IP:     [192.168.0.150]     ... total of 256 possible values (254 usable)
+
+        "How to determine if two hosts are on the same network??"
+            * Look at network address portion (192.168.0)
+            * How will they end up being on different networks?
+                -> Subnet mask
+
+            "Using Binary vals..."
+            * Multiply individual bits of host address with subnet
+            * Subnet mask is all 1s (255 is max), therefore same answer
+            * If the answer is the same for both hosts, on the same network. Otherwise on different networks
+
+        "Moving the Network/ Host division line"
+            * Giving/taking bits from the network/ host portion
+            * E.g 24 bits network address -> 26 bits network address
+                => 192.168.0.0/26 ... 26 bits of network address CIDR!
+
+            ** This results in the subnet changing from:
+            11111111.11111111.11111111.00000000 (/24... 8 bits host addressing)
+            11111111.11111111.11111111.11 000000 (/26... 6 bits host addressing) 
+
+            * Subnet Mask goes from 255.255.255.0 -> 255.255.255.192 (64 + 128)
+
+            * Results in decreased size of subnet, 64 hosts now.
+            * Inversely, we have created 4 subnets. (2 bits ^ 2)
+
+            ** Now, these hosts are on different subnets! Examining final octet, doing multiplication w/ subnet, different values!
+
+            ** TLDR, subnetting is the process of moving the division between network and host address
+            * Increased number of subnets, decreased number of hosts on each
+            * TO determine if two hsots are on the same subnet:
+                - bitwise binary multiplication of subnet x host
+                    => If same, on the same subnet
+
+            ** Remember, by moving this division line, subnet is always 1s!

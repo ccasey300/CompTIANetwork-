@@ -1,0 +1,32 @@
+"Virtual eXtensible Local Area Network (VXLAN)"
+    * Remember in LAN (trad), machines connecting at physical layer using MAC
+    * At the switch level, isolate certain ports to create a local networ
+    * Computers will then operate as if on a LAN! switch ~= physical link
+    * Thus, no need for routing
+
+    * 4096 VLANs allowed on Ethernet
+
+    * VXLAN is a new protocol that:
+        - Tunneling protocol
+        - takes ethernet (layer 2) traffic over IP network (layer 3)
+        - Thus computers will think they're on the same LAN
+
+    "VXLAN"
+        * Virtualisation standard, available on newer devices
+        * Share single physical network among different organisations
+        * A tenant cannot see the network traffic of other tenants (tunnel)
+
+        * Logical tunnel between src and dest
+        * MAC-in-UDP packet encapsulation
+        * Encapsulate UDP packet with IP and Eth header
+        * Packets routed like IP packets, can be routed globally
+
+    "Importance"
+        * Theoretical 16 million VXLAN, wider addressing space
+        * Create network segments between data centers
+        * Servers in different locations can be part of VXLAN
+
+    "Benefits"
+        * Run on any UDP capable network (any IP network)
+        * Physical layout and geography unimportant
+        * Virtual network creation forms physical network ports, connected at physical layer

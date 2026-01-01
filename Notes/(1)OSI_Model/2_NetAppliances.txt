@@ -1,0 +1,241 @@
+"Network Appliances, Applications and functions"
+    * Learn about various networking devices (switches, routers), and specialised network appliances.
+    * Intrusion prevention system (IPS), intrusion Detection System (IDS), proxy servers, NAS, etc.
+    * Explore common network functions such as VPNs, Quality of Service (QoS), time to live (TTL)
+
+
+    "Ethernet Network Switches"
+        * Most common is ethernet network switch. Connects multiple end points together
+        * Connection is an essential network function. Allows any two PCs to forward packets back and forth
+        * Switches are mainly layer two devices, they use MAC addresses to communicate within same LAN.
+        * Usually need a router if we want to communicate from one MAC to another.
+        * Creates connection between devies by learning MAC addresses.
+
+        (Upon first communication, device sends its own MAC)
+        * This fills the switch with MAC addresses within table.
+
+
+        "Layer 2 and Layer 3 switches"
+        * Layer 2 switch reduces number of broadcasts using tables. Less flooding, broadcasting
+        
+        * Layer 3 switch is closer to a router
+        * Can forward packets (IP addr), between networks, layer 2 cannot.
+        * Faster than router which examines data more closely
+
+        "Layer 3 Switches"
+            * Start looking at IP addresses. Allows comms within and between LAN(s)
+            * ARP: Address Resolution Protocol. Ties IP and MAC (Network based, hardware)
+            * Allows us to change IP into physical address (MAC), deliver data.
+            * Layer 3 switches allow data transfer between VLANs.
+            * Switch uses logic to separate ports between LANs. Segregation of network.
+
+        "Layer 2 vs Layer 3"
+            * Switch data between VLANs faster than a router. Router examines more deeply.
+        
+
+    "Ethernet Network Routers (Layer 3)"
+        * 2nd most common. Ethernet network routers.
+        * Connects two or more packet-switched networks. (we are on layer 3, network, packets)
+        * Examines IPs, guides and directs data based on network address portion of IP.
+        * Reads data, prioritises, selects best route. E.g using routing tables to decide between many routes
+        
+        "Key benefits of Routing"
+            * Connect networks
+            * Share things directly from router, NAS.
+            * Security features, firewalling etc.
+
+
+        "Types of Routers:"
+            1.  Core routers    @ center of network, switch data from network to network
+            2.  Edge routers    Sit between network and outside networks
+            3.  Distribution routers    Sit closer to the client, switching between e.g VLANs (layer 3 swithces could be used)
+            4.  Wireless routers    Accomodate wireless connections to computers
+            5.  Virtual routers     Software that moves data within virtual machines
+
+        "Some features of Routers"
+            * QoS
+            * Mesh networks (multiple interfaces on the routers)
+            * user configuration
+            * Automatic updates
+
+        
+    "Proxies and Load Balancers"
+        * Load balancers distribute network load. (Distribute requests amongst servers)
+        * Ensures high availability and reliability
+        * Enable scalability
+
+        [Load balancers]
+            * Can also define user based application security
+            * Application performance, provide same response times with virtual servers.
+            * Redirects requests to inside servers, based on least load.
+            
+        [Proxy Server]
+            * Middle man between user and some application.
+            * Used to control usage.
+            * Save bandwidth, have cache to save e.g DNS request
+            * Privacy, outside internet sees the proxy server, not the client.
+            * Apply security measures to the proxy, not the user.
+
+            "Proxy Features"
+                * Access control (URL filtering)
+                * URL universal resource locator
+                * Also content scanning, looking for inappropriate content.
+                * Content scanning
+                * Cache, faster, saves bandwidth
+
+
+    "Firewall Appliances"
+        * Security devices that stop unauthorised access.
+        * Monitors incoming and outgoing traffic, drops or blocks based on rules
+        * Firewall rules/ policies define & establish barrier between trusted network and outside
+
+        * Examine data packets, sometimes the data inside sometimes the addressing based on layer of FW
+        
+        * Two types:
+            1.  Hardware firewall. Only contains firewall software, contained functionality
+            2.  Software firewall. Protects users from traffic on the network
+            3.  Application firewall. At this layer (application), we examine e.g an entire document. E.g credit card number in email
+
+        * Packet filtering, filter based on IP.
+        * Circuit level, transport layer, port numbers decide filtering.
+        * Proxy servers have some firewall fxn, allows examining, block certain websites, etc.
+        * Next generation firewalls
+        * Stateful firewalls, looks at state of connection. I.e my PC decides what port to accept data through (browser), because firewall is stateful it doesn't drop
+
+
+        "Firewall Considerations"
+            * Technical objectives, (how fast, what level of OSI, where will it exist)
+            * Traffic inspection requirements, deeper you inspect, more expensive (e.g for application layer examination need to keep speed up)
+            * Cost
+
+
+
+    "Intrusion Detection System (IDS)"
+        * Monitors for malicious activity (viruses), suspicious activity, increases or decreases in certain traffic.
+        * Usually an appliance connected to the network
+
+        * [Out of band] traffic not travelling directly through, system monitors and takes a copy
+        * This is the difference between IDS and Intrusion Prevention System
+        * IPS sits in band, all traffic passes through, can stop based on anomalies.
+        * Problem, false positives, leads to bottleneck in IPS
+
+        * Typical that a system will do both, monitor and eventually take action 
+
+        "IDS Classifications"
+            * Network based (NIDS) ^^^ inspects all traffic
+            * Host based. installed on a high value asset, e.g databases, extra protection
+            
+            "Types of IDS"
+                1.  Signature based, download sign database on a schedule, well known threats/ suspicious activity 
+                2.  Anomaly based, Sits and learns from data traffic (normal), prone to false positives, adaptable
+
+            "IDS Advantages"
+                * Can be tuned to override false positives
+                * Data can be examined in context of protocol
+                * Used to perform attack analysis
+                * Can help improve overall efficiency.
+
+            "Problems with IDS"
+                * Source address can be spoofed 
+                * Encrypted packets, cannot be read without encryption key
+                * Analytic limitations, both human and system based
+                * False positives, may shut down network traffic
+
+
+    "Network Attached Storage (NAS) & Storage Area Networks (SAN)"
+        * Storage solutions connected directly to the network.
+        * NAS connects directly throgh ethernet, store and share data from various PCs
+        * Shared files appear in a shared folder (windows), allows remote access
+        * Flexible and scalable, can buy multiple
+        * Faster and less expensive than cloud, (ethernet vs download)
+
+        "NAS"
+            * Low cost
+            * Ease of administration, web page for configuration
+            * Redundancy to protect data
+            * Scalable, multiple on the same network
+
+        "NAS protocols"
+            * NFS Network File System (Linux)
+            * SMB Server message block (windows)
+            
+
+    "Storage Area Network (SAN)"
+        * More robust and expensive than NAS
+        * high performance applications, mission critical
+        * typically run on fibre network
+        
+        ** NAS uses Eth protocols, data sent in packets (frag)
+        * SAN doesnt use these, it uses blocks of data, faster data transfer
+        
+        "SAN Benefits"
+            * Allow access to many more hard disks.
+            * Higher speeds with fibre optic
+            * Better management of storage, has an OS not just simple website
+            * Enhances data protection, redundancy
+
+        
+    "Wireless Access Points (WAP) and Controllers"
+        * Special purpose connection device for wireless LANs
+        * APs are used to provide a hotspot for clients in vicinity
+        * Bridge between wired and wireless networks
+        * Often multifuncitonal device, howver in corporate network typically a separate device
+
+        "WAP functionality"
+            * Easy to eavesdrop compared to wired connection.
+            * Wireless adapter allows for monitoring of this wireless traffic
+            * Hence need good security, extend wireless range of service
+
+        "Service Set Identifier (SSID)"
+            * SSID is a name of a network, what shows up when searching for wifi
+            * SSID broadcasted so users can find.
+            * SSID can be hidden, however this is easily overcome with downloadable software
+
+            * Malicious/ rogue access points, easily done with access to an ethernet connection
+
+            * [evil twin]   broadcast the same SSID, used for phishing, legitimate looking imposter
+
+
+
+    "Content Delivery Network (CDN)"
+        * Worldwide collection of caching servers, serve content to users to reduce latency
+        * CDN is a caching server, reduces delay by bringing content closer to users
+        * Cloud based service that charge content providers
+
+        "CDN process"
+            1.  User requests content (via URL)
+            2.  CDN point of presence (POP) server redirects request to CDN nearby user
+            3.  Origin servers continually provide content to be cached by CDN servers
+
+        "What are they used for?"
+            * Websites
+            * Corporate cloud storage
+            * Media files on web servers, video streaming
+
+        "Configuration for CDN"
+            * Geo filtering, block based on source IP address. Countries have blocks of IPs
+            * Content compression, reduces amount of data travelling, increase speed
+            * caching rules, based on usage for example. FR version available in france, EN in Ireland
+            * HTTPS custom domains within the CDN, redirects to a certain caching server
+
+
+
+    "Common Networking Functions"
+        1.  Quality of Service
+                * Manage data traffic to reduce packet loss, latency, jitter on a network
+                * prioritise network traffic for higher performing, less important traffic waits
+                
+            Use cases:[television signals, gaming, VoIP, media streaming]
+            These are all intolerant to jittering, latency
+
+        2.  Virtual Private Network (VPN)
+            * Encrypted connection between PC and server, private tunnel between networks/PCs/etc.
+            * Safely transmit sensitive data, prevent unauthorised snooping.
+            * Enables remote work from home.
+
+            * Virtual because, although still travelling through public network, encryption makes private
+
+        3.  Time to Live (TTL)
+            * Sometimes data is lost, error occurs, data bounces and clogs network
+            * TTL built into IP protocol, only allows a certain number of hops (16 default) before router deletes
+            * IP mechanism that manages the lifespan of network data packets

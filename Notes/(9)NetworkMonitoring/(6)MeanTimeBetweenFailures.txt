@@ -1,0 +1,32 @@
+"Mean Time Between Failures (MTBF)"
+    * MTBF is the ave time for a system/ component to fail
+    * Average number of failures over time
+    * Indicates reliability of a component. Not a guarantee, an average
+
+    * MTBF values used for planning and maintenance.
+    * Plan intervals for upgrades, replacement
+
+    * High MTBF means more reliability over long periods
+
+    * Factors: ongoing prev maintenance, environment, materials
+
+    [Preventative Maintenance]
+    Example:    Computer systems have short lifetimes in high temp env
+                Dust contributes to this. Hence cleaning determined by this, amount of dust in env
+
+    "Calculating MTBF"
+        * Formula: Total time of operation / number of failures
+
+        * Limitations: when the failures occur, end of life
+            External factors: Fire, power surge, don't affect MTBF
+
+"MTBF vs. MTTR"
+    * Both affect reliability and stability of network
+    * MTBF measures likelihood of failure
+    * MTTR measure time taken to remedy, bring a system online
+
+    * MTBF helps determine maintenance schedule, preventative measures
+
+    * E.g magnetic disk drives, use disk mirroring to prevent issues in case of failure
+
+    * Customers with SLA may infer high MTBF as a sign of reliability

@@ -1,0 +1,82 @@
+"Calculating Subnet Boundaries:"
+    "Class C Network" 
+        - Host1 IP:     [192.168.0.100]     ...default class C network
+        - Subnet Mask:  [255.255.255.192]     ... 6 bits available for host addressing, 2 bits masked
+        - Host2 IP:     [192.168.3.150]     ... total of 256 possible values (254 usable)
+        - CIDR:         [192.168.0.1/26]
+
+        * 2 bits masked therefore 4 subnets of 64 hosts
+
+        * Subnet1:      [192.168.0.0 - 192.168.0.63]
+        * Subnet2:      [192.168.0.64 - 192.168.0.127]
+        * Subnet3:      [192.168.0.128 - 192.168.0.191]
+        * Subnet4:      [192.168.0.192 - 192.168.0.255]
+
+       * Remember, all 1s is broadcast, all 0s is router 
+
+    "Binary"
+        Host1:          [11000000.10101000.00000000.01 | 100100]
+        Host2:          [11000000.10101000.00000011.10 | 010110] ... different subnets, packets get sent to default GW
+        Subnet Mask:    [11111111.11111111.11111111.11 | 000000]
+
+
+==========================================================================
+    "Class B Network:"
+        - Host1:        [172.16.0.100]      ... Default class B
+        - Host2:        [172.16.32.150]     ... ~ 65,000 possible values 
+        - Subnet Mask:  [255.255.224.0]
+        - CIDR:         [172.16.0.1/19]     ... 19 bits network addr (3 bits masked)
+
+    "Binary"
+        - Host1:        [10101100.00010000.000 | 00000.01100100]
+        - Host2:        [10101100.00010000.001 | 00000.10010110]
+        - Subnet Mask:  [11111111.11111111.111 | 00000.00000000]
+
+        * 3 bits masked, therefore 8 subnets
+        * 13 bits available for addressing hosts
+
+        ** Calculating boundaries... remember each octet is max 255
+
+        Subnet1: [172.16.0.0 - 172.16.31.255]
+        Subnet2: [172.16.32.0 - 172.16.63.255]
+        Subnet3: [172.16.64.0 - 172.16.95.255]
+        Subnet4: [172.16.96.0 - 172.16.127.255]
+        Subnet5: [172.16.128.0 - 172.16.159.255]
+        Subnet6: [172.16.160.0 - 172.16.191.255]
+        Subnet7: [172.16.192.0 - 172.16.223.255]
+        Subnet8: [172.16.224.0 - 172.16.255.255]
+
+        * Approx math: 32*250 = 8,000 hosts per subnet
+
+
+
+===================================================================================
+    "Class A Subnetting:"
+        Host1:          [10.0.0.100]        ... default class A
+        Host2:          [10.0.50.150]       ... 16 million possible vals
+        Subnet Mask:    [255.255.192.0]     ... 14 bits for host addresses
+        CIDR:           [10.0.0.0/18]       ... 18 bits for network address
+
+        * 10 bits masked, 2^10 = 1024 subnets of 16,384 hosts
+
+    "Binary"
+        - Host1:        [00001010.00000000.00 | 000000.01100100]
+        - Host2:        [00001010.00000000.00 | 110010.10010110]
+        - Subnet Mask:  [11111111.11111111.11 | 000000.00000000]
+
+        * 10 bits masked (beyond default /8), therefore 2¹⁰ = 1024 subnets
+        * 14 bits available for addressing hosts (2¹⁴ - 2 = 16,382 usable hosts per subnet)
+
+        Calculating boundaries... magic number in 3rd octet = 256 − 192 = 64
+
+    "Subnet Boundaries:"
+        Subnet1: [10.0.0.0 - 10.0.63.255]
+        Subnet2: [10.0.64.0 - 10.0.127.255]
+        Subnet3: [10.0.128.0 - 10.0.191.255]
+        Subnet4: [10.0.192.0 - 10.0.255.255]
+        Subnet5: [10.1.0.0 - 10.1.63.255]
+        Subnet6: [10.1.64.0 - 10.1.127.255]
+
+    ** Approx math: each increment of 3rd octet = 250, therefore +4 = 1000
+    ** We know 16,000 per subnet, therefore 3rd octet will increment by 64 for each subnet
+

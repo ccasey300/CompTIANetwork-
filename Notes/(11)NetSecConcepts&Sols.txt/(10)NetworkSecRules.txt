@@ -1,0 +1,71 @@
+"Network Security Rules:"
+    * Comprehensive Net Sec plan involves controlling data in transit and at rest, plus more
+    
+    "Access Control Lists (ACL)"
+        * Grant or deny access to resources based on rules
+        * Either allow or deny rules, known as security principles
+
+        * Access requires proper credentials
+        
+    "Advantages of ACL"
+        * Preent unwanted users and traffic
+        * Access database permits only known users
+        * Simplifies identification of users and devices
+        * Categorise types of traffic allowed to travel between users, destinations, devices
+        * Categories could include web pages, email traffic etc.
+
+    "ACL Types"
+        1.  Filesystem ACLs
+            * Located with the data on storage devices (file servers, database servers)
+            * Determine type of access users/ groups of users have
+            * Read/write permissions define what certain users/ groups can do
+
+
+        2.  Network ACLs
+            * Type of traffic allowed and what devices can be reached
+            * Located on devices e.g routers, their location depends on src and dest of traffic
+
+    "Uniform Resource Locator (URL) Filtering"
+        * Another form of security principles is filtering
+
+        * URL is a web address
+        * Filters block unwanted content based on domain
+
+        * Filter compares entered URL against filtering list
+
+        * Can be specific (certain subdomains), or general 
+
+    "URL Filtering"
+        * Allow list, limited list of accessible sites
+        * Deny list, only stop access to blocked sites
+
+        * IT policies, software that logs web sites being accessed and time
+        
+        * Websites also include information about them, allowing URL filters to decide based on content
+        * This info db is either in cloud or locally
+
+    "Content Filtering"
+        * Examine data being transmitted
+        * Controls access to certain content, configured by admin
+
+        * Constantly runs, blocking harmful or unwanted info
+
+        * Commonly built into firewalls
+
+        * Hardware or software based (perhaps designated hardware)
+        * Avoid distracted workforce, negative content, malware through unreputable sites
+        * Increases BW by eliminating traffic to unwanted sites
+    
+    "Common Content Filter Types"
+        * DNS, blocks DNS resolution for specific sites.
+            (Cannot access site because they can't receive IP from DNS)
+
+        * Internet and web, lists that categorise content, done through firewall
+
+        * Email, msgs are scanned and contents examined, known threats database compared, malicious threats quarantined
+
+        * Search engine, some use filters to block inappropriate results
+
+        * Proxy, middleman between user and content. Setup content filtering here
+
+        ** Many software applications within a centralised location managing content across a network

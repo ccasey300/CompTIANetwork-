@@ -1,0 +1,52 @@
+"Site to Site Virtual Private Network"
+    * Enables connection between multiple networks physically separated
+        So that the can act as one network
+    * Used for large geographical areas, private traffic
+
+    * Private: internal communications only
+    * However, internet is the connection medium
+        Hence must use a secure tunnel to combat publicness of internet
+
+    * Take advantage of internet as a connection means, in a secure private way
+    * Site to site: entireity of net1 connected to net2
+    * Requires a VPN gateway or concentrator in both networks
+        (appliances similar to routers)
+
+    * Cost effective vs buying a dedicated link
+
+    "Key Characteristics of Site to Site VPN"
+        * Hardware on each end establishing connection between endpoint
+        * Connection remains open
+        * No single client or individual software installations
+
+        * Any user with permissino can access resources on other network
+            at any time, without ever having to establish direct connection
+
+        * As far as the user is concerned, appears as one large network
+
+    "Key Advantages"
+        * Security, able to use internet (public) in a private manner (encryption, authentication)
+        * Ease of use, users don't need to do anything once setup
+        * Maintain business continuity, resources available on both sides of VPN
+        * Flexibility, maintain from a single location
+        * Scalability, add more conections if needed
+
+    "Two Key Types of Site to Site VPNs"
+        * Internet based ^^^^ Both sides have concentrator/gateway, runs over internet
+
+        * Multiprotocol Label Switching (MPLS)-based
+            Typically relies on infrastructure of ILS
+            (Can't set up on your own)
+            ** Traffic is routed based on labels, determining paths through switches
+            (not done based on IP)
+            Creates direct links between two nodes based on labels
+
+        * Internet based is cheaper
+        * MPLS likely performs better, has better security
+
+    "Key considerations for choice"
+        * Size of business, number of users
+        * Number of locations, interconnections
+        * Resources being shared
+        * Frequency of access
+        * Distance between locations

@@ -1,0 +1,27 @@
+"Life Cycle Management"
+    * Key milestones 
+    * Phases in product's life cycle
+    * Product decommissioning
+
+    "End of Life (EOL)"
+        * Product no longer sold
+        * May still receive limited support, updates
+
+    "End of Support"
+        * All product support ended
+        * no patches or updates
+
+    * Products become vulnerable, security risk, no updates provided
+    * Operations of a corporation, may require more effort to keep equipment running
+    * Compliance issues, reponsible to keep data safe, product may be vulnerable to attack
+
+    "Key Factors EOL EOS"
+        * Operational efficiency, older products not as good at the job
+        * Vulnerabilities, no way to update old systems
+        * Costs of running, costs of compromise
+        * Relationships, if shown to be insecure, relationship suffers
+
+    "Managing EOL"
+        * Keep informed, know when EOL will be 
+        * Plan updates, replacement of these systems
+        * Keep an up to date inventory, hardware and software

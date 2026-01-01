@@ -1,0 +1,26 @@
+"Overview"
+    * Routing and switching are fund tech, enable fast transfer of data between devices
+
+"Static Routing:"
+    * Means that routes between src and dst are pre programmed
+    * Changes to those routes are not expected
+    * number of routes is fairly small
+    * Also known as nonadaptive routing
+
+    * If a change does occur, manual configuration is necessary
+    * Typically single preferred route
+    * Small routing table
+    * Less overhead, no routing protocols needed
+        (its the job of a routing protocol to exchange tables with other routers)
+ 
+"Understanding Static Routing:"
+    * Best used for small networking environments, don't change
+    * Doesn't share routes with other routers, changes implemented manually
+    * Lower bandwidth required, not exchanging tables
+    * More secure network, routing info not traversing
+
+"Drawbacks of Static Routing"
+    * Management can be time consuming. Small network best
+    * Prone to errors, incorrectly entered values 
+    * Traffic cannot be rerouted over alternate route if error
+

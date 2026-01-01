@@ -1,0 +1,47 @@
+"VLAN Hopping Attacks"
+    * Attempt to gain unauthorised access to another VLAN, aside from VLAN where attacker resides
+    * VLANs divide network into diff subnets using software on switches
+
+    * Attacker may discover a specific server (some other target), resides on another VLAN
+    
+    "How its Used"
+        * Attempt to access another VLAN
+        * Steal passwords or sensitive information
+
+        * Modify, delete or corrupt data
+
+        * Install malware
+
+        ** First, adversary needs to know where the target is
+
+    "VLAN Hopping and 802.1Q Protocol (VLAN Tagging)"
+        * Exploit against 802.1Q Protocol, this uses tagging
+        * Tags simply identify traffic destined for certain VLAN
+
+        * Double tagging, when an adversary leaves existing VLAN tag intact 
+        and also includes tag of VLAN where target resides
+
+        * Hence packets are transmitted to two VLANs
+
+        ** Only possible if attacker connected to interface of native VLAN
+
+        * Attacker needs access to the native VLAN of the trunk port
+
+    "VLAN Hopping"
+        * Can also be accomplished by switch spoofing
+        * Attacker imitates a trunking switch
+        * Fools the switch into thinking it is the trunk, connects them to target VLAN
+
+        (Adv not currently on correct VLAN, hence process created to make switches believe that these packets should be forrwardewd to target VLAN)
+
+        * To mitigate Double tagging:
+            - Avoid putting any host on default VLAN (VLAN 1)
+            - Ensure native VLAN on every trunk port is an unused VLAN ID
+            - Enable explicit tagging of all native VLANs for all trunk ports 
+
+        * To mitigate Switch spoofing:
+            - Disable dynamic trunking protocol to ensure ports don't 
+                automatically negotiate trunks
+            - Explicitly setup any port that isn't supposed to be trunk as access port
+
+        ** Regular monitoring of traffic!

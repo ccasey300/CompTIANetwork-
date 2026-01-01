@@ -1,0 +1,49 @@
+"Security Deception Technologies"
+
+    "Honeypots"
+        * Virtual trap, entice potential hackers to attack it
+        * System that is deliberately compromised
+
+        * Help IT understand hacker behaviours and techniques
+        * Aid in investigating breaches and collecting intel
+        * USe info to configure automated intrusion detection systems
+        * Helps eliminate false positives
+
+    "Honeypot Deployment Types"
+        * [pure]    Allows interaction with system to be recorded for analysis
+        * [low interaction] Automatically records info for botnets/worms
+        * [high interaction] Acts like a real system, tries to tempt an individual into compromising
+                            More maintenance, require expertise to ensure not true exploit of production system
+
+    "Honeypot Types"
+        * Email, consists of fake email system, attract spam and phishing
+            -> Help configure email filters
+
+        * Malware, captures worms, trojans etc. 
+            * Specific known vulnerabilities included
+            -> Allow experts to examine new malware
+
+        * Database, tempt attacker to reveal e.g SQL injection techniques
+
+    "Honeynets"
+        * Collection of honeypots
+        * Act as a decoy network
+        * Contains multiple systems often of different types
+        (make it look more like a realistic network)
+        * A small number of servers are used, attacker tricked into thinking its a small business without cyber awareness
+
+    "How Honeynets Work"
+        * Multiple honeypots, all designed to look like real components of a network
+        * Fake network contains realistic components
+
+        * Data contained on network and servers is carefully constructed
+        * This is bait data
+
+        * Tracking and logging, automated services collect info on hacker activity
+
+    "Key Considerations"
+        * Honeywalls, monitor all inbound/outbound traffic and directs to honeynet
+        * Vulnerability injection, intentional vulns give focused info on network
+        * Topology, should reflect actual network so that attacker believes it's real
+
+        ** These keep attackers away from actual network

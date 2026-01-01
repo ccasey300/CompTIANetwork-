@@ -1,0 +1,63 @@
+"Cloud Computing"
+    * Delivery of computing services servers, storage) over the internet
+    * Allows use on demand without owning physical infrastructure by using cloud provider
+
+[Virtualisation]        Hypervisor software simulates virtual machines to emulate physical devices
+                        Replace network hardware with software
+
+    "Networks Function Virtualisation"
+        * Load balancing, firewalls, routing, software defined networking.
+        * [Framework]       Software that manages hypervisors, create manage and maintain virtual network infrasstructure
+        
+        Benefits NFV:
+            * Separate communication and hardware itself
+            * Reduces need for new hardware.
+            * Scalability
+            * Cost 
+            * Ease of implementation
+
+        "Advantages of NFV"
+            * Runs on generic servers
+            * Simplified configuration and management, easy to copy
+            * On demand changes to the network, done using software
+
+        "Limitations of NFV"
+            * Multiple security controls required, no longer single boxes, requires some virus checking due to software
+            * Poor physical security, no physical box, hence cant lock it in a box
+            * Reduced network transparency. Data contained within the VM
+            * Malware may be more successful, compromise machine where hypervisor, can compromise many VMs
+
+
+    "Virtual Private Cloud"
+        * Resources at cloud provider are only used by one customer, isolated using subnets
+        * Hosted in public cloud, resources dedicated to customer
+        * [Subnets!] These are connected by VLANs, can provide security through VLAN by access lists, allowing or not traffic from other subnets
+        
+        [VPN]   Used to encrypt data, keep from prying eyes
+        [NAT]   Network Access Translation, used to connect from internet to subnets, sits at net edge
+                Provides functionality to the internet
+        [BGP]   Border Gateway Protocol, allows individuals in the larger network to find your subnet
+
+    "VPC Architecture"
+        * Computing resources
+        * Storage
+        * Networking
+
+        VPCs three tier architecture
+        1.  Presentation tier       http(s) env website, what customer uses to configure own environment
+        2.  Application tier        Computing resources, applications
+        3.  Database tier/storage   Customer creates routing tables between these resources, allow client to decide about security
+
+        "VPC Security"
+            * [Security groups]     Group users in network to access specific applications in virtual cloud, regardless of subnet
+            * [Access control list] Done based on subnets, one subnet allowed to access another
+
+        "VPC advantages"
+            * Simplicity, ease of use & replication
+            * Performance, can request more or less resources/ storage
+            * Availability
+            * Security, costs a lot for small/medium companies
+            * Cheaper for medium and small companies, dont need a whole lot of resources
+
+    "Public Cloud"
+        * Shared infrastructure, multiple customers (multi tenancy)

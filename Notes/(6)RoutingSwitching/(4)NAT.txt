@@ -1,0 +1,44 @@
+"Network Address Translation (NAT)"
+    * Translates a private IP (used in internal networks)
+        -> into a public IP address (used on internet)
+
+    * One to one or many to one! (many private 2 one public)
+
+    "Port Address Translation (PAT)"
+        * Type of NAT, refines and includes port numbers
+        * Still maps private IPs to Public
+        * Many to one, need all private addresses mapped to one public address
+
+    "How NAT works"
+        * Private addresses are never exposed to the internet
+        * Therefore need at least one public IP assigned to outward interface of router
+        * TCP/IP, any request made, packet includes src & dst
+        * Therefore, web server can route packets back to clients!
+        * Router responsible for remembering where the request came from
+
+        * NAT came about because of exhaustion of IPv4 addresses
+
+    "NAT Types"
+        * Few different types of NAT
+
+        1.  [Static]    Typically one to one, manual entry, this public is always this private
+        2.  [Dynamic]   Many to one, multiple private mapped to one public
+        3.  [PAT]       Most common, includes port value to refine service
+
+    "How PAT works"
+        * 192.168.1.12:5050, colon indicates port number being used
+        * Same process otherwise, private<->public addresses
+        * Allows multiple requests for different services and applications
+
+    "NAT vs. PAT"
+        * Both translate local addresses -> global 
+        * PAT uses port numbers, NAT does not
+        * PAT can make multiple requests, same IP different ports
+        * PAT uses both IP and port numbers, NAT only IP
+
+        ** NAT single request refers to each request from each system 
+            creates a single entry in NAT table of router
+
+        ** PAT can accomodate lots of requests in same entry, different port numbers
+
+    ** Both allow internal network systems to communicate over internet without a public IP

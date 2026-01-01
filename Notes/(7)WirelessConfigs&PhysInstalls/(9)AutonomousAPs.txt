@@ -1,0 +1,28 @@
+"Autonomous Access Points"
+    * Very common in wireless networks
+    * Connect back to wireless routers using wirelss LAN
+    * Access point and switch combined
+    * Independent of any other device
+
+    * Connects as many devices as AP will allow
+    * USed in smaller networks usually
+    * Additional autonomous APs can be added to work together
+    * Manual configuration can be difficult
+
+"Lightweight Access Points"
+    * Works with a wireless LAN Controller (WLC)
+    * Central controller device that operates many lightweight access points simultanesouly
+    * WLC can configure all access points from a central location
+
+    * Centrally managed (frequencies, security protocols, etc.)
+    * Flexibility, change params, bridging mode or otherwise
+    * Scalability, add APs fast, they download config from central point
+    * Lightweight firmware, not so many components (switching), easier to keep upgraded
+    * Advanced features (central location), not found on autonomous
+    * Reduced workload, centralised management
+
+    "Considerations Autonomous vs. Lightweight AP"
+        * Ease of expandability, lightweight is better if so (easy to deploy)
+        * Autonomous less hardware, very few access points
+        * Autonomous and lightweight cannot work together, different protocols & management
+        * Many APs can be configured as one or the other

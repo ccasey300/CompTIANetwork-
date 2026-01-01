@@ -1,0 +1,30 @@
+"Supernetting Strategies"
+    * Opposite of subnetting, combines multiple networks to create a larger network
+    * Combine smaller networks into a larger unit.
+
+    Class C Example: 
+        - Host1 IP:     [192.168.0.100]     ...default class C network
+        - Subnet Mask:  [255.255.255.0]     ... 8 bits available for host addressing
+        - Host2 IP:     [192.168.3.150]     ... total of 256 possible values (254 usable)
+        - CIDR:         [192.168.0.1/24]
+    
+        * Looking at these two hosts, we deduce that there are at least 4 subnets in use. Minimum 3 routers to interconnect
+        * 192.168.0.0 => 192.168.3.0
+
+    ** Supernetting involves moving the network/ host division line to the LEFT!
+    * Exposing bits from network portion, giving them back to host portion
+    * Instead of previously masking bits from the network
+
+    "Supernetting"
+        * Moving the line left. Inversely, turn 1s to 0s!
+        
+        * Example: Supernetting the above by two bits
+
+            - Subnet mask:  [255.255.25 2 .0]... 2 + 1 = 3
+            - 22 bits for network portion, hosts get 10 bits
+            - CIDR:         [192.168.0.1/22]
+
+        * Why supernet?? In order to allow comms between subnets, must use routers
+            => Why not change to class B network, subnet? Requires changing entire IP addr configuration
+
+        * Hence, supernetting is useful when we want to continue with curr IPs, accomodating combination of networks!

@@ -1,0 +1,70 @@
+"Key Management Concepts:"
+    
+    "Cryptographic Keys"
+        * Used in encryption and decryption of data
+        * ALso used in authentication
+
+        * Only as secure as the keys themselves, if someone has a copy they're not secure
+
+    "Importance of Key Mangement"
+        * Foundation for data security
+        * Keys secure data transmission
+        
+        * Keys also used to verify creator of software
+        * Hence, attacker could mimick trusted source and release malware
+
+        * Compliance covers key management
+        * Only those who should have access to keys do, other don't 
+
+    "Key Types"
+        * Symmetric, same key for enc and dec
+        * Asymmetric, different keys used for each
+
+        ** Data can be at rest or in transit
+
+        * Symmetric is fast but difficult to securely share key with someone
+
+        * Key transmission problem, solution is asymmetric
+            -> One key kept private, other public 
+            -> One used for enc, other used for dec
+        
+        * Problem with asymmetric, processor intensive
+
+        * Private key is the lynch pin of entire process
+        * Must be kept protected and private to be secure
+
+    "Encryption Process"
+        * Combination of A and S is sued
+        
+        1.  At rest data encrypted by symmetric key
+        2.  Symmetric key encrypted using recipient public key
+        3.  Encrypted symmetric key and ciphertext sent to recipient
+        4.  Symmetric key decrypted using recipient private key
+
+    "Key management"
+        * process of monitoring and managing these keys cradle to grave
+        * Involves their generation, distribution, usage, storage, rotation
+            Backup and recovery, revocation and destruction
+            
+        * Keys must be generated in a secure environment by a secure alg
+        * Keys must be transmitted using a secure connection (SSL, TLS)
+        * Private keys should only be used for intended purpose by intended user
+
+        * Keys can be compromised, hence rotation
+        * Backup at secure location
+
+        * Key management software is used to stop prev revoked keys being reused
+
+    "Key management best practices"
+        * Use principle of Least Privilege, level of access to allow user to do work and no more
+
+        * Don't hard code keys, programmer putting a key directly into code
+        
+        * Develop and implement policies for managing keys
+
+        * Utilise separation of duties, no one person can complete task beginning to end
+        -> Hence more than one person must be compromised
+
+        * Split keys, no one person knows the entire key
+
+        * Leverage automation software, key management

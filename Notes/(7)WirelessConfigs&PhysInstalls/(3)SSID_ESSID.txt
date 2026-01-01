@@ -1,0 +1,39 @@
+"SSID and ESSID:"
+    [SSID]      Service Set Identifier
+    [ESSID]     Extended Service Set Identifier
+
+    * When using a wireless device, can search for network names
+    * SSID is the name 
+    * Unique ID for a wireless local area network (WLAN)
+    * Permits users to identify WLAN networks to connect to
+
+    ** WiFi networks can be subdivided into different SSIDs (subnets)! 
+    => Creates different VLANs
+
+    "Key advantages of SSIDs"
+        * Uniquely idenifies WLANs and improve user experience
+        * USers with different permissions can access different subnets
+
+    "SSID CLassifications"
+        * Extended Service Set Identifier, what we're talking about
+        * Basic Service Set Identifier
+            => Within WAP, if two people conenct to same WAP, they can communicate without switch
+
+    "ESSID"
+        * Identify a network or groups of networks
+        * Allows for switching of access points, changing channels without disruption.
+            (moving around an office)
+        * ESSIDs are SSIDs displayed when searching for wireless networks
+
+    "Configuring SSIDs"
+        * Security policies
+        * Authentication
+        * Access control
+        * Rate limiting, e.g decrease guest
+        * Multi user input output (MU-MIMO), use multiple channels for high BW needs
+        * Orthogonal Frequency division multiple access (OFDMA), similar to above
+
+    "SSIDs, large coverage areas, multiple APs"
+        * Access points have limited range
+        * For large areas, multiple access points can be configured to use same SSID
+        

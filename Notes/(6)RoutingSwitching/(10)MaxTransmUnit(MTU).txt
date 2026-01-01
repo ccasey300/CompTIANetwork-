@@ -1,0 +1,38 @@
+"Maximum Transmission Unit (MTU):"
+    * Value that defines the largest acceptable packet size for any given device connected to network
+    * Measurable unit, largest acceptable data packet
+
+    ** If packets arrive that are too large, they get broken up
+    * Reassembled upon delivery
+
+    * Ensures greater compatibility among systems
+
+    * MTU expressed in bytes, typically default 1,500
+
+    "Packet Fragmentation"
+        * Sender and receiver can check to determine MTU setting
+        * Implement fragmentation as necessary
+
+        * Also have to consider all routers, switches and servers between!
+        * If, say a router, has lower MTU than hosts trying to comm:
+            - Sender will fragment packets before sending them
+
+        * Any 2 systems can verify MTU of others. Can be negotiated wherever needed
+
+    "Exceptions to Fragmentation"
+        * In some cases, packets will not be delivered, cannot be fragmented
+
+        ** This is the case for IPv6 packets!
+        * 'Don't fragment flag' in IP header, set by applications
+        * If device rec has lower MTU, informs sender that they couldn't accept or fragment
+        * Receiver then sends an ICMP message back informing the sender
+
+    "Jumbo Frames"
+        * Any frame larger than standard 1,500 bytes
+        * Common jumbo frames have a 9,000 byte MTU
+        * Can improve performance in high speed networks
+
+    "Super Jumbo Frames"
+        * Even larger than 9,000 bytes
+        * Theoretical IPv4 MTU 65,534 bytes! This is rare in practice
+        * Default 1,500 bytes is fine for most communications

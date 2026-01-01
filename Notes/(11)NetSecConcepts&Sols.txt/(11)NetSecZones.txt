@@ -1,0 +1,70 @@
+"Network Security Zones"
+    * Protecting internal network from external threats from internet is crucial
+
+    * Security zones create a protected area, still provide internet access
+    * Part of network where users and devices share a common security stance
+    * Within a zone, elements (users/devices) share a common requireement
+    * Requirements and authentication
+
+    "Security Zones"
+        * Connected together using a device with multiple interfaces
+        * Traffic from one zone enters device, gets analysed and routed to other zones
+
+        ** Users in a zone share security attributes
+
+        ** Firewalls & Packet filtering use security zones to isolate networks
+        * Can be configured to allow/reject specific traffic between zones
+
+    "Common Security Zones"
+        1.  Trusted
+        * Internal corporate network, where users conduct daily operations
+
+        2.  Demilitarised Zone (DMZ)
+        * Lies between trusted and external networks
+        * Separation between networks
+
+        3.  Untrusted Network
+        * External network, (internet), organisation can't control
+
+    "Screened Subnets"
+        * Connections between these networks depend on hardware/ software used to connect
+
+        ** Typically a triple-homed firewall is used
+        * It has one connection in each zone (3 network interfaces)
+        * Any traffic going from zone to zone passes through this device
+
+        * Firewall/ filtering software installed on this device
+
+        * Different subnets for each isolated zone
+        ** Traffic cannot pass from one subnet to another without going through router
+
+        [Interface 1]   Internet facing
+        [Interface 2]   Connects to DMZ, where org places its public facing servers (web server/ proxy)
+        [Interface 3]   Connects to internal corporate netwokr (LAN)
+                        Software within device controls traffic entering and leaving
+
+        ** Internal network uses private IPs, not routable on the internet
+
+    "Screened Subnet Components"
+        * DMZ is also known as perimeter network
+        * Org places public facing servers here
+
+        * These systems are known as Bastion hosts
+        * Accept incoming connections which terminate here in DMZ
+
+        * Routing is handled through multi router setup
+        * Internal router handles internal traffic, also connected to perimeter network
+
+        ** Internal router is not connected to external network! (the internet)
+        * THis means that traffic from internal network can only reach devices within DMZ
+        * Bastion hosts (within DMZ) act as proxy servers for internal users
+
+        * Exterior router connects incoming requests from untrusted network (internet)
+            to the DMZ. Does not route to internal network
+        ** Hence, external connections terminate at servers within DMZ
+        * Required info from internal netwokr is retrieved by bastion hosts
+
+        * This all keeps the trusted network separate from external/untrusted network
+
+        ** This is complex, easy to misconfigure and hence could produce high risks to internal network
+        * ISP/ cloud service can do this for you

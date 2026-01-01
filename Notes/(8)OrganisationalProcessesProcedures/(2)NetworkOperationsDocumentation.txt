@@ -1,0 +1,42 @@
+"Network operations Documentation"
+    
+    "Physical Network Design"
+        * How the network is connected, devices, cabling, everything physical
+        * Location, single building? Branch offices?
+        * Wired or wireless?
+        * Infrastructure devices, routers and switches
+        * Physical security, note vulnerabilities
+
+    "Network Location"
+        * Home network
+        * Small businesses
+        * Enterprise network, 3D considering all floors
+        * May be a map, also a list of devices
+        * Devices can be inline or passive (inline = monitoring)
+
+    "Wired Network"
+        * Cable type
+        * Wall jack locations, especially for physical security
+        * Tripping hazards
+        * Transmission distance, if exceeded, data may need to be retransmitted, degredation of the network
+        * Air gapping. Taking a server and NOT connecting to network
+        
+    "Wireless Networks" 
+        * What standard is being used (WiFi)
+        * Frequency range, need to know them for APs
+        * Channels being used
+        * Transmission distance, don't want them going outside building!
+        * Transmission rate, especially for high BW applications
+
+    "Infrastructure Devices"
+        * Placement, where are they
+        * Type of equipment, manufacturer
+        * Access control lists (ACLs), who can manage device
+        
+    "Physical Network Security"
+        * Cable eavesdropping, active ports not monitored
+        * WiFi transmission emanation, beyond security perimiter
+        * Server rooms, are they locked? Who has access
+        * Locked wiring closets, need to know who has access
+        * Limited building and floor access
+        * User awareness of social engineering

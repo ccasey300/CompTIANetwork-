@@ -1,0 +1,38 @@
+"Cellular and Satellite Technologies:"
+    
+    "Global System for Mobile Communications (GSM):"
+        * First generation of cellphones that could transmit data
+        * This changed existing analog telephony system to digital
+        * Digital mobile telephony system
+        * Represents 90% of mobile communications today
+
+        * Operates at either 900 or 1800MHz
+        * Digitises and compresses data before transmission.
+
+        "Time Division Multiple Access (TDMA)"
+            * Multiple users sharing same data
+            * Cellular channels divided into three time slots.
+            * Used by GSM, digital advanced mobile server and others
+
+            * Divides channel into time slots, partitioned among users
+            * When received, end device converts back into real time (throughput>>human voice)
+
+        "Code Division Multiple Access (CDMA)"
+            * When a phone makes a connection, comes up with a pseudo random code
+            * Code sent to cellphone tower
+            * Tower encodes using this number, intended target decodes with it
+
+            * For deencapsulation, we need the digital pattern (code)
+            * Used in 2G and 3G, type of multiplexing
+
+        "Long Term Evolution (4G)"
+            * Uses Orthogonal Frequency Based Multiple Access (OFDMA)
+            * Similar encoding to WiFi
+            * Uses frequency ranges to create multiple channels
+
+        "5G"
+            * Still being developed, Gbps speed
+            * Lower latency, (time elapsed, ping)
+            * Great for remote operations, 
+            * Specific to device capabilities
+            

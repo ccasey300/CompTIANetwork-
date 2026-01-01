@@ -1,0 +1,64 @@
+"Denial of Service Attacks (DoS)"
+    * Server/device is flooded with bogus requests so that legitimate ones cannot be fulfilled
+
+    "DDoS"
+        * Serves same purpose of taking down a system
+        * DoS is a single system
+        * DDoS, drones or botnet are used to launch same attack
+
+    "DoS Categories"
+        * Volumetric, resources consumed at a rate that overwhelms network
+
+        * Fragmentation, packets are intentionally manipulated so they cannot be reassembled
+
+        * TCP state exhaustion, typically launched against firewall (exhausts number of potential connections)
+
+        * Application layer, creating as many processes or transactions as possible
+
+    "Common DoS Attacks"
+        [ICMP Flood (ping of death)]
+        * Ping of death, ping utility used, command altered to send vvv large packets
+        * Std ping stops after 4 requests, this is much larger
+        * Ping -t (keep going until stopped), -l x (x denotes how large packet size)
+        * Default size of 32 bytes, OG ping requires response from recipient before another request is sent out
+        ** newer ping does not wait on reply, hence can continue to send ping without waiting
+        * Quickly overwhelm system
+
+        [UDP Flood:]
+        * Repeatedly send UDP frames with no application associated with packets
+        * Target continuously looks for an application using the associated port, not found
+
+
+        [SYN (TCP) Flooding:]
+        * Send repeated requests for synchronisation/session before comms
+        * SYN requests require attacker to acknowledge (SYN, SYN/ACK) before connection created
+        * Attacker never acknowledges requests
+
+        [HTTP Flood]
+        * Repeatedly uses GET or POST requests to overwhelm a server
+
+        [Teardrop]
+        * Form of frag attack
+        * Packets are disassembled, must be reassembled at target
+        * However, packets are manipulated so that they can't be reassembled
+        * Target attempting to reassemble will be futile, ultimately taking it down
+
+
+    "Why DoS and DDoS Attacks Occur"
+        * Animosity, disgruntled employee
+        * Scrupulous competitor, services and reputation
+        * Hacktivism, protest in services or organisation in general
+        * Ransom, attacker may threaten continued attacks
+        * General troublemaking, sport
+
+    "Mitigating Damage"
+        * Regular network monitoring, knowing normal activity
+        * Every DoS attack results in higher traffic, hence identify
+
+        * Simulated attacks, know what it looks like and whether defenses work
+        
+        * Post attack assessment, identify weaknesses and shore these up
+        
+
+        ** UNfortunately, not much can be done to reduce this risk
+        * However, can improve defense against them

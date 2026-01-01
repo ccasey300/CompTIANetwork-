@@ -1,0 +1,32 @@
+"Dynamic Routing"
+    * Opposite of static
+    * Also known as adaptive routing, routers adapt to changes, no manual changes
+    * Ideal for large dynamic networks
+    * More complex than static
+    * Creates more routes than static routing
+    * Uses more bandwidth, routers exchange routing tables
+
+"Dynamic Routing Protocols"
+    * Attempts to determine best possible path
+        -> [Distance vector protocols]    Determines number of hops/ routers to cross
+        -> [Link state protocols]         Take delays into consideration, consider alternate route
+
+    "Distance vector and link state protocols"
+        * Build routing tables within router
+        * Entries for every possible destination
+        * Identify the network conenction to use
+        * Determine best possible route
+
+"Understanding Dynamic Routing"
+    * Crates multiple available routes
+    * Routing tables are exchanged to make better choices
+    * Dynamic routing uses algorithms to update tables
+    * Changes happen manually in static, dynamic uses above algs
+
+    * Ideal for large, complex networks
+    * Less secure than static routing, routing info traverses network
+    * More bandwidth and computing power to process routing data
+
+    * Higher hardware requirements
+    * High maintenance (protocol config, software & firmware updates)
+    

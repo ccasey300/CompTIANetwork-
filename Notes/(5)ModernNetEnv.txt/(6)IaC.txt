@@ -1,0 +1,28 @@
+"Infrastructure as Code (IaC)"
+    * Infrastructure management and provisioning
+    * Networking, machines running as software
+    * Instead of manual creation of machines, use code instead
+
+    "Typical Infrastructure Components Requiring Ongoing Management"
+        * Operating systems
+        * Storage
+        * Databases & programming
+        ** Creating these is time consuming, hence use programs to create
+
+    "Why is IaC good?"
+        * Time-consuming management, code is much faster
+        * Error prone management, eliminated with code
+        * Managing applications at scale
+        * Avoids cumbersome manual setup & management
+
+    "Key advantages of IaC"
+        * Faster deployment
+        * Fewer errors
+        * More consistency
+        * Reduced configuration drift
+        * Lower cost
+
+    "Key considerations IaC"
+        * Automated environment setup
+        * Software development, quick setup and teardown
+

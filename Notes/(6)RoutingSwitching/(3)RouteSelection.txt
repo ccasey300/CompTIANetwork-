@@ -1,0 +1,29 @@
+"Route Selection:"
+    * Process by which router determines best path
+    * Important as there are always multiple routes, shortest time ideal
+    * Not just time, maximising reliability, ensuring integrity
+
+    "Decision making criteria for route selection"
+        1.  Cost consideration, number of hops
+        2.  Overall network performance (speeed, congestion)
+        3.  Reliability and redundancy
+        4.  Latency/ delay, cost considerations
+
+    "Route selection factors"
+        * Most cases, more than one route
+        * Routers build and maintain tables storing these routes
+        * Best chocie requires evaluating other factors:
+            1. [Administrative distance]    Reliability value, trustworthiness of source of route (lower value = reliable)
+            2. [Prefix length]      CIDR notation used for dest network (/24), longer values mean more specific routes
+            3. [Metric]     Hop count, bandwidth, latency (small value good)
+            4. [Policy based routing]       Allows admins to pre define policies that influence/ force routing decisions
+                e.g specifying certain values for src, dst, etc. Exceptions for certain situations
+
+    "Default Administrative Distance"
+        * Reliability of source. Protocol used to obtain is a big factor
+        * Static routing, no routing protocol [1]   Most trustworthy
+        * Open Shortest Path First [110]
+        * Routing Information Protocol [120]
+        * Border Gateway Protocol [200]
+
+    ""

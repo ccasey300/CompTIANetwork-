@@ -1,0 +1,21 @@
+"Testing Techniques"
+    * How to determine root cause, if or when escalation is required
+
+    * Devise a theory as to what root cause may be
+    * Test that theory
+
+    "Testing the Theory"
+        * After questioning the obvious, a theory must be established
+        * After establishing a theory, it must be validated/ disproved
+
+    "When a Theory is Disproved"
+        * A new approach must be taken
+        * Formulate a new theory for causes and solutions, test them
+
+    "Testing a theory"
+        * Each new theory should be tested in sequence and validate/ disprove
+        * If disproved, move on to the next level
+        * Helps to learn information about problem
+
+        * Escalate if necessary, reached limits of job responsibilities (tier 1,2,3 etc.)
+        

@@ -1,0 +1,27 @@
+"Resolve Problems:"
+    * How to implement appropriate solution
+    * Escalate if solution fails
+
+    * Once potential effects have been identified, plan can be implemented
+    * Verify that necessary authority has been granted (e.g permissions)
+    * Some issues may fall outside the scope of your skills
+    * If authority hasn't been granted or the skillset isn't there, escalate
+
+    "Escalating a Problem:"
+        * Include all facts and documentation
+        * NEw technicians won't have to duplicate efforts
+        * Organisations won't expect a tech to know everything
+
+        * Document all steps taken so that new tech can pick up at correct point
+
+    "Escalation Process"
+        * Varies
+        * Should begin with closest help
+        * Engage colleagues and notify supervisor
+
+    "Escalation Expectations"
+        * As a problem continues, so too will escalation up the ladder
+        * At some point, the proper personnel will be able to address the issue
+        * You won't be expected to know the solution for every problem
+        
+        

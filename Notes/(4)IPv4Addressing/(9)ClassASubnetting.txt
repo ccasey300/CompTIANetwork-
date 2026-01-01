@@ -1,0 +1,37 @@
+"Subnetting a Class A Network"
+    * Recall Default Class A:
+
+    Host1:          [10.0.0.100]        ... default class A
+    Host2:          [10.0.50.150]       ... 16 million possible vals
+    Subnet Mask:    [255.0.0.0]         ... 24 bits for host addresses
+    CIDR:           [10.0.0.0/8]        ... 8 bits for network address
+
+    Binary: "Note only first octet dedicated to network addr"
+    H1:             [00001010. | 00000000.00000000.01100100]
+    H2:             [00001010. | 00000000.00000000.10010110]
+    Subnet Mask:    [11111111. | 00000000.00000000.00000000]
+
+=============================================================================================
+
+    * 16 million hosts default
+    ** Say we want 30,000 hosts per subnet, hence 15 bits of host addr
+    
+    H1:             [00001010.00000000.0 | 0000000.01100100]
+    H2:             [00001010.00000000.0 | 0000000.10010110]
+    Subnet Mask:    [11111111.11111111.1 | 0000000.00000000]
+    CIDR:           [10.0.0.0/17] ... 17 bits network address
+
+    ** These two hosts fall in same network, within network boundaries!
+
+    Subnet Mask:    [255.255.128.0]    However, not class B! We know based on IP (10) & CIDR notation
+
+    How many subnets??
+        -> We masked 9 bits (17 - 8), therefore 2^9 = 512 subnets
+        -> 2^15 = 32,000 hosts per network
+    
+    "Subnetting Class A to size of Class C network"
+        * 8 bits host addressing
+        * Subnet mask:  [255.255.255.0]
+        * CIDR:         [10.0.0.0/24]
+
+        ** This is common, 10.0.0.x is easier to work with than 192...

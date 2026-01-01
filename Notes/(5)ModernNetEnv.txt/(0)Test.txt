@@ -1,0 +1,21 @@
+1.  "What technology eliminates backhaul and provides 
+    users with a direct connection to the cloud services?"
+    => Software Defined Wide Area Network
+
+2.  "SDN, what component does the forwarding of data on network media"
+    => Physical Network Device!!
+
+3.  "In IPv6, what does /32 signify"
+    => Subnet mask bits
+
+4.  "In ZTA, auth info is stored in one place. What is the term to describe this?"
+    => Single Source of truth!!
+
+5.  "What component of SASE provides malware detection?"
+    => Secure Web Gateway (SWG)
+
+6.  "How to connect many different servers to same LAN scattered?"
+    => Virtual eXtensible LAN
+
+7.  "Which technology is quick and consistent at creating virtual envs?"
+    => Infrastructure as Code (IaC)

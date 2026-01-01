@@ -1,0 +1,58 @@
+"Rogue Devices and Services:"
+    * Unauthorised network devices
+    * Unauthorised network services
+
+    * Common due to BYOD, challenges to network admins
+
+    "Common Rogue Device Types"
+        * WAP installed by employees to bypass security restrictions
+        
+        * Network Servers, particularly DNS or DHCP
+            => Can be used to redirect clients, steal data
+
+        * DHCP is a common rogue service, no built in security
+        (Windows AD verifies DHCP servers, hence protects against rogues)
+
+        * Laptops and mobile devices, may lack local security and have malware
+
+        * USB devices, malware
+
+        * IoT, could be used to monitor activites of other users
+
+    "Rogue Functions"
+        * Bots, often used for spam email or DDoS (zombies)
+        * Sniffers, eavesdrop on the network and stealthily collect data
+
+    "How Rogue Devices Connect to network"
+        * Physical connection, challenging with BYOD
+        * Management platforms can control these devices, however unmanaged devices can still connect to deliver malware
+
+        * WiFi connection, rogue access points, evil twin network mimics legitimate one
+        * Intruder captures data
+
+        * Social Engineering, fool users into connecting to an untrusted entity
+
+        * Exploiting known weaknesses in policies/ applications/ insecure services
+
+        * Unmanaged devices, easy to add and disappear 
+
+    "Dangers Of Rogue Devices"
+        * Introduce new sec vulnerabilities (introduce malware/ backdoor)
+        * Insider threats, weakening of security by the rogue device
+
+        * Network performance, Denial of Service
+        * Network stability, same deal
+
+    "Protecting against Rogue Devices & Services"
+        * Intrusion Detection Systems, identify suspicious activity
+        * Only lets you know
+
+        * Monitoring, network traffic software and also monitoring physical environment (CCTV)
+
+        * Port scanning, find open ports that are not in use
+
+        * Enforcing user authentication, can track and audit actions
+
+        * Netwokr audits and penetration testing, assess effectiveness of defense
+
+        * Train users to identify and report rogue devices

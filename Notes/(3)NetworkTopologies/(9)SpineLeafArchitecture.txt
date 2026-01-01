@@ -1,0 +1,28 @@
+"Spine-Leaf Architecture"
+    * Data center topology typically
+    * Applicable to high speed connections between virtual machines
+    
+    * [Leaf layer]      Combines traffic from servers
+    * [Spine layer]     Connects all leaf switches
+
+    "Architecture"
+        * Servers conenct to leaf layer (layer 2 connection)
+        * Connection between leaf and spine layers (layer 3)
+        * Spine-Leaf architecture allows us to leverage redundant links by using layer 3 protocols
+        * Hence quicker in horizontal traffic, between servers running multiple virtual machines
+        * TLDR layer 3 allows us to use multiple links, reduce latency
+    
+        ** Historically, all of this was layer 2. Used Spanning Tree Protocol
+        * Results in redundant links not being used
+
+    "(More) Spine-Leaf Architecture"
+        * More switches
+        * More cabling, redundant link
+        * No Spanning Tree Protocol, can use extra cabling and maintain redundancy
+        * Scale out, not up. Only create a single hop between work station and server
+
+    "Advantages"
+        * Better performance (reduced latency)
+        * Reduced latency
+        * Greater capacity, BW is better
+        * Improved scalability, single hop, build horizontally

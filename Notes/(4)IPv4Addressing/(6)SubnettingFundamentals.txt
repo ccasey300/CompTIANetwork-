@@ -1,0 +1,23 @@
+"Subnetting Fundamentals"
+    * Take the following example:
+        - Host1 IP:     [192.168.0.100]     ...default class C network
+        - Subnet Mask:  [255.255.255.0]     ... 8 bits available for host addressing
+        - Host2 IP:     [192.168.0.150]     ... total of 256 possible values (254 usable)
+
+        * For subnets, focus on number of bits we have to work with
+
+        * IP is split in two:
+            - 24 bits of Network addressing
+            - 8 bits for host addressing (max 256 hosts)
+
+        ** Two values on every network are not used for standard networking!!
+        * Reserved purposes, these are all 0s and all 1s
+        * 192.168.0.0 is no particular host. Router! Routers connect networks, not hosts!
+        * 192.168.0.255 (all 1s) is a broadcast, every host
+
+        * Division between network address portion and host address is not fixed
+            -> Subnetting is the process of moving this division, changing the number of host addressed vals
+
+        * Classles Inter Domain Routing (CIDR) notation invoked this moving divider line
+            -> Also known as a Variable length subnet mask!
+        * 192.168.0.0/24    24 refers to the number of 1s in the subnet mask (binary conversion for 255.255.255.0)

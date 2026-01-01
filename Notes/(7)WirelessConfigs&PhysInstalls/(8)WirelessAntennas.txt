@@ -1,0 +1,49 @@
+"Wireless Antennas"
+
+"Omnidirectional Antennas"
+    * Most common type of antenna in wireless networks
+    * On home routers, vertical, work in all directions
+    * 360 degree reception
+    * Balanced antenna gain across frequencies
+    * Of a certain length depending on freq
+
+    ** Antenna is designed to receive frequencies on each side of e.g 2.4GHz (a band)
+
+    "Common Uses for Omnidirectional Antennas"
+        * Wireless Access points
+        * Cellular sites
+        * Base stations, e.g emergency reponse
+
+    "How Omnidirectional Antennas work?"
+        * Wide bandwidth selection, depends on length
+        * Physical design, straight antenna
+        
+    "Advantages of Omnidirectional Antennas"
+        * All directions, 360 degrees
+        * 4G and 5G boost
+        * Easy installation, no need to aim at target
+
+"DIRECTIONAL ANTENNAS"
+    * Point a beam of wireless signals at a certain point
+    * Single direction only, e.g between buildings
+    * Narrow focused beam, less eavesdropping
+
+    * Usually a dish
+    * More powerful than omnidirectional
+    * Better for long distances, same power
+
+    "Common Uses"
+        * Long distance wireless
+        * Satellite communication, (geo stationary) e.g satellite tv
+        * Radio astronomy, dishes in desert
+
+    "How Directional Antennas Work"
+        * Shape is parabolic curve
+        * Anything that hits the dish is focused towards centre
+        
+        * Another type, dipole, uses a 'phase trick' to direct beam
+        * Dipole antennas are not dish shaped
+
+    "Advantages"
+        * More powerful, greater distance
+        * Useful for long distances between towers

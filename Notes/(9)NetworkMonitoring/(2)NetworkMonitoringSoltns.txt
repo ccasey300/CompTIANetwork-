@@ -1,0 +1,49 @@
+"Network Monitoring Solutions"
+    * Vital to continually monitor network for performance and potential problems
+    * Net Monitorign solutions provide an overview of network performance
+    * PRovides real time telemetry on network traffic
+    * Proactive maintenance and control of network fabric
+
+    "Network Discovery Techniques"
+        * Process of cataloguing every end point, device and connection in network
+        * Software tools help
+        * Manual inventory still important, easier with automated discovery methods
+
+        * Ability to identify unauthorised devices
+
+        * [Ad hoc discovery]        Only ran when needed
+                                    E.g hardware replacement, netwokr extension
+        * [Scheduled discovery]     Runs continually, track changes in network topology
+                                    Any change must be monitored
+
+    "Traffic Analysis and Performance Monitoring"
+        * Also important to analyse traffic, not just devices
+        * TRaffic analysis methods are used to track data flowing through network, identify usage patterns
+        => Both under and over utilised portions of network
+
+        * Analysis helps net admin identify best use of network equipment
+        * Software can monitor traffic flows, latency and BW usage
+            * THese applications can separate traffic based on app
+
+        * Broadcast traffic is troublesome, received by all nodes
+            Network monitoring can identify this traffic and its applciation
+
+        * THus improve network performance
+
+        * Proactive traffic analysis, identify trends before bottlenecks
+        * Traffic can also be prioritised by application, mission critical
+
+    "AVailability and Config Monitoring"
+        * Software available to monitor specific network services
+            Generate alerts when something unavailable
+
+        * Configuration monitoring, devices use config files to determine how data is routed and filtered
+        * Any change in config can disrupt network
+            * Software exists to ensure config stays consistent, stable network
+
+        * Config management best practices:
+            1.  Regular auditing
+            2.  Ensure changes are documented
+            3.  Each device has correct version of config files
+
+            

@@ -1,0 +1,47 @@
+"Security Policies"
+    Components:
+    * Purpose, general statement addresses this
+    * Scope, what the policy will cover, examples
+    * Responsibilities of users, acceptable use of equipment, passwords
+    * Penalties for non compliance
+    * Revisioning process and the policy
+
+    "Acceptable Use"
+        ** Sub documets of security policy
+        ** Covers acceptable use for assets, best practices of IT assets1
+        
+        * Data privacy, mitigation techniques
+        * Usage, of corporations assets
+        * Content filtering, entering and leaving, acceptable and unacceptable types of content
+        * Ownership, assets that belong to the org, content created by company equipment & time
+        * Restrictions, actions deemed unacceptable
+
+        ** Physical assets and data are a concern
+
+    "Network Infrastructure"
+        * File storage, data stored on devices and moves through infr
+            * Data at rest, data in motion
+        * Security policies cover this data
+
+        * File storage defines where they can be saved/ copied (network location better for sensitive)
+
+        * Work Stations, USB media, firewall settings
+
+        * Wireless communications, insecure vs wired. Security policy defines how to stop eavesdropping
+
+        * Virtual Desktop Infrastructure (VDI), separate security policies
+
+        * VPNs, connect remote users/ branches to main offices. Need to define acceptable use
+
+        * Backup systems, locations/ scheduling/ who's reponsible
+            * Disaster recovery plan
+
+        
+        * Credentials and permissions, process for obtaining credentials and permissions
+            * Least privilege acces, enough to do job but no more
+
+        * Approval process, accessing assets, clearly defined and adhered to
+
+        * Physical security, equipment locks, coded access doors, sensitive areas
+
+        * Network security, depends on all of the above to perform complete security solution

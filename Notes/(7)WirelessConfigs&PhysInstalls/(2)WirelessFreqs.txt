@@ -1,0 +1,36 @@
+"Wireless Frequencies & Connectivity:"
+    * Radio waves, have wavelength and frequency
+    * AM = lower freq, therfore longer wavelength vs FM opposite
+    * Long wavelength, better penetration
+    * High frequency, better throughput
+
+    * Radio Frequency Spectrum (RF), regulated by Governments
+    * Subfrequencies/ Channels, frequencies typically vary during course of transmission
+
+    "Speed Difference"
+        * Higher frequency, better speed/ throughput
+
+        * [2.4GHz]          Up to 100 Mbps
+        * [5GHz]            Up to 1Gbps
+        * [6GHz]            Up to 2Gbps4
+
+    "Key Considerations for selecting band"
+        * Interference
+        * Network clutter
+        * Signal contention, most people on the same channels
+
+        * Routers will automatically select appropriate channels
+            => They listen, choose accordingly
+
+        * Typically select closest access point, strongest signal
+        * Routers attempt to avoid cluttered channels
+        * Devices which connect to a range of bands, better performance
+
+    "General Guidance"
+        * 2.4GHz goes further
+        * 5GHz, 6GHz for high BW applications (streaming)
+        * Clear line of sight more necessary for higher freq
+
+    "Other Wireless Considerations"
+        * Industry Standards, use certain frequencies.
+        * Legacy compatibility, older devices currently in the network

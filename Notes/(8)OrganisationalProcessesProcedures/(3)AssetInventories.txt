@@ -1,0 +1,47 @@
+"Asset Inventories"
+    * Process of identifying every technological tool used
+    * Comprehensive plan to secure and maintain environemtn
+    * Includes hardware, software, software licenses, waranties
+
+    "Inventory Management"
+        * Monitoring location of assets, they may move
+        * Maintenance, complete inventory helps
+        * Cataloging equipment, Shadow IT = Assets unknown
+        
+    "Hardware Inventory"
+    We should note:
+        * Manufacturer
+        * Asset type (laptop, phone, etc.)
+        * Specifications (RAM, rollouts of software impacted)
+        * Configurations (drive partition)
+        * Users, their permissions
+
+    "Software Inventory"
+        * Service, name of product and manufacturer
+        * Owner, user
+        * Version
+        * License
+        * Details
+        * License expiry
+
+        ** These help with software updates and mitigation or risks
+
+    "Network Inventory"
+        * Servers, routers, systems, peripherals
+        * Software exists to enumerate all devices on the network
+        * These applications can delve deep, gather more info than manual
+
+    "All Assets"
+        * Risk level assigned to each
+        * Identify experts for specific asset
+        * Information usage, what is contained on it
+        * Operational functions of the asset
+
+    "Key considerations for asset inventories"
+        * Should be tracked throughout its life
+        * Development
+        * Operation
+        * Maintenance, could change config
+        * Disposal
+
+        ** Asset tracking software helps here

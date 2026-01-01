@@ -1,0 +1,42 @@
+"Software-Defined Wide Area Network (SD-WAN)"
+
+    "Networking in the Cloud"
+        * Traditionally, have remote users access accounts in head office
+        * Clients access:
+            - Infrastructure as a Service (IaaS)
+            - Software as a Service (SaaS)
+            - Multiple clouds
+        * Traffic is controlled/ secured by the organisation on the clients behalf
+            i.e client connects to org, org connects to cloud, all traffic passes through head office
+
+        * This results in duplication of traffic, backhaul, causes congestion
+
+    "Wide Area Network (WAN) Traffic"
+        * Results in complex traffic, difficult to tell where traffic/data is
+        * Unpredictability
+        * Security, availability and privacy concerns
+
+    "SD-WAN"
+        * Hosting security and connection, routing rules in the cloud
+        * Apply policies directly through cloud, no need to pass through organisation
+        * Used to manage WAN connectivity
+        * Single dashboard, web interface to control devices
+
+        "Advantages"
+            * Control routing
+            * Simplifies management, one interface
+            * Threat protection at cloud level
+            * Reduce cost, less traffic at org means cheaper hardware
+
+    "Operations and Management with SD-WAN"
+        * Simplified operations, one interface
+        * Automation, create set of rules and apply across multiple clouds
+        * Scalability, hardware available
+        * Application performance for users, direct connection is faster than through org
+        * Better user experience
+
+    "Key Advantages"
+        * More efficient management
+        * Better overall experience, both for clients and admins
+        * Improved cloud connectivity, direct connection
+        * Greater security, policies applied at the service itself, security doesn't depend on connection

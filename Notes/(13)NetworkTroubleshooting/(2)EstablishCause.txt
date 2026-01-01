@@ -1,0 +1,21 @@
+"Establish the Cause"
+    * Symptoms, may stumble upon a resolution
+    * However, if you don't figure out root cause, will likely persist
+
+    "Establishing a Theory"
+        * Network problems can have different causes
+        * List all potential causes
+        * Prioritise list to determine likelihood
+
+    "Questions to Ask"
+        * Ask the obvious. Was any change implemented? Has anyone attempted reboot?
+        * In most situations, easiest solution is the correct one. (may not be true or solution may not be obvious)
+
+    "Consider Multiple Approaches"
+        * Consider top to bottom or bottom to top model approach (OSI)
+        * Ideally try both where root cause is unknown
+        * Clearly focus on most likely causes first
+        
+        * Work as a team, divide and conquer
+        * Faster testing and implementation of potential solutions
+        * Minimise downtime

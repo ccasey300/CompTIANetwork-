@@ -1,0 +1,36 @@
+"Syslog Protocol:"
+    * Used for analysis and monitoring
+    * Works with many devices and applications
+    * Sends data about status, events and diagnostics
+    * Similar to SNMP, however more thorough and broader support
+    * UDP [port 514]
+    * UDP better because its collecting lots of data across many devices
+    
+        ** More generalised approach than SNMP, hence more adaptable
+
+    "Usecases Syslog"
+        * Application alerting
+        * General or difficult to predict events
+        * SNMP relies on static management information base (what kind of info can be reported)
+        * Syslog better for e.g custom build applications
+        * Also better for intrusion/ malware detection. Constant updates
+
+    "Syslog Layers:"
+        1.  Content     Provides information in an event message
+        2.  Application Generates the message, provides routing info
+        3.  Transport   Handles transport of messages to syslog server
+
+    "Syslog Server"
+        * Known as a Syslog listener
+        * Sends entries into a database
+
+    "Syslog Severity Codes:"
+    0   Emergency       System unusable
+    1   Alert           Action must be taken immediately
+    2   Critical        Criticial conditions
+    3   Error           Error conditions
+    4   Warning         Warning conditions, not indicative of failure yet
+    5   Notice          Normal but significant condition
+    6   Informational   Info messages, something normal happened
+    7   Debug           Debug level messages, fo app devs
+

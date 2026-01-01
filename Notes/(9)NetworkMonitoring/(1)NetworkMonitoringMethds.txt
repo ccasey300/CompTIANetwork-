@@ -1,0 +1,47 @@
+"Network Monitoring Methods:"
+    * Continual monitoring of a network's state and its data
+    * IT Personnel can assess patterns and trends to address congestsion and security
+    * Problems addressed while network still up
+
+    * Key objectives are monitoring available BW, looking for unauth access issues
+
+    "Simple Network Managemet Protocol (SNMP)"
+        * Set of commands and tools
+        * Gather info from network devices
+        * Control devices remotely
+
+        * V2 and V3 supported on most devices, V3 includes encryption and authentication
+        * [traps]       Alerts triggered to notify admins of specific network conditions
+            e.g <10% BW available
+
+        "Flow Data and Packet Capture"
+            * Information on patterns of data
+            * This can reveal trends or bottlenecks
+            * Possible locations for upgrades
+
+            * Packet capture is monitoring
+            * Help troubleshooting, reveal threats
+
+            * USing this data, create baselines, identify anomalies
+
+        "Log Aggregation and API Integration"
+            * Another source of network info
+            * Log agg tools can scan all network devices, send to central location for analysis
+
+            * Logs are displayed in a readable format
+            ** [Syslog]     Software on a network device that generates messages locally/sent to server for analysis
+                            They include codes to indicate specific type of activity
+
+            ** [API]        (Application Programming Interface)
+                            Method for programmers to create 3rd party apps
+                            Provide more functionality than software from manuf, help automate config of network devices
+
+        "Port Mirroring and Baseline Metrics"
+            * Technique of choosing a port on a switch where network traffic flows
+                Then copying that traffic to a port connected to a monitoring station
+                Collect a complete stream of network traffic for analysis
+
+            ** Baselines are normal daily use, serve as starting point for analysis
+            * Automated software use this to monitor traffic and alert
+
+        

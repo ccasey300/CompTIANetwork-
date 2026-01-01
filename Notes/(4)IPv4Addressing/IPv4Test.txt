@@ -1,0 +1,81 @@
+1.  "What is the last address of the first subnet if your IP config is 192.168.0.0/26"
+    -> CIDR notation, 26 bits for network addressing, 6 bits for hosts.
+    -> Class C network is /24 standard, therefore 2 bits masked (4 subnets)
+    -> 2^6 = 64 hosts per subnet
+    -> indexed from 0
+    ==> 192.168.0.63 is the last IP in subnet1 (this is broadcast)
+
+2.  "Which IPv4 addresses could be used as private?"
+    123.123.123.123     N
+    192.168.1.1         Y
+    192.1.1.1           N
+    10.10.1.10          Y
+    1.2.3.4             N
+
+3.  "If host1 has an IP 192.168.0.100 & host2 192.168.3.100, 
+    what subnet mask is required for them to communicate without router"
+    -> Must be on same subnet. 
+    -> 3rd octet: 4, meaning 2 bits are masked. 
+    -> 255.255.255.0 -> 255.255.252.0
+
+    => Subnet Mask: 255.255.252.0
+
+
+    N.B Finding smallest subnet:
+    [
+        | Mask value | Block size |
+        | ---------- | ---------- |
+        | 255        | 1          |
+        | 254        | 2          |
+        | 252        | **4**      |
+        | 248        | 8          |
+        | ...        | ...        |
+
+    ]
+
+4.  "A subnet mask of 255.255.255.192 on a class C network creates how many subnets?"
+    -> For a class C network, default subnet mask = 255.255.255.0
+    -> 192 tells us how many bits were masked:
+        2^7 = 128, 2^6 = 64, hence final octet: .11000000
+    -> 2 bits masked, hence 4 subnets
+
+5.  "Which address is in Class C range?"
+    -> We know class C private block spans over 192.168.0.0 -> ...255
+
+    -->IRRELEVANT! We are talking about Class ranges, not private IP blocks...
+    -> For class ranges, only the first octet is considered
+    [
+        Class A: 0-127
+ 
+        Class B: 128-191
+
+        Class C: 192-223
+    ]
+
+    => 223.100.150.5 & 194.100.10.1 are class C
+
+6.  "What is the CIDR notation for a class B 
+    network if the subnet mask is 255.255.240.0?"
+    -> First, class B CIDR starts @: 172.16.0.0/16 
+    -> Subnet default 255.255.0.0
+    -> 240 in binary: 1111 0000
+    -> Hence, mask is 4 bits
+    => 172.16.0.0/20
+
+7.  "How many hosts per network can be addressed 
+    in a class A network with a subnet mask of 255.255.255.0"
+    -> 8 bits for host addressing
+    => 2^8 = 256 possible values
+
+8.  "If you see client has an IP address configured by APIPA, why?"
+    => DHCP server failed
+
+9.  "RFC 1918 & internal IP addresses came about for what reason?"
+    => To prevent the exhaustion of the public IP address space
+
+10. "If there are 8 bits available for host addressing, how many values?"
+    => 256
+
+11. "Which address is always used for loopback address in IPv4"
+    => 127.0.0.1 (home)
+    

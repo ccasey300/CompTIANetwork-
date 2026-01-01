@@ -1,0 +1,39 @@
+"Wireless Security Protocols WPA2, WPA3"
+    * [WPA]     WiFi Protected Access
+    * WPA 2 still widely used, considered secure
+    * However, some vulnerabilities, addressed in WPA3
+
+    ** WPA3 has better encryption, not widely adopted yet
+    * Backward compatibility, WPA3 not compatible with WPA2
+    * Hence necessitates upgrade
+
+    * Authentication used to transfer keys back and forth
+    * WPA2 uses pre shared keys, all clients use same code
+        => If cracked, everybody is vulnerable
+
+    * WPA3 uses:
+        => Simultaneous authentication of equals (SAE)/ dragonfly protocol
+        * Device and access point negotiate key that differ by device. Each is separate
+
+    * WPA3, each device gets a separate data encryption channel
+    * WPA2 has 128 bit key for encryption
+    * WPA2 has 256 bit key for encryption
+
+    "WPA2 vs. WPA3"
+        * In WPA3, devices negotiate a secure connection, regardless of login or not
+        * WPA3 insists on secure
+        * WPA2 was vulnerable to [KRACK]    Key Reinstallation Attack
+        
+    "Encryption"
+        * WPA2: [AES-CCMP]
+        * WPA3: [AES-GCM]       AES same, this is the encryption protocol
+                            Difference is the key! In WPA3 256 bits so more secure
+                            Also Key is negotiated for WPA3, every channel separate key
+
+    "WPA3 and IoT"
+        * Typically don't have a UI, bringing online with secure protocol is difficult
+        * (No way to type key in)
+        ** Wifi Certified Easy Connect
+        * Enhanced security (from WPA3)
+        * Uses other authentication methods (scan code, allows device to join network)
+        * Secure provisioning is possible for WPA3, (securely connecting devices to your network)

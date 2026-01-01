@@ -1,0 +1,47 @@
+"Hyper Text Transfer Protocol:"
+    * Resource fetching protocol
+    * Primary protocol on the internet, foundation for web based exchange
+    * Messages rather than data streams
+    * Messages sent over TCP or TLS-encrypted TCP (HTTPS)
+    [port 80]
+
+    "Key considerations"
+        * Connections handled by TCP, doesn't need to do this
+        * Simplicity, human readable
+        * Extensility, keeps new features in mind
+        * Stateless protocol, servers don't need to track sessions
+
+    "HTTP Uses"
+        * Supports caching, protocol can inform systems how long a document is valid
+        * Relax origin constraint, two sites in different tabs, one site cannot gain access to another
+        * Authentication, even without HTTPS.
+        * Proxy and tunneling, web server who's IP address is shielded from clients, go through proxy
+        * Sessions, can use cookies to retain session info without needing stateful connection
+
+    "HTTP Process"
+        1.  Open TCP connection
+        2.  Client send HTTP message
+        3.  Read response from server
+        4.  Close or reuse connection
+
+    "HTTP Requests"
+        * 2 types, requests (client side), response (server)
+        
+        "Requests"
+        * HTTP Method, GET/POST/etc.
+        * Path URL
+        * HTTP protocol version
+        * Headers, e.g type of content being posted
+        * Body, content to be e.g posted
+
+        "Response"
+        * HTTP protocol version
+        * Status code, whether successful
+        * Status message, explains more about status code
+        * Headers
+        * Body, content from server
+
+        ** Devs can just add to the message, increase functionality, extensibility
+        ** Lots of different use cases outside internet
+
+    ""

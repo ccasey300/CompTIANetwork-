@@ -1,0 +1,62 @@
+"Virtual Local Area Network (VLAN)"
+    * Abstract physical connections of LAN
+    * Create multiple logical networks without changing physical (routers, cabling, etc.)
+    * Analogy: virtual machine. Only one physical host, software used to create more machines using same hardware
+    * Easier network management, particularly for large/ dynamic networks
+
+    "VLAN Types"
+        * VLANs are implemented on switches, layer 2 of OSI
+        1.  [Default VLAN]      Switch in default state, all ports belong to default, all devices can comm
+                                All switches have one, cannot be removed
+        2.  [Management VLAN]   Access management capabilities, traffic logging and monitoring
+                                Ensures BW will be available, even if user traffic large
+
+        3.  [Native VLAN]       Identifies traffic coming from either trunk links, physical connections between switches
+                                Places untagged traffic (not from VLAN) onto native VLAN
+
+
+        4.  [Data VLAN]         Divides the whole network into two main groups:
+                                One for users, one for devices
+                                This is only used for user data
+
+        5.  [Voice VLAN]        Configured to carry voice traffic only
+                                Improve VoIP quality, preserve BW, higher transmission priority
+
+    "Creating VLANs"
+        * [Static VLAN]         Manually assign a physical port of switch to a VLAN, remain that way until reassigned
+                                More secure, port assignment cannot be changed without admin
+
+        * [Dynamic VLAN]        Software assigns ports to VLAN automatically
+                                Also referred to as use-based
+                                Less admin, less secure
+        
+    "Key Advantages of VLANs"
+        * Simplifies management, don't require in depth monitoring
+        * Improves security, isolate groups of devices
+        * Provides flexibility, can configure based on port/protocol or otherwise
+            - Location doesn't matter, neither does cabling
+        * Saves time and cost, particularly in large nets
+        
+    "VLAN Databases"
+        * Means to store VLAN data
+        * Software accesses this
+        * Stores: VLAN ID, Name, MTU (Max transmission unit)
+        * Typically vlan.dat, stored in non volatile/ static memory
+        
+        ** All switches need to have same database
+        * Larger environments use VLAN trunk protocol (VTP)
+        * This implements a centralised VTP server, vlan data distrib to all switches
+        * Proprietary to Cisco, alternatives exist
+
+    "Switched Virtual Interface (SVI)"
+        * To communicate across different networks (VLANs) must use a router
+        * Instead, can use layer 3 switches. They can switch and route
+        
+        ** To enable routing in VLAN, SVI is used as routing interface
+        * Represents IP address space for VLAN
+        * No physical interface to whcih this address is assigned
+            -> Rather this is done by internal layer 3 processing
+
+        * Take two VLAN example, therefore SVI1 and SVI2 both have different IPs
+        * Enable routing traffic to other layer 3 interfaces
+        * Communicate between these VLANs without passing to router

@@ -1,0 +1,62 @@
+"ARP Spoofing and Posining:"
+
+    "Address Resolution Protocol (ARP)"
+        * ARP is a net protocol that enables net communications
+        * It translates IP addresses into MAC addresses & vice-versa
+        * MAC addresses are also known as physical addresses (unchanging, unique)
+
+        * If the MAC address is unknown, ARP request packet is sent out
+        (What MAC matches this known IP?)
+
+        * Hosts use an ARP cache, mapping table, subsequent comms don't need ARP request
+
+    "ARP Spoofing"
+        * ARP automates IP and MAC address mapping
+        * No built in security with ARP!
+
+        ** Attackers intercept network communications
+        * MAC addresses to IP address mappings are faked to redirect clients
+
+    "ARP Poisining:"
+        * Alter packets contents
+        * DIstribute on the LAN
+        * PAckets modify pairings in the address table
+
+        ** Hence persistent redirection of clients
+        * Unable to reach intended systems
+
+        * Spoofing and poisining are somewhat interchangeable
+        * However, spoofing is modifying. Poisining is end result of client cache being updated with wrong values
+
+    "Results of ARP Spoofing and Poisining"
+        * Denial of Service (e.g default gateway, no internet access)
+        
+        * DoS using redirect, altered table points towards target
+        * Then you overwhelm the target by executing a script
+
+        * Session hijacking, usurps position of target, intercept data instead of real device
+
+        * Man in the middle, intercepted, monitored or modified and sent onwards
+
+    "Motivations"
+        * Intercept and steal information (e.g credentials)
+        * Modify communications (e.g update website/DB with false info)
+
+    "Mitigations"
+        * Packet filtering, inspect packets and see if there are alterations
+        
+        * Detection tools, inspect and certify data
+
+        * Cryptographic protocols (TLS, SSH, HTTPS), attacker has no access to packets
+        * However, not typically used within local network
+        * IPSec can be used to secure all traffic on LAN
+
+        * Create static ARP entries, ensure a workstation always connects to default gateway
+        * This is time consuming to enter manually across all systems
+        * Legitimate changes to network or IPs, need manual update
+
+        * Packet filtering may identify modifications
+
+        * Utilise VPNs, however won't protect against an attack from within a LAN
+
+        * Conduct own spoofing attacks to test protection, shore up weaknesses

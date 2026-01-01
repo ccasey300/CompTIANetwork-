@@ -1,0 +1,24 @@
+"Mesh Topology:"
+    * Every link is a point to point connection (P2P)
+    * Connects one node to another node
+    * Every network computer connects to every other network computer
+    * High redundancy, lots of paths to travers, in case of a link/machine failing
+    
+    "Mesh Types"
+        * Full mesh, above description
+        * Partial mesh, some nodes only have single link, most are connected through multiple links
+
+    "Advantages of Mesh Topology"
+        * Network is easily scaled, just plug in new node, don't interrupt comms
+        * Each link is dedicated P2P
+        * Traffic is re routable, in case of failure
+        * Simplifies fault identification, easy to know failure
+        * Central node reduces risk of failure.
+        * Technically in a full mesh ALL nodes are central nodes
+        * Low risk of failure
+        * Privacy and security, point to point
+
+    "Disadvantages"
+        * Expensive, lots of cables
+        * Larger physical footprint, need space for cables
+        * Complex implementation especially at scale

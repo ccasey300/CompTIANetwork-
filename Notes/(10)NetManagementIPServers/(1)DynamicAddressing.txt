@@ -1,0 +1,81 @@
+"Dynamic IP Addressing"
+    * Client systems don't need to be manually configured with IP addr
+    * OTherwise, would be static addressing. Good when IP should never change
+    
+    * Dynamic means mechanism for clients to automatically get an IP
+    * In home networks this is the case
+
+    "Dynamic Host Configuration Protocol (DHCP)"
+        * Process by which clients are asigned netwokr address config
+        * Dynamic address assignment
+        * Addresses assigned by either DHCP server or a router
+        * Addresses and other options are configured in a pool
+
+        * Pool includes various other values needed bby client
+
+    "DHCP assignment"
+        1.  Joining Client makes request to DHCP server
+        2.  DHCP servers typically use redundancy, other server available if another goes down
+        
+        2.b Can also be configured to have clusetering servers
+
+        * Runs on IPv4 and IPv6
+
+    "DHCP Assignment Options"
+        * IP Address is one of the assigned values
+        * Default gateway address is another
+        * Subnet mask is also provided (boundaries of network)
+        * DNS server, responsible for resolving names to IP addresses
+
+    "DHCP Additional Parameters"
+        * Above ^^ values are required
+
+        * More parameters can be used:
+            - DHCP Reservations, addresses reserved for specific systems/ interfaces 
+            (same address always) (need to know MAC in order to use these)
+            
+            - Scope, this is the pool/ range of addresses assigned
+            - Lease time, validity period for addr (1 week typical)
+            
+            - Relay/ IP helper. Environments don't have DHCP server on every network
+                (Device doesn't have IP yet, would usually have to use broadcasts)
+                (Broadcasts don't pass routers, hence relay on same network configured with direct addr of DHCP server)
+                (Since host has specific addr of DHCP server, can communicate over router)
+            
+            - Exclusion, addresses not handed out by DHCP server
+                (Avoid duplicates)
+
+            - Other options
+
+    "DHCP Steps"
+        1.  Client sends out a discover packet to DHCP server [broadcast]
+        2.  DHCP server replies with offer packet containing IP address and other params [broadcast!]
+        3.  Client validates offer and sends request back, accepting offer
+        4.  DHCP sends ACK, registers this in its database
+        5.  Client associates this address in its interface
+
+        ** 1-4 are all broadcasts! Client waits for ACK before using addr
+        * After 50% of lease duration, client will ask to extend
+        * Tries again at 87.5% of lease
+
+    "IPv6 Stateless Address Autoconfiguratioin (SLAAC)"
+        * DHCP can still be used with IPv6, however this is alternative
+        * Simplified management process
+
+        ** Doesn't provide a DNS server! This is always required  so SLAAC not widely adopted
+
+        * Despite name, supports both stateful and stateless address assignment
+        * [stateful]        Server/ another device tracking which addresses are used (like DHCP)
+        * [stateless]       Doesn't implement any other servers
+                            Clients self initialise, they're responsible for resolving conflicts
+                            Conflicts resolved using the Duplicate Address Protection Protocol
+
+        ** IPv6 address space vast, hence v unlikely to be duplicates
+
+        ** SLAAC doesn't provide DNS, hence no internet access
+        * Router advertisement header circumvents this problem
+            Tells clients where to get DNS service (Usually DHCP server!)
+
+        * Hence, wouldn't have to use SLAAC but it can be useful to just configure IP addresses
+        * Then, DHCP server just provides DNS 
+    ""

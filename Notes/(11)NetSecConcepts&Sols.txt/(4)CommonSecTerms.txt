@@ -1,0 +1,49 @@
+"Common Security Terminology:"
+
+    [Risk]
+    * Defined as possibility of an adverse circumstance
+    * E.g compromise of confidentiality, integrity or availability
+    * Risk is determined based on how large of a negative affect losing said asset would have on business
+    * Likelihood, if there is no chance there is no risk
+    * Risk is directly linked with the impact on operations
+
+    [Exploit]
+    * Method of taking advantage of a vulnerability
+    * Threat actors create exploits after a vuln is exposed
+    * Compromise a system
+
+    * Typically an app or a snippet of code
+    * Leverages a vulnerability or security flaw
+    * DoS, install malware, etc.
+
+    "Typical Exploits"
+        * Known vulnerabilities, patch to download to repair flaw
+        * However organisations aren't always on top of patches
+        * Maintain updates to mitigate against known vulns
+
+        [Zero Day]  Unknown to devs, developed by an adversary
+                    Exceedingly rare
+
+        * There are automated software to detect attacker behaviour but these are not fool proof
+
+    "Common Exploit Types"
+        * Hardware, requires OS to run, errors in OS code creates vulns
+        * Software, vulns in apps
+        * Network, these devices can be misconfigured or have flaws in OS
+        * Physical, number of attack techniques, easy to exploit at that point
+
+        * Personnel, social engineering is one of the easiest ways. Training vital
+
+    "Threat"
+        * An event that threatens to do hard
+        * Can include malware, breaches, DoS, credential stealing software
+
+        * Threat can mean successful attack on IT infrastructure
+        * Results in unauthorised access, disruption, or damage to computer, network or data
+
+    "CIA Triad"
+        * Components required for a secure information system
+
+        [Confidentiality]   Information is only accessible to approved parties
+        [Integrity]         Data hasn't been tampered or damaged at rest or in transit
+        [Availability]      Data is accessible in a timely manner

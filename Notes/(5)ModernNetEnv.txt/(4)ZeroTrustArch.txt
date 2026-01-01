@@ -1,0 +1,48 @@
+"Zero Trust Architecture"
+    * In a ZTA env, all aspects of the network are verified before resources/data access granted
+    * More than the network perimeter must be protected
+        => Security considerations for e.g remote access
+
+    * Firewall is close to the protected assets.
+
+    "Identity and Access Management"
+        * Single source of truth determines who
+        * One single database to verify someone/something
+
+        * Multi Factor Authentication
+        * Logging and auditing, maintains security stance, mitigate in future
+        * Identity governance, framework for verifying individuals & storing that info securely
+
+    "Managed vs Unmanaged Devices"
+        * Managed means a company has control of it, can install sec software, change policies
+        * Create access scenarios for managed and unmanaged devices
+        * Do we allow the same level of acceses for unmanaged
+
+        ** Endpoint security, different stances based on managed / not
+
+    "Access Scenarios"
+        * By destination:   [what were protecting]
+        * By source:        [By source, user/device]
+
+    "Zero Trust Access Platform Criteria"
+        * Is it cloud based or local? 
+        * Integration with other technologies; consider before choosing a platform
+        * User action governance, how detailed do we want to be when watching user actions
+
+    "Migrating Network-level Access Policies"
+        * If using ZTA, migrate then block network-level access
+        * Only available via zero trust access platform
+        * Applications, servers, workloads protected from network-level access
+
+    "Policy-Based Authentication"
+        * Define acceptable access policies
+        * Enforce policies consistently
+        * Policy is dynamic, can change based on in/ out
+
+    "Policy based Access Control (PBAC)"
+        * Role of user
+        * Locations
+        * Device Type
+        * Sensitivity of resource
+
+    

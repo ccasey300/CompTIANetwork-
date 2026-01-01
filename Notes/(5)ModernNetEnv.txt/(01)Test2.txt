@@ -1,0 +1,47 @@
+1.  "An enterprise is deploying a new application that requires all users to receive the same data simultaneously across multiple network segments.
+    Which type of IP traffic would be most efficient for this requirement?"
+    => [MULTICAST]
+
+2.  "A company wants to implement a cloud solution where they only need to manage their applications and data, while the cloud provider handles all infrastructure, including servers, storage, and networking.
+    Which service model best meets these requirements?"
+    => [Platform as a Service]
+
+3.  "A network administrator is troubleshooting an issue where encrypted data is being transmitted but the receiving application cannot decrypt and read the information properly.
+    Which OSI layer is most likely responsible for handling the encryption/decryption of this data?"
+    => Layer 6 Presentation
+
+4.  "A company has been assigned the IP address 172.16.20.0/24 and needs to create four equal-sized subnets.
+    Which subnet mask should be used for each subnet, and how many usable host addresses will be available per subnet?"
+    => /26 with 62 hosts per subnet
+
+5.  "A company is experiencing network congestion during peak hours, particularly impacting their VoIP calls and video conferencing. The network administrator needs to prioritize this real-time traffic over less time-sensitive applications like email and file transfers.
+    Which network function should be implemented to address this issue?"
+    => Quality of Service (QoS)
+
+6.  " A security audit reveals that employees are using an insecure protocol for remote access that transmits credentials in plaintext. The current solution uses port 23.
+    Which of the following protocols should be implemented as a secure replacement?"
+    => SSH port 22
+
+7.  "A network administrator needs to install cabling in an environmental air space above a dropped ceiling.
+    Which of the following cable types must be used to meet building codes?"
+    => Plenum-rated cable
+
+8.  "A network administrator needs to set up a test environment and requires a private IP address range that can support up to 500 devices.
+    Which of the following RFC1918 address ranges would be the MOST appropriate choice?"
+    =>192.168.0.0/23 (9 bits host addressing)
+
+9.  "An application is experiencing issues where data packets are being delivered out of sequence and some packets are missing entirely.
+    Which OSI layer is responsible for ensuring reliable delivery and correct packet sequencing?"
+    => [TRANSPORT LAYER 4]
+
+10. "A large enterprise is designing their data center network and needs to optimize east-west traffic between application servers while maintaining high availability.
+    Which network topology would best meet these requirements?"
+    => [SPINE AND LEAF model]
+
+11. "A company wants to implement a networking solution that provides consistent security policies and authentication regardless of user location, with access based on identity rather than network location.
+    Which modern network architecture should they implement?"
+    => Zero Trust Architecture (ZTA)
+
+12. "A data center requires high-speed fiber connections between switches with distances less than 100 meters. The installation needs to be cost-effective while maintaining high bandwidth.
+    Which type of fiber and connector combination would be most appropriate?"
+    =>

@@ -1,0 +1,38 @@
+"Jump Hosts/Servers/Boxes"
+    * Act as intermediary to connect lots of remote devices
+    * Used to bypass firewalls
+    * Provide remote access
+
+    * Somewhat depracated due to privileged access management and SSH tunneling
+
+    "Jump Server"
+        * System on network used to provide access to devices residing in a separate security zone
+        * Typically a hardened server, (bare minimum apps/protocols/etc. to perform task)
+        * Well monitored, events of note identified quickl;y
+        * Spans two networks, allows management of devices in secured zone from standard network
+        * Controlled access
+
+        * E.g environments including a DMZ (netwrok separate from internal network)
+        * where systems that run web services are placed, isolate public facing vulns
+        * Jump server used to  provide management access to web server from internal network
+        * Without exposing resources on internal network
+
+        * Jump server provides access through a supervised channel
+        * Allows management traffic through firewalls
+        * Barrier created between networks
+        * Credentials required
+        * Can also be used in auditing and user activity monitoring
+
+    "Key Advantages of Jump Servers"
+        * More difficult for intruders to compromise jump server, due to server being hardened
+        * Isolates devices to reduce damage from attacks, devices isolated from rest of internal network
+        * Improved productivity, admins don't have to login to separate zones
+
+    "Downsides"
+        * Credentials could be leaked, lead to disasters
+        * Complex to setup and configure
+        * Human error can cause problems
+        * They're not a complete security solution, still need a firewall
+
+        ** Hardening means that a relatively cheap/ low compute power server can operate as a jump server
+        

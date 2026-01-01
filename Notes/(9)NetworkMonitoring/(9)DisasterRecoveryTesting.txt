@@ -1,0 +1,48 @@
+"Disaster Recovery Testing"
+    * Process of evaluating a disaster recovery plan
+    * Determine if plan effective and discover opportunities for improvement
+
+    * Test from conversation to actually halting network
+
+    * Also test how personnel implement plan
+    * Testing process reveals effectiveness of communication of org and system restoration
+
+    "Types of disaster recovery tests"
+        * Tabletop exercise, least disruptive
+        * Small team responsible for DR plan
+        * Doesn't reveal true results
+
+        ** Walkthrough test, step by step
+        * Involves a larger number of individuals, e.g IT admins
+
+        ** Simulation tests, mock disaster
+        * Adds human factor to restoration process
+        
+        ** Parallel testing
+        * Using similar hardware to walk through restoration process
+        * Shortcomings and oversights can be revealed
+        * Not exact environment, may not reveal all issues
+        * Can be costly, virtual env is a good alternative
+
+        ** Full interruption test, taking actual env offline
+        * Try to restore from there
+        * Can be very risky, if process fails service disrupted
+        * Financial and legal risks
+
+    "Importance of Disaster Recovery Testing"
+        * Identify weaknesses in disaster recovery plan
+        * Actually performing action gives real telemetry
+
+        * Validate the effectiveness of recovery strategies
+        * (Backup may exist but does it work?)
+
+        * Train team members on their roles during a disaster
+
+    "Challenges in Disaster Recovery Testing"
+        * Resource allocation issues, staff, cost etc.
+        * Disrupt to regular operations (non invansive, staff are busy)
+                                        (invasive, potentially take down network)
+
+        * Testing cost, potential downtime cost
+        * Managing test outcomes, need to record plan and results
+        * Disaster rec plan must be continually reviewed as business grows

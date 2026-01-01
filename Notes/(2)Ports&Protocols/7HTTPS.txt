@@ -1,0 +1,39 @@
+"Hyper Text Transfer Protocol Secure:"
+    * Secure HTTP, still just HTTP but runs over SSL (Secure Socket Layer) or TLS (Transport Layer Security)
+    * Browser typically indicates HTTPS being used (lock)
+    * Address starts with https://
+    * [port 443]
+
+    "Value of HTTPS"
+        * Protects information using encryption.
+        * Becomes unreadable jumble of characters, stops snooping on the wire
+        
+    "HTTPS Keys"
+        * Public key infrastructure (PKI), public and private key
+        * Asymmetric encryption
+        
+        * Online banking, bank holds private key (certificate given by CA), unique
+        * When you connect, downloads public key. Means to protect information we send back
+        * Anything encrypted with public key, can only be decrypted with private key
+
+        * Upon first receiving public key, client system uses public key to generate a third key, used to communicate with server
+        * Both systems need to know the same key. This is symmetric key
+
+        * Summary: [Client receives public key] [Generates symmetric key] [encrypted with public key] [can only be decrypted with private key]
+        * Bank is the only one that has private key, public key shared, symmetric key agreed upon 
+
+    "Benefits of HTTPS"
+        * Encryption
+        * Protection
+        * Verification and validation of data, stops tampering
+        * Server identity verification, done by CA
+        * Search Engine Optimisation recommends secured sites
+
+    "Disadvantages of HTTPS"
+        * CAs charge for private keys
+        * Performance, encryption increases data being sent
+        * Accessibility, firewalls may block (unlikely)
+        * Mixed content, some links may not be secured
+        * Computing overhead, performance of systems themselves not just network
+
+    

@@ -1,0 +1,44 @@
+"Network Access Control Solutions:"
+
+    "Port Security"
+        * Ports being discussed are on a network switch
+        * Port security restricts ingress traffic (from client PC)
+        * Done by limiting permitted MAC addresses
+        (compares MAC with an allow list, port violation)
+
+        * Violation mode can determine whether traffic is dropped, reported or port shut down
+
+    "Port Security Violations"
+        * When Max number of MAC addresses have been reached
+        * Often dynamically configured, MAC addresses are learned
+
+        * Traffuc attempts to access another port on the same VLAN
+        This is a move violation, system appears to move to a diff port despite only authorisd for original
+
+    "Port Security and the Address Table"
+        * Can have static configuration
+        * Dynamic configuration, learn addresses
+        * IF rebooted, lose the table and restart process
+
+        * Hybrid, static and dynamic, some addresses manually configured are called sticky, not lost
+
+    "802.1X Network Access Control"
+        * Standard for authenticating devices trying to connect to a port on a switch
+        uniform access control
+        * More commonly used for wireless but can do both
+
+        * 802.1X protocol is running on net access device e.g a switch,
+        * Tries to take authenticating information from client, pass it to authenticating device such as radio server
+        * Radio server checks credentials, sends results back to switch which allows/blocks the client connection
+        * THis is network access control (NAC)
+
+    "MAC Filtering"
+        * Create an allow/ block list for MAC addresses
+        * Some WiFi standards are prone to MAC spoofing, mimick MAC address on allow list
+        
+        * Can limit number of connection, improve BW for allowed
+        * DIfficult to maintain the MAC list
+        * WiFi protocols prone to MAC spoofing (WPA is good in this regard)
+
+        * WPA3 should be used for wireless clients
+        * Combine with firewalls, VPNs, etc. to provide complete secure network access solution

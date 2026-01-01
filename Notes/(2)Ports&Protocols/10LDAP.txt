@@ -1,0 +1,29 @@
+"Lightweight Directory Access Protocol (LDAP)"
+    * Used to maintain and organise distributed directory information
+    * Manage and access information exchange over IP networks
+
+    "How LDAP works"
+        * Clients connect to server over [TCP port 389]
+        * Client and server exchange data
+
+        * Similar to MS Active Directory, user account allows login to environment, access documents
+        * User account is stored in centralised DB (Active Directory), as well as individual attributes
+
+    "Advantages of LDAP"
+        * Unique entries created within any centralised info store, based on any other info store
+        * Multiple independent directories, based on security privileges for e.g
+        * Extensible and scalable
+        * Runs over TCP/IP and SSL, secure
+        * Based on existing tech
+        * Open source, good at integrating to new situations
+
+    "Disadvantages"
+        * Requires both sides to have LDAP-compliant servers
+        * Not user friendly, requires some config
+
+    "LDAP Components"
+        * [Attributes]      Values describing user account, e.g name
+        * [Entries]         Objects in the form of records in directory, all attributes for a given entry stored here
+        * [Directory Info Tree]     Hierarchical structure uses containers to organise and collect objects
+
+    

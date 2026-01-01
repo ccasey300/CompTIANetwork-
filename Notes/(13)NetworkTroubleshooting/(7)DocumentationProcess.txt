@@ -1,0 +1,22 @@
+"Documentation Process:"
+    * Document findings, actions and outcomes
+    * Collectively constitute final stage of process
+    * Performed after verifying solution
+    * Update or create new documentation depending on the problem
+
+    * Proper documentation used in future instances
+    * This saves time for recurring problems
+    * Part of a knowledge base, reduce troubleshooting
+    * However, no guarantees, but most cases it will be successful
+
+    "Documenting Original Problem"
+        * Date and time
+        * Who reported it
+        * Scope of how widespread the problem was (single user w local issue? Lots of users?)
+
+    "Documenting the Details"
+        * Symptoms
+        * Corrective actions
+        * Outcomes of actions, both successful and unsuccessful
+
+        ** Must ensure this information is recorded properly

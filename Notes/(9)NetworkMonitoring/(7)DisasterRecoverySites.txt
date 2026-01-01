@@ -1,0 +1,36 @@
+"Disaster Recovery Sites"
+    * Another location where org can go to operate 
+    in case current location no longer operable
+    * E.g fire, hurricane etc.
+
+    * Importance, in case of failure:
+    Without backup location and backup data, company could cease to exist
+
+    "Types of Disaster Recovery Sites"
+        [Cold Sites]        Building where company can operate
+                            no networking hardware setup yet
+                            Backup of data needs to be transferred
+                            Cheap, but lengthy to setup
+
+        [Warm Sites]        Close to operational, network hardware exists, partially/fully configured
+                            Systems can be powered up, final config, then data restored 
+                            Number of hours to be back online, however more cost
+
+        [Hot Site]          Fully configured alternate location
+                            Can be put online in a matter of minutes
+                            Costly, continually mirrors existing business, all data mirrored
+                            Team of net admins servicing hardware, software, live data migration
+
+    "Factors to Consider when Choosing Disaster Recovery"
+        * Cost: rent, personnel, etc. Hot site is way more, but may be necessary
+            Could be several orders of magnitude between cold and hot
+
+        * Recovery Time Objectives: organisations tolerance to being offline/ unavailable
+                                  Hot sites good for mission critical/ low RTO
+                                  Cold sites better for non critical applications
+                                  
+        * Geographic location: Disasters could affect large areas, probability also affected by location
+                How far away can backup be? cost for employees to travel
+
+
+        * Scalability: Recovery site could be in use for some time/ permanent

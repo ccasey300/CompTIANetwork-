@@ -1,0 +1,20 @@
+"Recovery Point Objective (RPO)"
+    * RPO is one of the concepts within disaster recovery
+    * RPO, in case of disaster, how recent should backup be?
+    * RPO defines how much data over how much time being lost can be tolerated
+    * Defines what technologies are used for backup, its location, etc.
+
+    "Determining Appropriate RPO"
+        * Many factors come into play 
+        * How critical the data is (financial cannot tolerate any loss of data)
+        * How fast data changes (sales data constantly changes)
+        * Impact on business, loss of confidence in org
+        * Costs of backups
+        * Risk tolerance, RPO must align with business goals
+
+    "Implementing RPO in Disaster Recovery"
+        * Backup frequency and RPO, affects cost (resources, storage)
+        * More frequenct backup, lower RPO
+        * Recovery solutions for achieving RPO
+        * Cloud based can be automatic, but costly
+    

@@ -1,0 +1,50 @@
+"Wired Transmission Media"
+    "IEEE 802.3"
+        * Governs cabling, connectors, some protocols at physical and data link layer
+        * Wired Ethernet collection of standards
+        * Physical layer & Data link layer
+        * Data link layer has 2 parts:
+            1.  Logical link control
+            2.  Media Access control
+
+    "Single Mode vs Multimode Fiber"
+        * Single uses 8.3 micrometer core
+        * Multimode is thicker, 60 micrometer core
+
+        * Single mode only carries one beam of light
+        * transmit over long distances
+
+        * Multimode is for higher speed over short distances
+        * Interference degrades signals over long distance
+
+    "Twinax Cable"
+        * Made of copper, high speed data transfers
+        * Twisted pair, encased by insulation and protective jacket
+        * Reduced interference
+        * Cost effective
+
+    "Ethernet Cable"
+        * Standard in wired networking
+        * Shielding, length, speed, location are considerations
+        * Different categories defined by BW, shielding, maximum data rate
+        * Modern cabling should be min Cat5, Cat5e, Cat6
+
+    "Coaxial Cables"
+        * Single conductor down the middle, surrounded by shielding
+        * Outer jacket is grounded, stops interference
+        * RG6, RG11
+        * Common uses for cable TV, telephony, internet
+
+    "Direct Attach Copper (DAC)"
+        * Twinaxial copper cable
+        * Connector on each side that contains logic, plugs directly into high speed device
+        * Allows direct communication between two devices over copper wire
+        * Specific connectors, fixed cable length (short)
+        * V fast
+        * Shielded, stops electromagnetic interference
+
+    "Plenum vs non plenum Cables"
+        * Plenum grade means fire resistant, usually in ceilings 
+        * Non plenum is used in scenarios where fire resistance not needed
+
+        

@@ -1,0 +1,48 @@
+"Client to Site Virtual Private Network:"
+    * Connects a single device to a VPN server
+    * Site to site connects two or more networks
+    * Still provides secure access via internet, encryption and authentication
+    * Typically used when a remote user needs access
+
+    "Encryption and Tunneling"
+        * Tunnels encapsulate and transport packets over internet
+        * Encapsulate data packet inside encrypted packets
+        * Two primary methods/modes of tunneling:
+            1.  [transport mode]        Only encrypts data portion, headers intact
+            2.  [tunnel mode]           Encrypts entire packet, adds new headers
+
+        * Transport mode is faster & more efficient
+        * Tunnel mode more secure, more compatible but slower
+
+    "Clientless VPNs"
+        * BEFORE EXAMINING CLIENTLESS:
+            * Specific software on client devices to initiate connections
+            * Client refers to user & device, as WELL AS software
+            * (Manually invoked connection by client) (user, password, IP  of VPN serveer)
+            
+        * [Clientless] is another option (client referring to software)
+        * Proprietary example, software installed and configured on every device
+        
+        * Clientless VPN uses a browser, tunnel between browser and VPN server
+        * Uses HTTPS
+        * GReater compatibility and less overhead, (bookmark site and provide credentials)
+
+    "Split Tunneling vs Full Tunneling"
+        * Could depend on how VPN is implemented
+        * Options are setting up VPN server on premises, or using cloud esque VPN services
+        * 3rd party VPN provider, pay sub and don't need to manage infrastructure
+
+        * If users need access to network resources, certainly going to need VPN on prem
+        * 3rd party useful if you just want to secure employees internet browsing
+
+        * E.g travelling users connecting to public users, use a 3rd party VPN
+        * If resources are web based, then can be accessed. Otherwise, VPN on prem
+
+        [Split Tunneling]   Specify which applications are tunneled and which are not
+        [Full tunneling]    All traffic goes through VPN after est. connection, from all apps
+
+        * If trying to access local network resources, can't use full tunneling
+        * E.g printer, request goes to VPN server, no longer within network
+
+
+        ** Client to site is implemented on a per user basis

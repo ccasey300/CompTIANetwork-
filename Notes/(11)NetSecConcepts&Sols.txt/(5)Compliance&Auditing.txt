@@ -1,0 +1,62 @@
+"Compliance & Auditing"
+
+    "Importance of Compliance"
+        * Vital that customer data is protected
+        * Therefore companies must adhere to government and industry standards
+        
+        * Being compliant means adhering to industry standards
+        * Results in resilient and available infrastructure
+
+        * Important to develope rules for storing and handling and transport of sensitive data
+
+        * External regulations may demand minimum standards (healthcare, financial, etc.)
+
+    "Preparing for Compliance"
+        * Compliance audits examine IT infrastructure for potential shortcomings
+        * Compare operations and practices with industry and regulatory practices
+
+        * Policies and procedures, roles should be clearly defined
+        
+        * Security implementation, IDS, firewalls etc.
+
+        * Personnel, must be trained on best practices
+        * Ongoing monitoring, automated systems 
+
+    "Ensuring You can Prove You're Compliant"
+        * Having external bodies audit your network
+        * Helps identify issues missed by your teams
+
+        * Documents and reports are tangible evidence of compliance
+
+        * Incident response and reports
+        * These audits lead to ongoing improvement, help prove compliance
+
+    "Network Audits"
+        * PArt of compliance
+        * Shows security stance of network
+        * Purpose is to map and inventory network
+        * All devices and connections clearly visible
+
+        * All hardware and software + users and permissions gathered
+
+        * Also an analysis of backup and recovery capabilities
+
+    "Payment Card Industry Data Security Standard (PCI DSS)"
+        * Guidelines referencing customer payment details
+        
+        * Create a secure environment for the:
+        1.  Processing
+        2.  Storage
+        3.  Transmission
+            of customer payment card information
+
+        * Set of standards, also supplies supporting materials
+        * Support resources, measurements, etc.
+
+        * Orgs must pass stringent tests to be approved
+
+    "GDPR"
+        * Designed to protect rights of people to protect their data
+        * Rights regarding how data will be used/processed
+        * Also about how data will move between entities in EU
+        * Set of regulations to say how data about them be used

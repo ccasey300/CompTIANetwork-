@@ -1,0 +1,291 @@
+50 Questions, here's what I got wrong:
+
+1.  Call center service, agents reporting random quality issues. Which param?
+
+Answer: [maximumum of 150ms delay]
+"VoIP design recommandations are 150ms e-e delay, 1% packet loss, no more than 30ms jitter"
+
+
+2.  SSL VPN for remote users connecting to web based app. What is the minimum certificate requirement?
+
+Answer: [Server side certificate only]
+"Server presents certificate to the client during HS. Server authentication"
+
+
+3.  Network admin wants to identify duplex mismatches. What stat should be monitored
+
+Answer: [CRC Errors]
+"Cyclic Redundancy Check, checksum won't match if packets altered/corrupted"
+
+
+4.  Which device connects two devices on same LAN
+
+Answer: [Switch]
+
+
+5.  Network admin is using SNMP trying to reference a specific element in MIB. What value?
+
+Answer:[1.3.6.1.2.1.14]
+"SNMP uses Object Identifiers (OID). They are pointers to an element within MIB. This one refers to OSPF metrics on a cisco router"
+"172.30.12.255 is an IPv4 address, these are not used by SNMP"
+"3FFE:0:0:1:200:F8FF:FE75:50DF is an IPv6 address, again not used"
+"00-14-12-23-48-00  is a MAC address. 12 digit hex val"
+
+6.  Most cost effective standard that supports 10Gbps transfers across 300m?
+
+Answer: [10GBASE-SR]
+"10GBASE-SR supports 10Gbps across maximum of 400m"
+
+
+7.  Company deploys a server on its perimeter... must be secure traffic...used for transferring files
+    Must authenticate users, no certificates required on server or host
+
+Answer: [SFTP, Secure File Transfer Protocol]
+
+
+8.  A client has an IP 192.168.1.2/16. Which address will be used for subnet broadcasts
+
+Answer: [192.168.255.255]
+"16 bits for host addressing, therefore range is 192.168.0.0 -> 192.168.255.255"
+"Subnet broadcast is the max val, 192.168.1.1 would be default gateway"
+
+
+9.  Office has subnet of 192.168.1.64/26. Choose three valid user IPs
+
+
+Answer: [98, 111, 65]
+"When calculating subnets, find host addressing first (64), -2 for broadcast and def gateway (62)"
+"IP range is 192.168.1.65 -> 192.168.1.126. (127 for subnet broadcast)"
+"Add 62 to default gateway (naturally accounts for inclus)"
+
+
+10. Company wants a high BW link between buildings 4km apart. What cable should be used?
+
+Answer: [Single mode fibre optic]
+"Single mode supports up to 15km. Multlimode supports up to 500m"
+"Cat5e and Cat7 are high BW but only support 100m"
+
+
+11. Company setting up a remote office several hundred miles away. How to create WAN?
+
+Answer: [Satellite]
+"Celllular unlikely to be available, also reduced BW"
+"Copper and fibre optic unrealistic, cable moden/ DSL unlikely to be available in rural area"
+
+
+12. Which protocol is open, vendor neutral standard protocol for accessing and maintaining DIRECTORY services?
+
+Answer: [Lightweight Directory Access Protocol (LDAP)]
+"LDAP is open, vendor neutral, for accessing and maintaining directory services"
+"IMAP (Internet Message Application Protocol) and SMTP (Simple Mail Transfer Protocol) are related to email"
+"SNMP (Simple Network Management Protocol) refers to device/ network monitoring, not directory access"
+
+
+13. Limitation of vSwitch technology?
+
+Answer: [Network traffic cannot flow between two vSwitches on the same host]
+
+
+14. Which is used with multimode fibre?
+
+Answer: [SFP, Simple Form factor Pluggable]
+"RJ45 = ETH, F-type = coax cables, 110 blocks = telephone lines"
+
+
+15. Wireless connectivity lost when moving between APs?
+
+Answer: [Architect overlapping coverage areas]
+
+16. "What is the topology of a network that uses MULTILAYER SWITCH"
+
+Answer: [STAR topology]
+"Switch facilitates direct connections between devices without traffic passing throuugh other devices"
+"Multilayer switch operates at both l2 & l3, (routing capable), "
+"BUS means one single communication line shared, no ports, therefore not switching"
+"Ad Hoc means direct connections between devices with no net hardware in between"
+"Mesh topology connects each device to all others, hence no switch involved"
+
+
+17. Following updates to A records, client cannot connect to website.
+
+Answer: [run ipconfig/ flushdns]
+"This command, Windows, flushes local cache of mappings. "
+"Traceroute is not used to troubleshoot DNS. Verifies and troubleshoots connectivity between endpoints"
+"Packet analyser is used to analyse the contents of packets, not applicable"
+"Netstat is used to show active and listening connections ON A HOST. Useful for local issues, not DNS"
+
+
+18. A company wants to maximise performance for its wireless network. What technology should be used?
+
+Answer: [802.11ax]
+"802.11ax is WiFi 6, 3Gbps per stream."
+"802.1q is port tagging for VLAN identification"
+"802.1x is for centralised authetication for wireless networks. Security based not performance based"
+"802.3an = 10GBASE-T, twisted pair cabling"
+
+
+19. Team wants to create a new alias for a deployed server.
+
+Answer: [Conenct to DNS server, configure a CNAME record]
+"DNS is name/alias <-> IP. CNAME associates multiple names with an IP (existing A record)"
+
+
+20. SDN, what statement correctly describes it?
+
+Answer: [SDN decouples the control plane from the data plane]
+
+
+21. two tier data network, servers are connected to which type of switch?
+
+Answer: [Leaf switches]
+"Two tier = spine and leaf. Spine switches are mesh connected to leaf switches & servers, devices connect to leaf "
+
+
+22. nslookup command fails, shows non existent domain in arpa
+
+Answer: [reverse lookup zone]
+"Indicates missing PTR record. PTR translates IPs into Domains
+Error suggested PTR, associate this with reverse lookup (IP->Domain)"
+
+
+23. Admin wants to examine packet headers and contents in ASCII or hex.
+
+Answer: [tcpdump]
+"tcpdump provides ability to view contents and headers in ASCII or hex. CLI tool, protocol analyser"
+"Associate tcpdump with wireshark"
+
+
+24. Problem in network determined to be CROSSTALK. What should be done?
+
+Answer: [Replace Cat5 with Cat6]
+"STP vs. UTP, shielding reduces EMI, not crosstalk."
+"Cat6 more stringent crosstalk limits than cat5. (Twists reduce crosstalk in copper wires)"
+"Cross talk is when a signal on one twisted pair creates transmission errors on another through inductive or capacitive coupling"
+
+
+25. Net admin is tasked with deployiung a wireless LAN controller. What protocol provides integrity and encryption
+
+Answer: [AES-based CCMP]
+"Recommended protocol for wireless transmissions (WPA2). Wireless LAN controllers manage and configure WAPs"
+"TKIP is legacy and vulnerable"
+"IPSec is used for VPN traffic"
+"TLS establishes encrypted connection (bt client and srvr) over public network using certificates"
+
+
+26. Protocol that provides time synchronisation over the public internet?
+
+Answer: [Network Time Protocol]
+
+
+27. Best option for detecting physical breaches?
+
+Answer: [Cameras]
+
+
+28. Choose appropriate subnet. Class A, at least 15 usable hosts, Private IP addr
+
+Answer:
+"Class A = first octet < 126"
+"15 usable hosts, therefore we need 5 bits of host addressing (32 - 2) ((4 bits only grants 14 usable))"
+"Private IP addr ranges:
+A           10.0.0.0    -> 10.255.255.255
+B           172.16.0.0  -> 172.31.255.255 
+C           92.168.0.0  -> 192.168.255.255"
+
+
+29. What type of device is required to provide centralised authentication and authorisation for WLAN?
+
+Answer: [RADIUS server]
+
+
+30. Match network protocols to their OSI layer
+
+Answer:
+"
+DHCP        Application
+SMTP        Application
+ICMP        Network
+TCP         Transport
+DNS         Application
+FTP         Application
+"
+
+31.
+
+Answer:
+
+32.
+
+Answer:
+
+33.
+
+Answer:
+
+34.
+
+Answer:
+
+35.
+
+Answer:
+
+36.
+
+Answer:
+
+37.
+
+Answer:
+
+38.
+
+Answer:
+
+39.
+
+Answer:
+
+40.
+
+Answer:
+
+41.
+
+Answer:
+
+42.
+
+Answer:
+
+43.
+
+Answer:
+
+44.
+
+Answer:
+
+45.
+
+Answer:
+
+46.
+
+Answer:
+
+47.
+
+Answer:
+
+48.
+
+Answer:
+
+49.
+
+Answer:
+
+50.
+
+Answer:

@@ -1,0 +1,22 @@
+"Wireless Network Types:"
+    * [Access Points]       Connect clients together and to a network
+    * [Clients]             Conenct to APs or to eachother
+
+    * [Wireless LAN]        Set up using APs. Clients connect to APs, LAN connects to switches etc.
+    * [Personal AN]         Bluetooth, shorter range, e.g connecting to car
+    * [Metropolitan AN]     Covers large areas, cities, can be wireless or wired, common in campuses
+    * [Wired AN]            The internet, large networks spanning global, combination of wireless/wired
+
+    * [Ad Hoc Mode]         Peer to peer mode, no access points. Multiple clients. Clients connect to eachother
+
+    * [Point-to-point mode] Campuses, connection between 2 points. E.g dish antennas pointed at eachoether. Short and long range connections
+
+    "Infrastructure Mode"
+        * Most common form of WiFI
+        * Requires an access point for client connections
+        * All clients connect to access point for access
+
+    "Other Modes"
+        * [WiFi Direct]     Wireless-wireless devices, usually for e.g streaming video to TV. Similar to Ad Hoc
+        * [Wifi Hotspots]  Creates a wifi signal for other devices to connect, through said device
+ 

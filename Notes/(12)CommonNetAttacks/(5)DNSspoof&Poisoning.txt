@@ -1,0 +1,50 @@
+"DNS Spoofing"
+    * Similar to ARP spoofing, intentional alteration of DNS mappings
+    * Redirect to malicious website, gain access to sensitive information
+
+    * Often used in public WiFi environments
+
+    * Also commonly used with ARP spoofing
+        => redirect users to malicious DNS server first
+    
+"DNS Poisoning:"
+    * Key aspect is to alter DNS mappings
+    * DNS is IP addr <-> names (domains)
+
+    * One approach is for attacker to inject fake entry
+    * Legitimate name redirects to malicious website
+
+    * Different from ARP, client and server rather than just an ARP cache
+    * Hence either could be a target for adversary
+
+
+"Common Attacks:"
+    * Denial of Service (DoS), correct address is never reached (no internet access)
+    * Man in the Middle, no malicious site but attacker gathers info as its transmitted
+
+"DNS Spoofing Targets"
+    * Both a server and a client
+    * Target could be DNS records on the server (however high security)
+    * Another target is the client cache (less secure)
+
+    * Local DNS cache doesn't allow direct manipulation, does offer flush/clearing of cache!
+    * Existing entries will be used before server, much faster
+    * Hence client could be protected from rogue entries on a server
+
+    * Clients have HOSTS files, static file containing IP<->Host mappings
+    * Function is in case DNS server goes down
+    * HOSTS file is consulted first because faster than DNS server
+
+    * Hence could target hosts file, no need to attack server
+
+"Protecting against DNS Spoofing"
+    * DNS Security Extensions, adds cryptographic security
+    * Signatures added to entries requested by resolvers before
+        they verify DNS lookups as authentic
+    * Also verifies any updates to DNS records, verifies source of information
+    ** DNS Sec is only implemented on the servers! Need to use HTTPS/TLS/SSL 
+
+    * However, these don't protect against spreading of malicious HOSTS file
+    
+    * IF attack comes from outside network, firewall and other best practices should be observed and help
+    * Network monitoring, user training, etc. will help

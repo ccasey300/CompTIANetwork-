@@ -1,0 +1,54 @@
+"Logical Security Concepts:"
+    * Confidentiality, Integrity, Availability
+
+    "Data Encryption"
+        * Converts plaintext to ciphertext using a mathematical formula
+        * Decryption must be ran through same formula using key/key pair
+        [Cipher]    Formula, more complex more secure
+        [Key]       Longer the key, stronger the encryption
+
+        * Both data at rest and data in flight can be encrypted
+        ** Encryption can also guarantee ID of sender (authentication)
+        ** Also guarantee a user is the one who sent data (non repudiation)
+
+        "Encryption Types and Techniques"
+            * [Symmetric]       Same key for e and d
+            * [Asymmetric]      Two keys mathematically related, one for d and one for e
+
+            * Symmetric is faster, however how can you safely share the key??
+            * Asymmetric doesn't have this problem, one key public one key private
+            * Asymmetric is very slow
+
+            Symmetric Examples:
+            * Anyone can encrypt message with public key, only I can decrypt using private key
+            * I encrypt message with private key, anyone can decrypt
+
+            ** [non repudiation]    If anyone can decrypt message, means that private key was used and hence user sent it
+            
+            ** Solution to speed problem:
+            - Use symmetric encryption to encrypt data
+            - Use asymmetric encryption to encrypt symmetric key for transport to receiver
+
+            * [HTTPS]   SSL uses certificates & asymmetric enc to verify websites & businesses
+                        Symmetric encryption to guarantee private connection between user and business
+                        End to end encryption
+
+        "Identity Access Mangement (IAM)"
+            * Control access to network and its resources
+            * [Access control]  Verify user is who they say the are, controlling access to network
+            * [Permissions management]  Giving users access to network resources
+
+            * Authentication - verifying user's identity
+            * MFA: authenticate user further (fingerprint, voice, IP, phone, etc.)
+            ** Authorisation - the resources a user can access (read, write, etc.)
+
+        "Geofencing"
+            * Using a mobile app, business can target advertising based on location
+            * GPS, WiFi, RFID can be used to locate devices containing app! Send targeting advertisements
+
+            * [Active]  Users must install app and enable location services
+            * [Passive] Always on, uses WiFi or cell data to push notifications using e.g SMS
+
+            * Aside from advertisiing, users can create geofence for e.g smart homes
+            * RFID card companies can track use, restrict access to certain areas
+            * GPS used to ensure individuals stay in approved area

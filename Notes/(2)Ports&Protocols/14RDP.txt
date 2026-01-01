@@ -1,0 +1,24 @@
+"Remote Desktop Protocol:"
+    * Microsoft proprietary protocol
+    * Allows remote access to computer desktop over a network or the internet
+    * Not just accessing a file, RDP lets you control the whole desktop
+
+    "Remote Management"
+        * Invaluable to network admins, remote management
+        * Telecommuters, working from home
+
+    "RDP Features"
+        * Encryption
+        * Supports smart card authentication, MFA
+        * Bandwidth reduction, helps performance in bad WiFi cases
+        * Resource sharing, can distribute loads between remote and local systems
+        * Supports multiple displays
+ 
+    "RDP Applications"
+        1.  Remote Desktop Connection ^^^
+            - Client utility used to establish connection with remote, outgoing request to connect
+
+        
+        2.  Remote assistance, quick assist
+            - Troubleshooting, need help, user generates invitation to be sent to helpdesk
+            - Desktop is visible, able to be controlled by helpdesk

@@ -1,0 +1,36 @@
+"Automatic Private IP Addressing (APIPA)"
+    * Used when DHCP is not present, as prev mentioned
+    * Automatic self assignment of IPs
+    * Simplified LAN configuration, however these devices cannot communicate with DHCP governed ones
+    * (DHCP goes down, devices that need IPs get APIPA, these can't comm with prev DHCP IPs)
+
+    ** WONT BE ABLE TO REACH ROUTER! Useful for diagnostics
+
+    * IPv4 = [169.254.x.x/16]
+    * IPv6 = [fe80::/64]
+
+    "How APIPA Works"
+        * DHCP used by default, if it cannot find DHCP server, uses APIPA
+        * Device assigns itself IP using APIPA
+        * Clients locate eachother using ARP (Address Res Protocol)
+        * ARP is layer 2 protocol, resolves IPs into MAC addresses
+
+        * Local clients connected with layer 2 switches can communicate with APIPAs
+
+        * IPv4 range: [169.254.0.0] -> [169.254.255.255]
+
+    "Extend Unique Identifier (EUI-64)"
+        * Highly unlikely that two hosts choose the same IPv4 address using APIPA (65,000 possibilities)
+        * However, host can assign 64-bit IPv6 address, way larger than 65,000 so practically impossible to choose the same intialisation
+        * This is generated using 48-bit MAC address burned onto motherboard!
+        
+        * Hence no duplicates, no need for manual configuration or DHCP!
+
+        * TLDR, IPv6 automatically assigns unique addresses to devices by incorporating their MAC. Therefore DHCP and APIPA are not necessary
+
+    "EUI-64 Addressing"
+        * MAC address is 48 bits: 
+        - 24 bits Organisationally Unique Identifier (OUI)
+        - 24 bits Network Interface Card (NIC)
+
+        * EUI 64 bits, based on MAC (hence unique)

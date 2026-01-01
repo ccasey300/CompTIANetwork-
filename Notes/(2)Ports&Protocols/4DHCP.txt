@@ -1,0 +1,41 @@
+"Dynamic Host Configuration Protocol (DHCP):"
+    * Efficient communication between network endpoints
+    * Automatically assigns IP address, subnet mask, default gateway and DNS server address
+    * Without it, would have to manually configure each device
+    * Therefore simplifies network IP address management
+
+    "Advantages of DCHP"
+        * Accurately assign IP addresses to every client
+        * A pool of possible addreses are chosen from, must be correctly configured
+        * Fewer IP conflicts
+        * No limits on number of clients, possible to configure this
+        * Effective change management, only have to change (e.g DHCP server) once, clients get it automatically
+
+    "Disadvantages"
+        * Not very secure, unauthorised servers can pop up
+        * Could result in malicious redirection
+        * Unauthorised clients
+
+        * IP address depletion, incorrect pool configuration results in running out of addresses
+
+    "DHCP Components"
+        * [DHCP server]         Delivers address configurations. Other servers can do this (home router)
+        * [DHCP Client]         Any device that receives address configuration from server (PCs, printers, phones)
+        * [IP Address pool]     Range of addresses that the server will issue, can have multiple pools for different sets of clients
+        * [Subnet]              Defines network boundaries for any given client, must be determined, applies to all devices
+        * [Lease]               Validity period for configuration received, can be configured based on how often things change within environment.
+                                Often automatically renewed upon login, potentially maintaining same address indefinitely
+        * [DHCP Relay]          Optional, only needed if there is no DHCP server on the network. Used on first boot, forwards a machines request for an IP address to DHCP server
+
+        ** If a DHCP server is on another network to the device, it will never hear your request. Hence, DHCP relay
+
+    "Allocating IP addresses with DHCP"
+        1.  DHCP discover packet, probes network to find DHCP servers. Client does not yet have IP address, every system hears this broadcast
+        2.  DHCP server responds to client with DHCP offer. EVERY DHCP server will respond with broadcast (no IP)
+            Other devices ignore these 
+        3.  DHCP request, client requests one of the offers it received
+        4.  DHCP ACK, server indicates that it offered an address and the client accepted
+
+        * Once the client has its address, all of the broadcasts can stop. Only starts again if the lease expires
+
+        

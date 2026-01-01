@@ -1,0 +1,40 @@
+"Wi-Fi Channels:"
+    [SSID]      Service Set Identifier
+    [ESSID]     Extended Service Set Identifier
+
+    * Radio transmission, regulations on frequency and power
+    * Wireless device attempts to tune to correct channel
+    * Uses relatively high frequency => throughput good, range bad
+    * 2.4GHz = 2,400MHz water in atmosphere actually interacts! (same freq as microwave)
+    * Frequency variance, range of frequencies centered around 2.4GHz, channels
+
+    * 14 different channels, they somewhat overlap
+    * In reality, only about 3 channels to choose from 
+
+    "Channel Width"
+        * [2.4 GHz]     70MHz wide channel
+                        Within this there are 3 20MHz channels that can be used
+
+        * [5 GHz]       500MHz wide channel
+                        Within this there are 6 80MHz channels
+
+        * [6 GHz]       1,200MHz wide channel
+                        Within this there are 7 160MHz channels
+
+    "Channel Availability"
+        * 802.11 defines 14 channels that overlap
+        * Several access points being set up, need to choose carefully, avoid overlap
+        * Good choices are channels 1 [2412MHz], 6 [2437MHz] & 11 [2462MHz]
+        * No overlap, therefore no interference
+        * Depending on the country, not all channels are permitted, depends on use of these by other applications
+
+    "5GHz Channels"
+        * Varies by country, see 5GHzChannels.png
+        * [DFS]     Dynamic Frequency Selection
+                    Avoids interference with radar by changing channels
+                    Radar has high priority
+
+    "6GHz Channels"
+        * Support from 1-233 channels
+        * 7 160 MHz channels, separation
+        * No overlap, no DFS

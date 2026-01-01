@@ -1,0 +1,26 @@
+"Recovery Time Objective (RTO)"
+    * Maximum amount of time that org can tolerate between loss of service/ function and back up working
+    * Amount of time before company suffers significant negative impacts
+    * Includes time spent unavailable, time to identify problem, time to bring online
+    * RTO is essential to planning for the tasks to be performed to ensure continuity
+    * Correct RTO estimate allows disaster recovery planners to choose best strategy required to restore operations
+    * Helps determine resource required to achieve restoration goals
+
+    ** Healthcare cannot tolerate much RTO, manufacturing can tolerate more (inventory)
+
+    "Factors affecting RTO"
+        * Determining affect being offline will have on business
+            -> Business impact analysis
+
+        * System dependencies, not only IT (machinery can take time)
+        
+        * Resource availability
+
+    "Calculating RTO for ORganisations"
+        * Identify critical systems, critical path to enabling business operations created
+        * Define acceptable downtime
+        * Determine order in which services should be restored
+
+        * Estimate RTO, then test the actual time to restore
+
+    
