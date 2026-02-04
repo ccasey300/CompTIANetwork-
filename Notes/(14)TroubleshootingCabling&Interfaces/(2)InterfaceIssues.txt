@@ -1,0 +1,49 @@
+"Interface Issues:"
+    * Interfaces have counters, device reports values that indicate e.g performance
+
+    * Understand performance of device
+    * Potentially upgrade or replace
+
+    * Various command line tools (netstat, netsh) that provide statistics regarding protocol information
+
+    * FOr adapter info, built in performance monitor, provides much more detailed information
+    * Also 3rd party monitoring/ capturing software
+
+    "Interface Issues"
+        * Is the device correctly handling packets?
+        * In the case of routers/switcehs, ay need to verify [port status] 
+        
+        [Port status]
+            - Can be administratively down or suspended
+            - Administratively down, intentionally deactivated by admin
+            - Typically not indicative of a problem
+
+    "Interface Counters"
+        * Number of dropped packets, good indication
+            * Happens if resources available to adapter were too low
+            * Misconfigured settings, adapter issues
+
+        * Discarded packets, largely interchangeable with dropped
+            - Dropped refers to a packet that wasn;t routed bc interface was too busy
+            - Discarded packets are outside of capture configuration params
+
+        * Capturing application, some counters to help us determine its state:
+            - Interface statistics, include IP, MAC, protocols installed, total bytes sent and received
+            - Speed, likely auto, negotiate with other devices
+            - Duplex, likely auto, negotiate with other devices
+
+            - Cyclic Redundancy Check (CRC), more advanced, checks for malformed packets (using checksums)
+            - If interface cannot assemble packets correctly, large number of CRC errors
+
+            - Runts/Giants, packets too small or large compared to default size
+                => Packets are not being assembled properly
+
+            - Overrun, dropped packets
+                => Count of how often the interface couldn't receive traffic in hardware buffer
+                => Because input rate was is higher than what interface could handle
+
+
+
+        
+    ** Physical issues are rare, even if it is hardware issue it's not expensive to solve
+    

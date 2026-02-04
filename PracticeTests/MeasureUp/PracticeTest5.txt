@@ -1,0 +1,148 @@
+"Practice Test 5:"
+1.  Troubleshooting methodology, establish theory then what?
+    -> Establish an action plan
+
+2.  Email server sends the following (plaintext) response to EHLO
+    How to enhance system's security
+    -> Enable transport encryption port 587 (enable TLS. TLSSTART msg)
+
+3.  WPA-2 Personal, what is required from client?
+    -> Pre shared key
+
+4.  Cannot ping a file server, other users can access it. What to check>
+    -> Local firewall rules
+
+5.  Most cost-effective standard supporting 10Gbps, 300 m?
+    -> 10GBASE-SR
+    [
+        10GBASE-T = twisted copper pair, 100m
+        10GBASE-LR = optic, 10km
+        10BASE-T = twisted copper, 10Mbps, 100m
+    ]
+
+6.  What mechanism monitors and manages VMs?
+    -> Hypervisor
+
+7.  Ensure nodes can send traps when perf thresh are breached. What solution?
+    -> SNMP management system and configure agents on nodes
+
+8.  Company needs a site to site VPN
+    -> IPSec VPN. 
+    [
+        Creates a full WAN link between sites, ability to access resoures
+        Access limited by permissions
+        
+        NOT SSL/TLS. These are for remote client connections, port 443
+        Only allows access to websites, web applications, rather than full site to site conenction
+    ]
+
+9.  A company wants to deploy new WLAN without new wiring. 6GHz band, MU-MIMO, at least 2100Mbps = PoE
+    -> Switch supporting 802.3at
+    -> AP supporting 802.11ac Wave 2 
+
+    [
+        802.3at = PoE
+        802.11ac Wave 2 = 5GHz + MU-MIMO
+        802.11ac Wave 1 = SU-MIMO
+
+        802.1x is an authentication protocol for wired and wireless
+    ]
+
+10. Primary use for Intermediate Distribution Frame (IDF)?
+    -> Facilitate connectivity for end-users 
+
+11. What is used to view packet headers and contents in ASCII or hex?
+    -> tcpdump
+
+12. SFTP is secure FTP
+
+13. Appropriate switch port protections:
+    * [Root Guard]  Enforces placement of root bridges in the network, consistent network env
+    * [BPDU Guard]  Helps ensure predictable network TOPO by denying ports that should not participate in STP from receiving TCNs
+    * [Flood Guard] Monitors traffic and packet types, stops Dos and DDoS
+
+    [
+        Bridge Protocol Data Unit, used to initiate STP network reconfig, used to prevent introducing rogue switches
+        Flood guard monitors traffic to identify floods, hopefully mitigating DoS
+        DHCP snooping identifies rogue DHCP servers
+        Switch port mode used to prevent rogue trunks and configure trunking bt switches
+    ]
+
+14. How to increase availability on router groups?
+    -> FHRP, First Hop Redundancy Protocol 
+    [
+        Allows a cluster of routers to share a single virtual IP.
+    ]
+
+15. NAS, 3 gigabit switches, how to avoid bottlenecks?
+    -> Trunks with port aggregation
+    [
+        Trunks are special links that carry traffic from multiple VLANs across switches
+        Port agg allows combining of multiple ports to improve the aggregated file transfer speeds
+    ]
+
+16. Existing wiring is Cat 5, how to prevent crosstalk?
+    -> Cat 6
+    [
+        Cat 6 better at reducing crosstalk!
+    ]
+
+17. Match network to description
+    [SAN]   High speed data network giving LAN servers access to block level storage
+    [CAN]   Connected LANs over a small geographic area
+    [PAN]   Interconnection of local devices, often bluetooth
+    [WAN]   Collection of connected LANs, large geographic area
+
+18. nslookup fails showing 'cannot find IP.ADD.RESS in addr.arpa'
+    => Reverse lookup zone
+    [
+        Error suggests missing PTR record (knows IP, can't find domain)#
+        Hence, need a reverse lookup zone to resolve known IP to domain
+    ]
+
+19. Computers on a certain subnet cannot resolve host names in other subnets, able to access via IP
+    -> Port 52 blocked on that interface
+    [
+        DNS issue, however other subnets not facing same problem 
+        Hence can't be the DNS server failing
+        Must be localised to subnet, hence port 53 must be blocked
+        PORT 53 = DNS!
+    ]
+
+20. JITTER = variation in packet delays
+    LATENCY = time to travel src to dst
+
+21. Managing industrial machinery, what tech must be deployed?
+    -> SCADA
+    [
+        Supervisory Control and Data Acquisition
+        Type of Industrial Control System (ICS)
+    ]
+
+22. SAN vs. NAS
+    [SAN]   Emulates directly attached storage for servers accessing storage
+            Structured as a dedicated network consisting of multiple storage devices
+            Preferred solution for high speeds
+
+    [NAS]   Maintains its own file system, data cess through remote file system I/O
+
+23. BGP = port 179, external routing protocol, uses concept of AS, iBGP vs eBGP.
+    BGP is a path vector protocol
+
+    [
+        OSPF tries to map the whole network, routers share information
+    ]
+
+24. Following disaster, prioritising system restores, What first?
+    -> Verify RTO (Recovery Time Objective)
+    [
+        RTO defines time allowed for a system to be restored. Low RTO = mission critical
+        RPO defines a point in the past which we're working towards
+    ]
+
+25. Junior ivestigating issues with file server. No changes to network
+    -> Use OSI model to establish theory of probably cause
+
+26. LDAP = TCP port 636
+
+27. RJ45 = ETH, SFP = Multimode fiber (Small form factor pluggable)

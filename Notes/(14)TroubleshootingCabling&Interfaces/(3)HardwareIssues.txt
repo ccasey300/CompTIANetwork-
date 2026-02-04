@@ -1,0 +1,50 @@
+"Hardware Issues:"
+
+    "Common Power over Ethernet (PoE) Problems"
+        * PoE provides power and data to device
+        * E.g security cameras, VoIP, WAPs, sensors, IoT devices
+
+        * Biggest advantage of PoE, place device where power outlets are not
+        * Requires correct configurations and components to work correctly
+
+        * MUST BE CAT 5e cable!
+
+        * Issues may be due to wrong port used, (switch only provides PoE over certain port)
+
+    "Other PoE Problems"
+        * No PoE over only one of the ports
+        * No PoE on all ports/ groups of ports
+        (device is supposed to have PoE on all ports)
+
+        * TO solve, could connect to management console
+        issue commands like show run, show interface status (determine if port was shut down)
+        show power inline (for this interface ID), check if power inline never option is not configured on this port
+
+        * To solve for group of ports:
+            * shos env all, show interface status & show power inline (for every instance ID)
+            * Show power inline & detail can help determine whether power drawn from all devices is larger than hardware can provide
+
+    
+        * If the issues are not related to configuration:
+        - Check properties and statuses of devices themselves (wattage required, total wattage of all devices vs switch)
+        - In terms of physically connecting devices, often stated on packaging/ documentation
+
+        * Verify distance doesn't exceed 100m (same as data over Eth)
+
+    "Troubleshooting Transceivers"
+        * Interfaces of the network adapters
+        * Not the physical port where cable is plugged in, transceiver is the configurable aspect
+        
+        * Issue could be a compatibility problem
+        * Dirty conencters, solve with compressed air
+        * Insufficient or too much power
+        * Physical damage
+        * Interference (EMI), nearby power sources
+
+
+    "Symptoms of Transceiver issues"
+        * No transmission
+        * No reception
+        * Overheating (too much power)
+        * Bad wavelength set
+        * Firmware upgrade, incompatibility

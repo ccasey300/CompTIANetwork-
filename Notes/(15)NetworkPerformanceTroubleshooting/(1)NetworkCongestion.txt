@@ -1,0 +1,38 @@
+"Network Congestion Issues:"
+    * Presence of more communications traffic than the network can handle
+    * Excessive requests made at the same time
+    * Network doesn't have required BW
+
+    * Typically temporary, rate of influx will decrease
+    * Performance issues (jitter, packet loss, high latency)
+    * Decreased overall throughput
+
+    * If it happens often, without a pattern, bigger issue
+    
+
+    "Common Causes of Net Congestion"
+        * Not enough bandwidth for number of hosts/ their apps/ services they use
+        * Older hardware, modern devices is a bad mix
+        * Too many hosts for a network to handle
+
+        * Heavy bandwidth consumption by a select number of systems
+        * More focused traffic can cause collisions (also port cabling)
+
+        * Collisions force devices to wait and retry, degrades performance
+
+        * Broadcast storms
+        (Failing hardware, switching loops, lots of clients making many requests)
+        * Too many systems sending too many broadcast/multicast packets
+        => Retransmitted packets
+
+        * Border Gateway Protocol (BGP)
+        -> Distance vector protocol, attempts to operate over shorted physical path
+        -> Doesn't consider if there is congestion on this path!
+
+        * Poor configuration management
+
+    "Dealing with Net Congestion"
+        * Monitor traffic regularly, know what's happening when and where
+        * Assess devices, their usage, how their standing up to growth
+        * Use protocols like QoS to prioritise network traffic (video conferencing)
+        * Increase available BW, upgraded infrastructure

@@ -1,0 +1,58 @@
+"Address Pool Considerations:"
+    * [Address Pools]   Blocks of IPs to be assigned (private)
+    * [Exhaustion]      Running out of IPs to be assigned in LAN env
+
+    * Happens to a LAN env where DHCP addr pools were
+    not configured with enough IPS for all connecting clients
+
+    * Public address space (internet)
+
+    * IPv4 and IPv6 both have limited number of possible addresses
+    (at their core, relies on binary addresses)
+
+    * IPv4 uses 32 bits for addressing, approx. 4 billion
+    * IPv6 (1990s) uses 128 bits for address space, astonishingly large number
+
+"Understanding Internet Address Pools"
+    * IPv6 will never be exhausted
+    
+    * IPv6 uses hexadecimal chars, 8 groups of 4, separated with ;
+    * This makes them cumbersome vs. IPv4
+    * IPv4 predominant due to simplicity
+
+    * We don't get to determine our public IP
+        -> IPv4 address space managed by Internet Assigned Numbers Authority (IANA)
+        -> They determine the addresses assigned to ISPs
+
+    * Recall, IPv4 address space not sufficient, => Private address space
+    * Private IPs used on internal networks
+    * Allows organisations to use them however they like without conflict
+    * Routers are configured, private IPs never see the internet
+
+    * Hence, outward facing interface on router is only public IP needed!
+    * Inward facing interface (Default Gateway) also private IP
+
+"IP Address Pool Exhaustion on LAN"
+    * When a range of addresses (pool) on DHCP servers runs out
+    * Occurs when there are more DHCP requests than available in pool
+    
+    * Unanticipated growth, similar to depletion of IPv4 on internet
+    * BYOD contributes to this, more devices connecting
+    (Saves money for org, however contributes to pool exhaustion)
+
+    "Dealing with IP address Pool Exhaustion (LAN)"
+        * These devices are using private IPs
+        * Hence, increase number of addresses in pools
+        * Or create new pools
+
+        * Number of private IPs isn't unlimited
+        * 3 Private IP classes:
+            -> Class C 192.168 (254 usable addresses)
+            -> Class B 172.16.0.0 -> 172.31.255.255 (65,000 usable IPs)
+            -> Class A: 10.0.0.0 -> 10.255.255.255 (2 million usable IPs)
+
+        * If we create a new network, we also need a new router
+        * May need to reconfigure DHCP scope to a different class
+
+        * OR we could reduce number of connected devices
+        * OR upgrade to IPv6, big change to infrastructure though!

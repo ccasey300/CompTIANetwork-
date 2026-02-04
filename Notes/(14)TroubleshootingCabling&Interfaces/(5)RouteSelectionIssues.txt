@@ -1,0 +1,63 @@
+"Route Selection Problems:"
+    * Begin with static routes and default routes
+    * [Static route issues]
+        - Entries no longer valid
+        - Entries with errors in values
+
+    * Regularly review static routes. Are they needed, do they ahve errors?
+
+    * Not as simple as 'router not working as expected, must be error'
+    -> Default route, if a router cannot find route to dest. uses default route
+    -> Errors not caught, router wouldn't see error but likely not performing optimally
+
+"DEfault Route"
+    * Route chosen when no other route is available for an IP address
+    
+    * Device checks if IP address is on local subnet
+    * If not local, routing table is accessed
+    * If remote address is listed, packet is forwarded to next hop
+    (Router forwards to another router until delivered)
+    
+    * Usually next hop router is specified by IP
+    ** However, next hop in default route is not specified by IP!
+    * Uses 0.0.0.0/0
+    * (forwarding packet to next in line router)
+
+    * We want to have a default route so that packets without matching entries aren't dropped/lost
+    * If no route can be found (error/defunct route), default route used
+    * Packets continue to be routed, could always be default route
+
+"Commands for troubleshooting Routes"
+    * Ping, tests for connectivity (ping interfaces of routers in local network, branch out)
+    * Traceroute, path a packet takes re which routers it passes
+    * Show IP route, shows current routing tables on that router
+    * Show ip interface brief, displays summary of current status of routers interfaces
+
+    * Show CDP neighbors detail, uses Cisco discovery protoocl to display detailed info about neighboring devices to that router
+
+"Routing Tables"
+    * Core component for route selection:
+        - Routing protocols (allow exchange of routing tables auto between routers)
+        - Routing Tables. Accespt info from protocols and reponds to requests about routing information
+        - Forwarding process, actually requests info from routing table to make a packet forwarding decision
+
+"Key Considerations for Routing Tables"
+    * Considers 3 main factors for decision making:
+    1.  Administrative distance (trustworthiness of source of route)
+        Preference given to routes with lower admin dist
+        Any routes statically entered have lower admin dist
+
+    2.  Metrics, determines best path to destination
+        Multiple paths, one chosen based on routing prtocols used
+        (distance vector protocols based on number of hops)
+        (link state protocols consider traffic and state of link)
+
+    3.  Prefix length of subnet mask in use
+        (Longer prefixes preferred over shorter ones)
+        (Shorter prefix describes a larger section of the dest network (more hosts)) 
+        (Longer prefix leaves fewer host addresses, more specific)
+
+
+** Routing process is automatic, but based on information in routing table
+* Staying up to date with state of tables, ensure info is current and accurate
+* Hence routers make best decisions

@@ -1,0 +1,34 @@
+"Common Hardware Tools:"
+    1.  Cable tester
+    * Determine whether pins are connecting to corresponding pins
+    * Plug one side into tester, small loopback on the other
+    * Tests if cable is performing as expected:
+        - Continuity test, checks for breaks in cable
+        - Identify missed pins, all wires must engage with locking mechanism in connector
+        - Patch cable problems, short cables connecting PCs to wall jacks
+                These are tested by plugging both ends into cable tester
+
+    2.  Multimeter
+    * Verify AC voltage (and other vals)
+    * Verify DC voltage (within device)#
+    * Determine if wiring is correct (ohms setting)
+
+    3.  Toner probe
+    * Simple device that checks continuinity in a cable
+    * Cheks serial cables, ethernet, etc.
+
+    * Part of device connected to one end of cable, sends signal through
+    * Other part of device is inductive probe, touch this against wires at the end
+    * Device will emit a sound if working
+    * Usually includes multiple connector types
+
+    4.  (Optical) Time Domain Reflectometer (TDR/OTDR)
+    * Fibre is optical, copper is TDR
+    * Performs connection analysis
+    * Cabling characteristics, such as frequency response
+    * Reflectometer can detect attenuation or reflection (by sending a signal into cable)
+    * Test for cross talk
+    * Signal loss, fibre is very sensitive to connection points
+
+    ** Reflectometer is very expensive, particularly optical
+    * Also complex, may require special training to test

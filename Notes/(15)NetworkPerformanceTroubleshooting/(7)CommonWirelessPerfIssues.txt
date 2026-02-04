@@ -1,0 +1,53 @@
+"Common Wireless Performance Issues:"
+    * Wireless interference:
+        - Very common issue, so many wireless networks in close proximity
+        - Co-channel issues, two or more networks using same channels
+        - Adjacent channel issues, e.g 1 & 2, overlap
+        (channels are a range of frequencies that overlap)
+
+        - Other sources non WiFi, e.g bluetooth devices, microwaves
+
+    "Key Factors Affecting Wireless Performance"
+        * Inherent issue, wireless devices are half duple
+        (Can only send/ receive at one time, must wait to respond)
+
+        * Wired systems operate in full duplex, send & receive at same time
+
+        * Signals being sent are strong than those received, 
+        can cause device to pick up its own signals (self interference)
+
+        * Range of wireless network, common
+        (WiFi networks designed to not transmit far for security reasons)
+        (Signal strength intentionally kept low, obstacles degrade signal strength)
+
+        * Core frequency (2.4GHz, 5GHz)
+        (5GHz better these days, better performance, more channels, less interference)
+        (2.4GHz has more devices using it, more interference, slower)
+
+        ** However lower frequencing travel further, better range
+
+        * WiFi devices support both frequencies, not all devices do!
+        Lowest common denominator for speed, BW throttling
+        Entire network downgrades to lower speed
+
+    "Roaming Performance Issues"
+        * Like cellular, moving around and changing access point/ tower
+        * Larger areas have lots of WAPs
+
+        * Poor signal coverage (not enough WAPs)
+        * Too much coverage, device can't distinguish APs, keeps flipping
+        
+        * APs must be configured identically 
+        (SSID, type of security, security credentials, visible or not)
+
+        * Unconnected devices can still have an affect!
+        These devices still send out probe requests to discover APs
+        Results in slowing of APs/ potential to fail due to being overwhelmed
+
+    "802.11 Disassociation"
+        * When a client joins, wants to stay connected, associated with network
+
+        * Can become disassociated for a number of reasons
+        * E.g sleep mode, powered down, exceeded inactivity, out of range
+        * Devices are configured to remember networks
+        * However, can cause problems on APs if so many disassociations are happening

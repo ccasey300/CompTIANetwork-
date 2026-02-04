@@ -1,0 +1,15 @@
+RDP:	    3389
+IMAP4:	    143
+HTTPS:	    443
+SNMP:	    161
+PPTP:	    1723
+SSH:	    22
+TACAS+:	    49
+NetBIOS:	137-139
+TELNET:	    23
+AFP IP:	    548
+LADP:	    389
+
+
+SUBNETTING VIDEO REC: 
+https://www.youtube.com/watch?v=I3LBYMXBhus&t=892s

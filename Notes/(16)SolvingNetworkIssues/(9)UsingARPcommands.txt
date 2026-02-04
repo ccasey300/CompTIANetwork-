@@ -1,0 +1,12 @@
+"Using Common ARP Commands:"
+    * How to examine ARP tables of devices on network
+    * Address Res Protocol converts IPs to MAC
+
+    * On LAN, MAC is used to switch packets around
+    * Between networks, routers remove frame and add IP
+
+    [show arp]  Display arp table for device
+    [arp -a]    Windows arp examination
+
+    * ARP table populated by data moving around the network
+    

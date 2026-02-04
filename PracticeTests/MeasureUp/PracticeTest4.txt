@@ -1,0 +1,136 @@
+"Practice Test 4:"
+1.  Trying to test whether TCP/IP stack loaded and whether NIC is working?
+    -> Ping 127.0.0.1!
+
+    [
+        127.0.0.1 is the IPv4 loopback address. Used to test TCP/IP stack without sending traffic out to network
+    ]
+
+2.  Primary benefit of VRRP?
+    -> Availability
+    [
+        Virtual Router Redundancy Protocol, First Hop Redundancy Protocol (FHRP), groups two or more routers together
+    ]
+
+3.  Maximise wireless performance?
+    -> 802.11ax
+    [
+        802.11ax = WiFi 6. 
+    ]
+
+4.  1000BaseT Ethernet, UTP, routed through ceiling
+    -> Cat 5e
+    [
+        Cat 7 very expensive, always shielded (STP)
+        Cat 5e = UTP
+        Cat7 = STP
+    ]
+
+5.  Trying to configure wireless authentication for devices that don't have EAP, client auth must be automatic
+    -> PSK enabled on the controller
+    [
+        EAP - Extensible Auth Protocol
+        EAP - TLS provides Certificate based authentication for wireless networks
+    ]
+
+6.  Hubs vs. Switches
+    -> Hubs work at layer 1, switches work at layer 2
+    -> Hubs do not understand MAC addresses, switches maintain CAM address table
+
+7.  How to ensure consistent management and instructions across lots of offices?
+    -> Standard Operating Procedures (SOPs)
+
+8.  Which routing protocol requires each node to build a complete map?
+    -> OSPF
+    [
+        Link state routing protocol, routers share link state data, allows routers to learn complete net topology of AS
+    ]
+
+9.  Last step of troubleshooting methodology?
+    -> Document the process and note solution
+
+10. User experiences networking issues, theory of probably cause found, next step?
+    -> Ping a remote server
+
+11. DHCP server, how to configure static IP?
+    -> Configure a DHCP address reservation
+
+12. Ensuring PoE device functions properly & optimises power usage?
+    -> Verify switch supports type 4 PoE++
+
+13. What is MIB in relation to SNMP?
+    -> Database of devices
+
+14. Which backup is fastest & least amount of disk space?
+    -> Incremental
+
+15. What should be entered into MIB hierarchy (SNMP) to track a device?
+    -> 1.3.6.1.2.1.14.2
+    [
+        This is an Object Identifier (OID), they are pointers to an SNMP device within MIB
+        NOT MAC address, NOT IPv6 (2001:db8:85a3:0:0:8a2e:370:7334)
+    ]
+    [
+        IPv6 - 8 groups of 4 hex digits
+        IPv4 - 4 octets
+        MAC - 6 pairs of hex digits
+    ]
+
+16. What layer of OSI are email clients and web browsers implemented at?
+    -> Layer 7, APPLICATION!
+
+17. Where in a network architecture is STP likely to be disabled?
+    -> Access Layer
+    [
+        Just because, STP critical at core and other layers
+    ]
+
+18. Where is the cabling and equipment for building documented thoroughly?
+    -> MDF document
+    [
+        Main Distribution Frame,  cable rack with external telecoms wiring, documented in MDF docs
+        Intermediate D. F, points on each floor where connection between MDF and network made, described individually in IDFs
+    ]
+
+11. Single mode connection not working, what should be checked?
+    -> Check diameter is 9 microns
+    [
+        9 microns - diameter for single mode
+        OM1-OM5 describe multimode, irrelevant
+    ]
+
+12. Need to ensure availability in case of AC power loss.
+    -> UPS (Uninterruptable Power Supply)
+    [
+        UPS is a battery backup with an internal power inverter
+        If power lost, converts DC (batteries) to AC
+    ]
+
+13. NAS connectivity issues, 125 hosts connected, how to resolve?
+    -> Install more access points
+
+14. Device hardening
+    -> Change default creds, Disable unused ports, Bring patches up to date
+
+15. Discover a router being managed on port 23. What to do first?
+    -> Enable SSH
+    [
+        Port 23 is telnet, telnet not secure
+    ]
+
+16. Exterior routing protocol
+    -> Border Gateway Protocol
+
+17. What topology uses multilayer switch?
+    -> Star
+
+18. IaC use case?
+    Automated provisioning
+
+19. Troubleshooting, change on switch is successful, next?
+    -> Implement preventative measures
+
+20. Primary benefit of PDUs in datacenters?
+    -> Remote switching for equipment reboots
+
+** LDAP uses port 636 for secure directory access

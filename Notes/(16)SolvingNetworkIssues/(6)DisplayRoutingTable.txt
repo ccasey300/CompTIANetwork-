@@ -1,0 +1,9 @@
+"Displaying the Routing Table:"
+* Using show ip route command 
+** Routing table instructs router on how to route packets for a certain network
+
+[show ip route]     Displays router's routing table
+
+* Routing protocol is necessary for router to route traffic 
+(otherwise it does not know how to discover, maintain and select routes)
+

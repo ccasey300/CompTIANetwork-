@@ -1,0 +1,7 @@
+"Using the MAC address Table Command"
+    [show mac /address table]     Shows MAC address table for a given device
+
+    * Mac address table has a TTL, if switch hasn't heard from a device, will drop it
+
+    * MAC addresses are used on LAN
+    * (Switch only builds its table with locally connected devices)

@@ -1,0 +1,11 @@
+"Using Protocol Analyser Tools:"
+    * [Protocol analyser]   Can be dedicated device/ computer with software
+        * Capture packets/frame from a netowkr connection (wired/wireless)
+
+        * If plugged into switch, trying to capture data from multiple sources on network:
+        * Use port mirroring (get more data than intended for that machine)
+
+        ** Wireshark is open source, Windows uses network monitor
+
+        ** For a HTTPs packet, header must be cleartext
+        (Networking devices must be able to read it in order to route/switch appropriately)

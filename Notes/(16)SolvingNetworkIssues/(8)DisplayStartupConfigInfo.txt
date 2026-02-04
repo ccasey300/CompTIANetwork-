@@ -1,0 +1,18 @@
+"Displaying Startup Configuration Information:"
+    * [show running config]     For Cisco routers, shows current running configuration
+        (sh startup-config)
+
+    * Running config file stored in RAM
+    * Contains all info that router currently has for config
+    * All of this info is saved in RAM, even if you change e.g IP
+    * Stored in RAM, hence if you turn off router its lost
+
+    * Startup configuration file
+    * Up to user to remember to copy running config to startup to keep changes
+
+    * If you want to keep changes, need to copy running config to startup config
+    [copy runningconfig startupconfig] / [copy run start]
+
+    * [Non volatile RAM] similar to USB drive, if powered off this data remains
+    * Some routers have hard drives, or we could use backups on a server
+    * Both will save us from losing config files for routers

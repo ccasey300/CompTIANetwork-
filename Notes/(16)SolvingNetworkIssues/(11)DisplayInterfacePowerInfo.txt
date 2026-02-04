@@ -1,0 +1,6 @@
+"Displaying Power Information on Interfaces"
+    * [show power inline]   Shows power info on switch
+    * PoE - Transfers power over ethernet, certain devices (some switches) can do this
+
+    * Typical use case is phones in offices, running VoIP
+    * 

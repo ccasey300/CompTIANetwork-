@@ -1,0 +1,70 @@
+* VRRP: Virtual Router Redundancy Protocol
+    - Provides high availability, no single point of failure
+
+* EIRP: Effective Isotropic Radiated Power, is a standardized 
+    measure of the total power radiated by a transmitting antenna 
+    system in its strongest direction
+
+* Two network switches need to be cabled together via copper cabling. These switches do not support MDI-X. Which of the following cabling will need to be used?
+    Crossover
+
+* A technician is running new CAT5 cables; which tool should be used to terminate the cables at the patch panel?
+    Punch down tool
+
+* Which of the following standards provides port authentication?
+    802.1x
+
+* Windowing is featured at what layer of the OSI reference model?
+    Transport layer
+
+* True or false? A segment is part of a network usually composed of a group of nodes that use the same communications channel for all their traffic
+    TRUE
+
+* Purpose of a bridge
+    Connect network subnets, act as a smart switch
+
+* What term describes the phenomenon of offering multiple types of communications services on the same network?
+    CONVERGENCE
+
+* A message that is sent out on the network and is destined for a group of systems is known as a ______________ message.
+    MULTICAST
+
+* A group of systems that can receive one another's broadcast messages is known as a __________________.
+    Broadcast domain
+
+
+WRONG:
+
+* Which of the following replaces the destination IP address of a packet?
+SNAT
+
+* Which of the following network cable types is LEAST susceptible to EMI?
+COAX
+
+* A network that is formed by connecting a PC to a digital camera via a USB cable
+is deemed as what type of network?
+PAN
+
+* Of the following physical LAN topologies, which requires the most cabling?
+STAR
+
+* How many WAN links are required to create a full mesh of connections
+between five remote sites?
+10... not 20! Going to use same connection
+
+* Which type of network transmission uses all available frequencies on its medium to transmit/receive data?
+BASEBAND
+
+* Select the four layers of the TCP/IP stack. (Choose four.)
+Transport layer, Internet layer, Application layer, Network interface layer
+
+* RJ-45 and CAT5e cables and communicating with IP. The first client sends data out of its RJ-45 on pins 1 and 2
+On network cards, pair 1-2 is the transmitter, and pair 3-6 is the receiver.
+3 & 6
+
+* Which layer of the OSI model is concerned with hubs and repeaters?
+Physical
+
+* Purpose of a bridge?
+Filter data on a network by MAC address
+NOT connect network subnets!

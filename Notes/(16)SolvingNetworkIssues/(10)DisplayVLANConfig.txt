@@ -1,0 +1,7 @@
+"Display VLAN Config:"
+    * [show vlan]   Shows VLAN configuration
+    * Single connection between switch and router
+    -> Trunk line
+    -> Carries multiple networks traffic over a single connection
+
+    * Switch ports are grouped together to form VLANs

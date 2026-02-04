@@ -1,0 +1,49 @@
+"Common Causes of Network Jitter"
+    * Variance in delay between when a packet is Tx and when it's Rx
+    * Similar to latency, however latency is S-D time
+    * Jitter is VARIANCE in transmission on a per packet basis
+
+    * E.g train cars, space between cars varied, variance in time between car
+
+    * Less jitter there is, more easily packets are handled
+    ** MEasure jitter using ping, by defualt sends 4 requests
+
+    "Key Causes of Network Jitter"
+        * Similiar causes to other perofrmance issues (latency)
+        * Inefficient hardware
+        * Heavily congested networks
+
+        * No QoS, lack of prioritisation of important packets
+
+        * Insufficient bandwidth, also increases latency
+        * Packet loss, results in retransmissions
+        (More traffic, more latency, more congestion, more jitter)
+
+    "Understanding Jitter, Packets"
+        * Packets include a header, 
+        info about data within a packet (its size, sequence number
+        protocol used, src & dest)
+
+        * Payload (actual data)
+
+        * Trailer/ footer, tells device this is the end of packet
+        Also can include info on checking for errors (checksum)
+
+        * Packet in its entireity is typically 1,500 bytes (Eth)
+        * Not all of them are the exact same size, time to construct and process varies
+        * Certain degree of jitter is inevitable
+
+    "Key Issues with Jitter"
+        * Low quality video streaming, conference calls
+        * Poor quality of VoIP (garbled)
+        * Lack of ability to upload/download (likely just slower)
+        * Depending on application, unexpected issues (freezing, dropping connection, slow response)
+
+
+    "Dealing with Jitter"
+        * Most applications can tolerate a certain amount
+        * Basic file transfers can deal with <100ms without issue
+
+        ** Real time communications aims for <30ms jitter
+        ** Packet loss should be <1%
+        ** Ensure latency doesn't go above 150ms one way, 300ms return

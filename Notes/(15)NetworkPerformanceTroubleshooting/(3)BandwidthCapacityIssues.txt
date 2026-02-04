@@ -1,0 +1,35 @@
+"Bandwidth Capacity Issues:"
+    * Amount of data that can travel from point to point in a network
+    * Seemingly reflects speed (1Gbps), however it is volume
+    * BW is like number of lanes on a highway
+
+    * BW is a limited resource
+    * Networks can only handle a certain amount of data at any time
+    * Certain devices use more BW than others
+
+    "BW vs. Throughput"
+        * For performance, throguhput is the one that matters
+        * [Bandwidth]   Network's maximum capability to transmit data
+        * [Throughput]  Actual amount of data being successfully transmitted
+
+        ** Throughput value < BW!
+
+    "Common Factors Affecting Throughput"
+        * Technically, there are no issues that affect BW (theoretical)
+        * However, conditions change that affect throughput
+
+        * Limited connectivity to various devices we're trying to reach
+        (e.g device is having hard/spftware issues, wireless range, device busy)
+
+        * Range is an issue for both wireless and wired (100m for ethernet, then needs signal boost)
+
+        * Outage of any device along pathway can cause issues (redundancy can help, only temporary backup that may not be as good)
+
+        * Unpredictable issues, any disruption of any kind affects throughput
+
+    "Dealing with BW Issues"
+        * Calculate requirements
+        * Implement each device as needed
+        * Upgrade based on ongoing growth
+
+        ** BW equates to lowest common denominator. Be mindful of 'weakest links'

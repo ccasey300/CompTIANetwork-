@@ -1,0 +1,104 @@
+"Common Switching Issues:"
+    * Bad ports
+    * Bottlenecks
+    * Spanning Tree Protocol (SPT)
+    * VLAN mismatches
+    * Access Control Lists (ACL)
+
+    "Key Switch Considerations"
+        * Problems are likely due to misconfigurations
+        * Switchesc can fail completely or at port level
+        * Proper mounting and ventilation + Access restriction, switches very reliable
+
+        * HArdware issues are always a possibility though
+
+    "Dealing with Switch issues"
+        * Easy to identify, all connected devices lose conenctivity
+        * Quick and easy fix: replace the switch
+        
+        * However, VLANs and other technology make for a complex system
+        * Much more likely to be a config issue
+
+        * Diagnosing the problem likely requires network monitoring and log files of device
+
+    "Diagnosing Physical Ports"
+        * We may see dropped packets on a port/ all ports
+        * Overall performance issues
+
+        * E.g some users can download large files quickly, affected user cannot
+        * Easy fix could be to relocate user to healthy port
+        
+        ** DON't just assume port is bad
+        * Consider both ends of the problem, could be client config changes
+
+    "Dealing with Bottlenecks"
+        * More traffic than a device can handle
+        * Consistent cabling, same switch hardware, unlikely a bottleneck arises if switch is operating normally
+
+        * Processors and memory
+        * Be mindful of switch specifications. If mix of hardware, some could not be up to the task anymore 
+        (new upgrades to env, firmware updates, other changes to env)
+        
+        * Proper and consistent configuration required for connecting devices
+        (verify all settings in place)
+        
+        * Auto negotiation, switch ports should be set to this, (defaults to lowest setting for both end points)
+        * Check if anyone has changed these values
+
+    "Switching Loops"
+        * Can cause downtime and other swqitching issues
+
+        * Exercise caution when plugging and unplugging devices
+            -> May appear as a result of testing
+
+        * Spanning Tree Protocol helps to stop this, make sure it's enabled on switch/ VLAN/ port
+            (STP stops loops by shutting down ports necessary to break them)
+
+    "VLAN Mismatches"
+        * Ensure config of VLAN is correct
+        ** Trunk should expect to see target tagged with VLAN ID to deliver accordingly
+        (exception of native VLAN)
+        * Make sure all trunking switches set to same native VLAN
+ 
+        * Physical layout, what is actually connected to a switch
+        * E.g lots of v busy servers connected to a switch, may cause switch to be a bottleneck
+
+    "Access Control List Problems"
+        * Nothing to do with permissions (file system)
+        * In switching, ACL refers to rules that filter and control traffic
+
+        * ACL issues could include correct config and assignment to VLAN
+            but switch not using them to filter layer 3 packets (L3 switch)
+        * This arises if IP routing is disabled!
+        
+        * Packets with switch itself as dest are blocked (security measure)
+        * However, results in admin not having management access on same VLAN
+        * ACL can be edited to allow management device to access to switch address on that VLAN
+
+        [Invalid input for IP address]
+        * Invalid input entry error for IP address
+        * Ensure a mask is not included if using host option (we are referencing a specific host)
+
+        [No logging of deny matches]
+        * No logging of deny matches
+        * If log statement included in these entries, can create a large volume of logs (performance)
+        * If you do that, those messages are no longer created
+
+        [No routed access from host, host group, subnet]
+        * Implicit deny any function may be blocking all access by devices
+            not specifically permitted by an entry in ACL
+        * If you're using ACL to block specific hosts/ group
+        but want to allow any access not specifically permitted
+        use permit any as last entry on ACL!
+
+        [No routing on VLAN/gateway routing fails]
+        * 1.    routing not enabled or
+        * 2.    ACL blocking access to VLAN
+
+        * Use IP routing command to enable routing
+        * Ensure switches IP address is not blocked on a VLAN 
+        by an ACL entry on that VLAN
+
+        * If routing through GW on a switch fails, may be a deny
+        entry that includes a GW address
+        * This would block traffic trying to use GW as next hop

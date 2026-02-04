@@ -1,0 +1,77 @@
+How long is an Eth MAC address:
+    [48 bits]
+
+Which IEEE (Institute of Electrical and Electronics Engineers) 802.x standard describes the physical layer for networks that use a ring topology?
+    [802.5]
+
+What is the maximum standard distance allowed to connect a customer via an ISDN (Integrated Services Digital Network) line?
+    [18,000 feet (5,486.4 meters)]
+
+Which of the following cable types is used to link together two buildings that are over 10 miles (16.09 kilometers) apart?
+    [Single Mode Fiber]
+
+Which of the following connectors are SFF (Small Form Factor) fiber connectors?
+    [MT-RJ & LC]
+
+Which IEEE (Institute of Electrical and Electronics Engineers) 802.x standard defines the operation of the LLC (Logical Link Control) sublayer of the OSI (Open Systems Interconnect) models Data Link layer?
+    [2 / 802.2]
+
+Which one of the following IEEE (Institute of Electrical and Electronics Engineers) standards uses a 1300 nm (nanometer) beam?
+    [LX]
+
+Which dial-up protocol is capable of passing multiple LAN (Local Area Network) protocols across the wire?
+    [PPP Point to Point Protocol]
+
+True or false? 100BASE-TX Ethernet can send a signal 10 times as far as 10BASE-T Ethernet without the use of repeaters.
+    [False, same distance]
+
+A(n) _________ is used to convert LAN signals to WAN signals, and vice versa.
+    [CSU/DSU]
+
+True or false? EIGRP is a link state routing protocol.
+    [FALSE]
+
+True or false? Wireless networks using the 802.11b standard use a carrier access method of CSMA/CD.
+    [FALSE, they use CSMA/CA (Carrier Sense Multiple Access with Collision Avoidance)]
+
+RIP protocol
+    [Distance vector/ only counts number of hops]
+
+A bus topology requires __________ to prevent signal bounce, which will disrupt the network.
+    [Terminators]
+
+Which of the following functions can be performed at layer 6 of the OSI model? (Select all that apply.)
+    [Encryption, converting message to a format understood by application layer, Encryption]
+
+Which of the following are transport layer protocols
+    [SPX, TCP] 
+    [IP IS NOT TRANSPORT LAYER (It is network layer)]
+
+Which protocol in the IPX/SPX protocol suite is responsible for logical addressing and delivery?
+    [IPX]
+
+Which 802 project standard defines Gigabit Ethernet using fiber-optic cabling?
+    [3z] Gig eth (3) fiberop, think future = z
+
+Which 802 project standard defines 10-Gigabit Ethernet?
+    [3ae]   Gig eth = 3, AE = 10G
+
+Which of the following protocols is a nonroutable protocol?
+    [NetBEUI]
+
+Which networking device routes data used by a routable protocol but bridges data for non routable protocols?
+    [Brouter]
+    (Take the hint, dummy)
+
+How many B-channels are in a BRI ISDN connection?
+    [2]
+
+What is a BNC connector?
+    [Miniature quick connect used for coax]
+
+Which network address class supports 65,534 hosts?
+    [Classs B!]
+
+Minimum requirements for TCP/IP conenction to a LAN
+    [IP (Internet Protocol) address, subnet mask, gateway, and DNS (Domain Name Service)]
+

@@ -1,0 +1,37 @@
+"Network Packet Loss:"
+    * One or more packets fail to reach destination
+    * Common reason can be physical distance to be traversed
+    (Wireless net, too far from access point)
+    (more time in transit, > risk of packet loss)
+
+    "Issues associated with Packet loss"
+        * Slow network
+        * Throughput affected (dep on protocol, likely retransmitted)
+        * Lower productivity/ efficiency, costs
+
+    "Understanding Packet Loss"
+        * Buggy/ outdated software (e.g drivers on local network adapter)
+        * Security threats, intentionally causing an device to drop packets (router)
+        * Misconfigurations of local network interfaces/ switches/ routers/ WAPs
+
+        * Physical network components, dated chipsets/firmware
+        * traffic congestion, every packet has TTL, discarded if longer than TTL
+        * Overloaded devices, can't respond in timely manner
+        (Packets can become malformed if device is too low on resources, memory/ processing)
+
+    "Wireless Networks:"
+        * Much more common, so many factors that influence transmission
+        (Strong sources of EMI, distance, radio frequencies, obstacles)
+
+        * Increase in remote work amplified problem (reliance on public WiFi networks/ external networks)
+
+    "Dealing with Packet Loss"
+        * Use a wired connection where possible (more stable, less convenient)
+        * Check physical connections, e.g locking lever on Eth
+        * Update hardware & software
+        * Use QoS, allows prioritisation of important protocols/ applications
+        * Improve security, stop DoS that uses packet dropping
+        * Restart systems, especially if device is running out of resources
+
+        ** Important to note that packet loss may not be evident
+        Regularly monitor/test environment so that you're aware

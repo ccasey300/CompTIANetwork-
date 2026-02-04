@@ -1,0 +1,73 @@
+"Incorrect Subnet Mask:"
+    * Examining issues from incorrectly subnet mask (Netmask)
+
+    * 32-bit value used to divide IP address into constituent components
+    Results:
+    1.  Network ID (where a host resides)
+    2.  Host ID (Identifies the specific host on a networok)
+    * Also defines how large a netowrk can be
+
+    * Most common issue for incorrect subnet mask:
+        - Make a system appear to be in the wrong network
+        - Means systems won't be able to communicate
+
+    "Netmask"
+        * Netmask Length:           Netmask:
+        8                           255.
+        16                          255.255
+        24                          255.255.255
+        32                          255.255.255.255
+
+        * Given 8 bits NM length, these are all 1s
+        * We can determine if two hosts are on same subnet by multiplying subnet mask x host addr
+        (we will only see a consecutive string of 1s, string of 0s)
+        (Where the 1s -> 0s marks the division between network & host)
+
+        EXAMPLE:    Subnet mask     255.255.255.192
+                    Host1:          129.168.1.64
+                    Host2:          192.168.1.192
+        * Are they on the same subnet?
+
+        Convert to binary...
+            Subnet Mask:    [8 x 1] [8 x 1] [8 x 1] [1000 0000]
+            Host1:  [11000000] [10101000] [00000001] [0100 0000]
+            Host2:  [11000000] [10101000] [00000001] [1100 0000]
+
+            NO NOT SAME SUBNET! Multiplying subnet mask x host, different results 
+
+        ** HENCE, incorrectly configured subnet can disrupt communciations
+
+
+    "Troubleshooting Netmask"
+        * Any given system could have incorrect subnet mask configured
+        * Hence, first check config of device
+
+        * Check documentation for what subnet mask should be
+
+        * Confirm subent mask
+
+        * Match configuration of another device, one that's working
+
+        ** If DHCP is in use, subnet mask correct, there shouldn't be any incorrect values on DHCP clients
+        * However, statically configured values still prone to typos
+
+    "Tools to help"
+        * CLI utilities preinstalled with TCP/IP protocol
+
+        * OS dependents
+        * Windows: ipconfig to determine current config
+        * Ping to confirm connectivity status to other systems
+
+
+        S:  [255.255.255.192]
+        H1: [192.168.1.64]
+        H2: [192.168.1.150]
+
+        -> S:   [1s. 1s. 1s.    11 00 0000]
+        -> H1:  [...            0100 0000]
+        -> H2:  [...            1001 0110]
+
+    ** Which routign command can be used to display the
+    current entries in router's table?
+
+    => show ip route

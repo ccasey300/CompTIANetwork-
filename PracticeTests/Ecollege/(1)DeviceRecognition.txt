@@ -1,0 +1,25 @@
+"Device Recognition Test:"
+    * Telephone cables look like ethernet, 6-8 pins
+    RJ-11 Connector!!
+
+    * Coax cable prevents signal interference with several layers
+    * Plastic, mesh copper, aluminium, plastic, core
+
+    * Fibre optic connector, 2 holes, looks like a jack
+    -> MT-RJ
+
+    * Several eth ports, HUB
+
+    * SC fibre optic connector, push pull design, traffic cone
+
+    * Ethernet terminators RJ45. 8P8C
+
+    * Internal modem, note telephone symbol & connectors
+
+    * LC fibre optic is split in two, smaller than SC
+
+    * NIC, ethernet port & coax port, 
+
+    * Digital multimeter!
+
+    * ST fibre optic connector, push & twist

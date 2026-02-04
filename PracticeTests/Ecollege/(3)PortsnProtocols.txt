@@ -1,0 +1,12 @@
+Ports and Protocols:
+* HTTP      Hypertext Transfer Protocol             80
+* DHCP      Dynamic Host Configuration Protocol     67/68
+* RTSP      Real Time Streaming Protocol            554
+* RIP       Routing Information Protocol            520
+* POP3      Post Office Protocol v3                 110
+* SIP       Session Initiation Protocol             5060
+* SMTP      Simple Mail Transfer Protocol           25
+* DNS       Domain Name System                      53
+* SFTP      SSH File Transfer Protocol              22
+* LDAPS     Lightweight Directory Access Protocol S 636
+* NTP       Network Time Protocol                   123

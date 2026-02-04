@@ -1,0 +1,31 @@
+"Network Latency Issues:"
+    * [Latency] Measure of time taken for data to travel src to dest
+        Typcially measured in latency
+        Always >0, can't happen instantaneously
+
+    "Key Indicators"
+        * Websites won't load/ won't load completely
+        * Data transmission takes long time
+        * Servers and applications are slow to load
+
+    "How to Check Latency"
+        * Use ping/ tracert, gives simple info about path/ length of time for response
+        (tracert good for routing issues, ping helps with local issues)
+
+        * More detailed monitoring/capturing:
+            - Round Trip Time (total duration sent out and returned back)
+            - Time to First Byte (one way, time taken for server to receive first byte after client sends a request)
+
+    "Troubleshooting Poor Latency"
+        * Begin by checking network connections, stable and fast enough
+        (Use ping & tracert, online tools for speed testing (internet based))
+
+        * Test network performance (wireshark, nmap, tcpdump)
+
+        * Identify source of latency by isolating devices involved in comms
+
+        * Curl/ postman can be used to test API endpoints
+
+        * Optimise network config, if network is the issue
+        (Compression, caching, protocols like http2, grpc, minimise overhead & latency)
+        (load balancing, CDNs)

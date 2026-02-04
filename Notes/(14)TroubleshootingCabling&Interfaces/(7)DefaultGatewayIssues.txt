@@ -1,0 +1,56 @@
+"Default Gateway Issues"
+    * Allows all hosts on internal network to communicate 
+    with systems on external network (internet)
+
+    * Physical device is a router/ routing capable device
+    * Router and DG interchangeable, however:
+        - Gateway refers to providing potential for 
+        devices to communicate outside network (functionality)
+        - Router refers to the hardware/ device itself
+
+    * Default gateway is simply IP address of router
+    * Any external connectivity through TCP/IP must use DG
+
+    "Default Gateway"
+        * Not always a router, smaller networks may just use
+            a server with at least 2 network adapters 
+            (one for each network, configured with appropriate addresses)
+
+        * If necesssary, more adapters instsalled to connect to more networks
+        * This incldues internet access
+
+        * In most cases, only one router, hence this is the default router
+        (No other gateway specified)
+
+        * Not always the case, can be more than one gateway!
+        (Metric value configured for each, indicates preference)
+
+    "Default Gateway is unavailable"
+        * Begin by isolating the problem (as always)
+
+        * Check local IP config for client
+        * Check physical cabling (especially if problem is only one system)
+        
+        * Look out for IP address 169.254! 
+            => Means client was unable to obtain IP from DHCP server
+            => APIPA was used to assign IP by default
+            -> May allow local communication, APIPA never assigns local gateway address
+
+        * If problem is with router, likely addects the whole network/subnet
+
+    "Solutions to DG"
+        * Could update drivers of network adapter (local device)
+        * Reset TCP/IP stack, go back to out of box configuration
+            -> Depends on device/ OS
+            -> Windows: netsh int IP reset
+        * These actions only appropriate when troubleshooting device, not router
+
+        * Update router firmware
+        * Disable VPN, see if this is interfering
+
+    "Isolated problem with device"
+        * Try disabling antivirus software
+        * Modify power management, some have sleep mode 
+        for network adapter if not used in a while
+        * Perform a clean boot (safe boot)
+            System reboots with only bare essentials (no questionable services)

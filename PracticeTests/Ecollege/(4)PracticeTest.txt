@@ -1,0 +1,93 @@
+Which Gigabit Ethernet standard uses UTP cabling to reach 1000 Mbps?
+    -> TX
+
+    a. 1000BaseSX: Uses multimode fiber.
+    b. 1000BaseCX: Uses shielded twisted pair (STP) or twinax copper, not UTP.
+    c. 1000BaseTX: Uses UTP (Cat5e/Cat6) but only two pairs, operating at 500 Mbps on each, totaling 1 Gbps.
+    d. 1000BaseLX: Uses single-mode or multimode fiber for longer distances
+
+
+Which 10 Gigabit Ethernet standard uses multimode fiber-optic cabling?
+    -> SX
+
+Which of the following network types is suitable for a 10 gigabyte core network using 10 meter (33 feet) fiber runs?
+    -> SR (short reach)
+
+Which of the following ports does IPSec use, by default?
+    -> Port 500
+
+Which of the following can be used to find the location of a cable short?
+    -> TDR! 
+
+Which of the following physical connections allows for the BEST performance when connecting to a VPN server for a remote user?
+    -> Broadband
+
+
+Which of the following is a commonly used protocol for VoIP network communication?
+    -> RTP! (Real time Transport Protocol)
+
+Which of the following protocols uses port 143 by default?
+    -> IMAP
+
+Which of the following protocols could be used in a peer-to-peer topology?
+    -> IGMP
+
+Which of the following are usually needed during manual configuration of a client on an 802.11g network segment using DHCP and WPA2-PSK? (Select two.)
+    -> Share key, SSID
+
+Which of the following WAN technologies requires fiber optics?
+
+    -> SONET (Synchronous Optical Networking)
+
+10GBaseSR Ethernet -> Uses multimode fiber
+
+Which of the following network protocols is used for sending outbound email from a host?
+    -> SMTP (POP used for retrieval to host)
+
+Which of the following standards provides port authentication?
+    -> 802.1X
+
+Which of the following WAN technologies allows for the fastest connection?
+    -> OC-12 (Optic Carrier Level defines transmission rate, SONET is the standard/ protocol)
+
+Which of the following WAN technology types does not use an Ethernet cable as a medium for communication and is used for long distances?
+    -> WiMAX (Worldwide Interoperability for Microwave Access)
+
+Which of the following tools is designed to send an audible signal through one end of a cable, so that it can be found at the other end of the cable
+    -> Toner probe
+
+IGP differs from EGP because IGP is designed for use in which of the following?
+    -> Single Autonomous network
+    [
+    IGP (Interior Gateway Protocol) routes traffic
+    within a single Autonomous System (AS) for fast, internal network efficiency 
+    (e.g., OSPF, RIP, EIGRP),
+    while EGP (Exterior Gateway Protocol) routes traffic between different Autonomous Systems
+    ]
+
+Which of the following network cable types is LEAST susceptible to EMI?
+    ->COAX
+
+The company wants this network to be able to have a transmission rate of 1Gbps. Which of the following cable types could be used?
+    -> CAT 6 & CAT 5e
+
+CAT 6 Ethernet cabling has a rated maximum transmission capability of?
+    -> 10,000Mbps
+
+At which of the following places does the telephone company's responsibility cease?
+    -> Demarc
+
+
+[WRONG]
+
+What layer of the OSI model are you troubleshooting when looking at a link light?
+-> Physical
+
+What is the application layer protocol for receiving e-mail over the Internet?
+-> POP3
+
+Which 10 Gigabit Ethernet standard uses multimode fiber-optic cabling?
+-> SR
+
+Which of the following protocols could be used in a peer-to-peer topology?
+-> IGMP

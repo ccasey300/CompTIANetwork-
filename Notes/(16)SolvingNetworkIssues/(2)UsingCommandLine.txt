@@ -1,0 +1,67 @@
+"Using the Command Line:"
+    * Testing network connectivity on a local machine
+    * USing commands to narrow down source of issues
+
+"IPCONFIG"
+
+    [ipconfig]      Shows current settings on network card
+                    Ip addressing, gateway, subnet mask
+                    Doesn't show DNS server
+                    
+    [ipconfig /?]   Shows options for ipconfig (/all)
+
+    [ipconfig /all] Shows the above + DNS
+
+    [ipconfig /release] removes IP configuration
+    [ipconfig /renew]   Leases new address from DHCP server
+
+
+    DNS Issues:
+    * Requests are cached lcoally on machine
+    * If errros persist, may need to flush DNS
+    [ipconfig /flushdns]    Next time user tries to access web server, sends request to DNS server
+
+"PING"
+
+    Connectivity testing:
+    [ping x]        Sends packets to an address, awaits response
+    
+    Testing Loopback:
+    [ping 127.0.0.1]    Pings the loop address (machine itself)
+                        tests if TCP/IP stack is loaded and functional
+
+    Testing your own IP 
+    [ping 192.168.1.129]    Tests stack, checks to see if IP config is correct on this machine
+
+    Testing default gateway:
+    [ping 192.168.1.2]      Checks conenctivity to router, confirms cabling etc. functional
+
+    Testing DNS resolution:
+    [ping www.google.com]   test that google.com is resolved into a pingable IP
+                            Sometimes may not respond, mitigation against ping of death
+
+    "TRACERT"
+    * Used to trace a route, uses ping protocol to trace route
+    * Gets responses from every hop/router along the way
+    * Determine route from this info
+
+    [tracert www.google.com]    Gives stats re routers passed between host and google
+                                Some routers won't respond, mitigation against ping attacks
+
+    * May use IPv6, depends on OS and other system specifications
+
+    [tracert -4 www.x.com]      Specify IPv4 (use -6 for IPv6)
+
+    "ARP"
+    * ARP tells us what IPs have been resolved to their MAC addresses
+    [arp -a]    Shows what IPs are resolved to MAC on our network
+                Indicates how frames are traversing network
+
+
+    "NETSTAT"
+    [netstat -ano]  Shows services running currently on machine
+                    and what connections they have to the network card
+                    Listening means open ports, others are established
+                    Also shows PID associated with each process
+
+    ** Task manager is used to find what software/process responsible for a PID

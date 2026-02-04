@@ -1,0 +1,29 @@
+"Bottlenecking Issues:"
+    * Any area where network traffic slows noticeably/ stops entirely
+    * Shortage of data handling capacity for volume of traffic 
+
+    * Congestion and bottlenecks are similar, however bottleneck is a specific instance of slowed traffic
+    (This specific router, server, switch)
+
+    "Netork Bottlenecks"
+        * Common areas:
+        - Standard user/ data network
+        - Storage fabric, storage network
+        - Servers, CPU, Memory, I/O
+        - Slowest part of data path 
+
+    "Causes of Bottlenecks"
+        * Network design, e.g too many busy systems on same VLAN/switch
+        * Aging, poor quality/ mismatched hardware
+        * Poorly configured switches
+        * Host bus adapters, e.g multiple fibre ports for storage network
+        (can improve storage availability/ performance, however no load balancing removes this benefit)
+
+    "Dealing with Bottlenecks"
+        * Regular network testing, identify bottleneck
+        * Upgrade the appropriate device(s)
+
+    "Prevention of Bottlenecks"
+        * Routine traffic monitoring
+        * Proactive actions in env, known replacement dates, 
+        regular upgrades and updates

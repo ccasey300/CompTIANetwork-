@@ -1,0 +1,12 @@
+"Displaying Interface Information:"
+    [show interfaces]        Command to show ifno about interface
+
+    * For RIP routing protocol, routers advertise themselves with 10 packets every 30s
+     
+    * Show interfaces will display errors, can see them going up
+    Good way to detect problems
+
+    * Can also tell if interface is busy, transmit and receive load
+    * Also reliablility gives indication
+
+    

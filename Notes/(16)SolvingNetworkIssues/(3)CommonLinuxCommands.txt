@@ -1,0 +1,32 @@
+"Common Linux Commands"
+    * Contains commands similar to that of Windows
+
+    [ifconfig]      Can configure network adapter settings
+                    (Windows ipconfig only displays information)
+                    Assign an address, configure address properties
+                    Configure default gateway, adapter to be used
+                    Can also just display adapter in use
+
+    [tcpdump]       Similar to protocol analysers (WS)
+                    Captures TCP/IP packets to a file, future analysis
+                    Data saved in a .pcap format, use WS to analyse
+
+    [iptables]      Allow/ block packets on a device, similar to windows firewall
+                    Manage table of IPv4 packet filter rules
+                    Display rules, add, edit & delete them
+                    Order of rules matters, first rules prioritised
+                    Default sets of rules available
+
+    [nmap]          Port scanner used to identify security stance
+                    Similar to netstat on windows
+                    Exploration of network, provide info on open ports, delays, etc.
+                    Also discover names of devices, useful for auditing
+                    Also helps with network monitoring, changes in network
+
+    [dig]       Probe DNS servers in the network
+                Used to translate hostnames to IP address
+                Find servers responsible for a certain role (server roles)
+                Similar to [nslookup] in Windows
+                Other information about DNS, e.g which server responsible for zone
+                [zone]  container with name (google.com), contains records for e.g mail.google.com, www.google.com
+                

@@ -1,0 +1,36 @@
+"IP Addressing Conflicts:"
+    * (Duplicate IP Addresses), problems that arise
+    * Same IP assigned to two or more devices
+    * Both or one device have their interfaces disabled
+    * Results in limited or no conenctivity
+
+    * Usually result of manual config errors
+    * Human error, statically assigned 
+
+    * DHCP configuration, this rarely happens
+    * Pool configured on server must avoid statically assigned IPs
+    (be aware of IPs that have been statically assigned)
+    
+    * Reassign the address using a valid one
+
+    "Static IP addresses"
+        * Using lots of static IP addresses, many admins
+        * This can result in more addressing issues, especially with multiple admins/networks
+
+        * Static IPs don't change
+        * Avoiding DHCP is only possible in a small, static network
+        -> Results in more administrative overload
+
+        * Far more likely DHCP is used, just remove statically assigned addresses from pool
+
+    "Troubleshooting Duplicate IP addresses"
+        * Review documentation
+        * Consider using ping to check if address is in use
+        * CHeck DHCP active leases (Addresses in use)
+
+        * Release and renew addresses (DHCP configed systems)
+        Windows: ipconfig /release, ipconfig /renew
+        (discard current address, request a new one)
+
+        * HOWEVER this may result in same offer being given!
+        ** Statically configured client should be given new address!!
